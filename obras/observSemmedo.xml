@@ -10,7 +10,12 @@
         <p>Publicação digital</p>
       </publicationStmt>
       <sourceDesc>
-        <p>Originais em formato TXT</p>
+        <bibl>
+					<author>SEMEDO, João Curvo</author>. <title>Observaçoens medicas doutrinaes</title>. <pubPlace>Lisboa</pubPlace>: Na Officina
+					de Antonio Pedrozo Galram, <date when="1707"
+						>1707</date>. Disponível em:
+					https://archive.org/details/bub_gb_qCVH54Hs2i0C.
+				</bibl>
       </sourceDesc>
     </fileDesc>
   </teiHeader>
