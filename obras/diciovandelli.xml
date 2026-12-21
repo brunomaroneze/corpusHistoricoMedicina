@@ -799,7 +799,7 @@
               <form xml:lang="la">— Denticulato-ciliata.</form>
               <sense xml:id="sn_vandelli_0102"><s>Que tem na borda excavaçoes, e prominencias
                   agudas, e alem disso <term lemma="papila" norm="papilas" msd="plural"
-                    senseNumber="3" ref="http://dicbio.fflch.usp.br/recurso/entry_papila_sense3"
+                    senseNumber="3" ref="https://dicbio.fflch.usp.br/recurso/entry_papila_sense3"
                     xml:id="t_vandelli_0020">papillas</term>, ou fibras carnosas a modo de
                   cilias.</s></sense>
             </entry>
@@ -807,7 +807,7 @@
               <form xml:lang="la">— Supra aculeata.</form>
               <sense xml:id="sn_vandelli_0103"><s>Com aculeos, ou <term lemma="papila"
                     norm="papilas" msd="plural" senseNumber="3"
-                    ref="http://dicbio.fflch.usp.br/recurso/entry_papila_sense3"
+                    ref="https://dicbio.fflch.usp.br/recurso/entry_papila_sense3"
                     xml:id="t_vandelli_0021">papillas</term> rijas, e agudas na parte superior, como
                   no Gato.</s></sense>
             </entry>
@@ -1329,7 +1329,7 @@
             <form xml:lang="la">AURICULA.</form>
             <sense xml:id="sn_vandelli_0197"><s>As aves naõ tem <term lemma="aurícula"
                   norm="aurículas" msd="plural" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_auricula_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_auricula_sense2"
                   xml:id="t_vandelli_0032">auriculas</term>, em seu lugar, tem algumas penas mais
                 compridas, que cercaõ o buraco das orelhas.</s></sense>
           </entry>
@@ -1516,7 +1516,7 @@
             <entry>
               <form xml:lang="la">— Papillosa.</form>
               <sense xml:id="sn_vandelli_0231"><s>Com <term lemma="papila" norm="papilas"
-                    senseNumber="3" ref="http://dicbio.fflch.usp.br/recurso/entry_papila_sense3"
+                    senseNumber="3" ref="https://dicbio.fflch.usp.br/recurso/entry_papila_sense3"
                     xml:id="t_vandelli_0040">papillas</term>.</s>
                 <s>Columba turcica.</s></sense>
             </entry>
@@ -1903,7 +1903,7 @@
             <form xml:lang="la">OVUM.</form>
             <sense xml:id="sn_vandelli_0300"><s>Ovo.</s>
               <s>Fig.I. e cavidade com ar. d. branco. b. <term senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_gema_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_gema_sense2"
                   xml:id="t_vandelli_0046">gema</term>. a. punctum saliens, ou rudimento da
               Ave.</s></sense>
           </entry>
@@ -2841,7 +2841,7 @@
                   <term lemma="membrana branquióstega" xml:id="t_vandelli_0059">membrana
                   branchiostega</term>; e na abertura <term lemma="branquióstego"
                   norm="branquióstega" msd="feminino singular" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_branquiostego_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_branquiostego_sense2"
                   xml:id="t_vandelli_0060">branchiostega</term> que entaõ fica aberta he que se vé o
                 que propriamente se chama guelra.</s>
               <s>Desunindo-se humas das outras daõ postagem á agua que o peixe engulio e que quer
@@ -4831,7 +4831,7 @@
               <form xml:lang="la">— Papillosum.</form>
               <sense xml:id="sn_vandelli_0799">
                 <s>Com <term lemma="papila" norm="papilas" msd="plural" senseNumber="3"
-                    ref="http://dicbio.fflch.usp.br/recurso/entry_papila_sense3"
+                    ref="https://dicbio.fflch.usp.br/recurso/entry_papila_sense3"
                     xml:id="t_vandelli_0096">papillas</term>; Nos Nantes, Squalus,
                 Pristis.</s></sense>
             </entry>
@@ -6034,7 +6034,7 @@
               <form xml:lang="la">— Papillosum.</form>
               <sense xml:id="sn_vandelli_0999">
                 <s>Com <term lemma="papila" norm="papilas" msd="plural" senseNumber="3"
-                    ref="http://dicbio.fflch.usp.br/recurso/entry_papila_sense3"
+                    ref="https://dicbio.fflch.usp.br/recurso/entry_papila_sense3"
                     xml:id="t_vandelli_0115">papillas</term> prominentes para teçer.
                 Aranea.</s></sense>
             </entry>
@@ -6236,7 +6236,7 @@
               <form xml:lang="la">— Laciniatæ, fissæ, digitatae.</form>
               <sense xml:id="sn_vandelli_1030">
                 <s>Rachadas, <term lemma="digitado" msd="feminino plural" senseNumber="2"
-                    ref="http://dicbio.fflch.usp.br/recurso/entry_digitado_sense2"
+                    ref="https://dicbio.fflch.usp.br/recurso/entry_digitado_sense2"
                     xml:id="t_vandelli_0123">digitadas</term>, ou cortadas como dedos.
                   Pterophorus.</s></sense>
             </entry>
@@ -6449,7 +6449,7 @@
             <form xml:lang="la">ANTENNÆ.</form>
             <sense xml:id="sn_vandelli_1067"><s>As antennas saõ huns <term lemma="filamento"
                   msd="plural" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_filamento_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_filamento_sense2"
                   xml:id="t_vandelli_0128"> filamentos</term> articulados moveis, que servem de
                 sensorio, e tem differentes nomes.</s>
               <s>Tab. VI. fig. II. III. c. c. c.c.</s></sense>
@@ -6740,7 +6740,7 @@
               <form xml:lang="la">— Pedunculatæ.</form>
               <sense xml:id="sn_vandelli_1120">
                 <s>Com <term lemma="pedúnculo" senseNumber="2"
-                    ref="http://dicbio.fflch.usp.br/recurso/entry_pedunculo_sense2"
+                    ref="https://dicbio.fflch.usp.br/recurso/entry_pedunculo_sense2"
                     xml:id="t_vandelli_0133">pedunculo</term>. Gammarus.</s></sense>
             </entry>
           </entry>
@@ -6770,7 +6770,7 @@
               <form xml:lang="la">— Distinctum.</form>
               <sense xml:id="sn_vandelli_1124">
                 <s>Separada do thorax por meio de hum <term lemma="pedúnculo" senseNumber="2"
-                    ref="http://dicbio.fflch.usp.br/recurso/entry_pedunculo_sense2"
+                    ref="https://dicbio.fflch.usp.br/recurso/entry_pedunculo_sense2"
                     xml:id="t_vandelli_0135"> pedunculo</term>, como se fosse pescoço.</s></sense>
             </entry>
             <entry>
@@ -6883,7 +6883,7 @@
             <entry>
               <form xml:lang="la">— Villosa.</form>
               <sense xml:id="sn_vandelli_1145"><s>Com <term lemma="vilo" norm="vilos" msd="plural"
-                    senseNumber="2" ref="http://dicbio.fflch.usp.br/recurso/entry_vilo_sense2"
+                    senseNumber="2" ref="https://dicbio.fflch.usp.br/recurso/entry_vilo_sense2"
                     xml:id="t_vandelli_0137">villos</term>.</s>
                 <s>Lepisma. fig. 73.</s></sense>
             </entry>
@@ -8230,7 +8230,7 @@
             <form xml:lang="la">LOBUS, bilobus &amp;c.</form>
             <sense xml:id="sn_vandelli_1411"><s>Lobo, ou aba corresponde á figura da parte inferior
                 da <term lemma="aurícula" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_auricula_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_auricula_sense2"
                   xml:id="t_vandelli_0166">auricula</term>; he huma prominencia semicircular, ou que
                 forma hum segmento de circulo; tendo huma diz-se unilobus; tendo duas diz-se
                 bilobus.</s>
@@ -8629,7 +8629,7 @@
               <form xml:lang="la">— Pedunculati.</form>
               <sense xml:id="sn_vandelli_1485">
                 <s>Com <term lemma="pedúnculo" norm="pedúnculos" msd="plural" senseNumber="2"
-                    ref="http://dicbio.fflch.usp.br/recurso/entry_pedunculo_sense2"
+                    ref="https://dicbio.fflch.usp.br/recurso/entry_pedunculo_sense2"
                     xml:id="t_vandelli_0178"> pedunculos</term>, que os sustentaõ.
                 Cancer.</s></sense>
             </entry>
@@ -8686,7 +8686,7 @@
           <entry>
             <form xml:lang="la">PALPI.</form>
             <sense xml:id="sn_vandelli_1494"><s>Saõ os <term lemma="filamento" msd="plural"
-                  senseNumber="2" ref="http://dicbio.fflch.usp.br/recurso/entry_filamento_sense2"
+                  senseNumber="2" ref="https://dicbio.fflch.usp.br/recurso/entry_filamento_sense2"
                   xml:id="t_vandelli_0181">filamentos</term> juntos á bocca, <pb
                   xml:id="pb_vandelli_0110" n="104"
                   facs="https://ia800403.us.archive.org/BookReader/BookReaderImages.php?zip=/14/items/diccionariodost00vand/diccionariodost00vand_jp2.zip&amp;file=diccionariodost00vand_jp2/diccionariodost00vand_0118.jp2&amp;id=diccionariodost00vand"
@@ -9072,7 +9072,7 @@
             <pb xml:id="pb_vandelli_0114" n="108"
               facs="https://ia800403.us.archive.org/BookReader/BookReaderImages.php?zip=/14/items/diccionariodost00vand/diccionariodost00vand_jp2.zip&amp;file=diccionariodost00vand_jp2/diccionariodost00vand_0122.jp2&amp;id=diccionariodost00vand"/>
             <dictScrap>Pelo Stipe, ou <term lemma="pedúnculo" senseNumber="2"
-                ref="http://dicbio.fflch.usp.br/recurso/entry_pedunculo_sense2"
+                ref="https://dicbio.fflch.usp.br/recurso/entry_pedunculo_sense2"
                 xml:id="t_vandelli_0194"> pedunculo</term>.</dictScrap>
             <entry>
               <form xml:lang="la">— Cornea.</form>
@@ -9634,7 +9634,7 @@
               <form xml:lang="la">— Villosus.</form>
               <sense xml:id="sn_vandelli_1678">
                 <s>Cercado de <term lemma="vilo" norm="vilos" msd="plural" senseNumber="2"
-                    ref="http://dicbio.fflch.usp.br/recurso/entry_vilo_sense2"
+                    ref="https://dicbio.fflch.usp.br/recurso/entry_vilo_sense2"
                     xml:id="t_vandelli_0212">villos</term>, ou de muitos pellos sem ordem. Sphinx.
                   Phalaena.</s></sense>
             </entry>
@@ -10021,7 +10021,7 @@
             <entry>
               <form xml:lang="la">— Distinctus.</form>
               <sense xml:id="sn_vandelli_1749"><s>Separado por meio de hum <term lemma="pedúnculo"
-                    senseNumber="2" ref="http://dicbio.fflch.usp.br/recurso/entry_pedunculo_sense2"
+                    senseNumber="2" ref="https://dicbio.fflch.usp.br/recurso/entry_pedunculo_sense2"
                     xml:id="t_vandelli_0227"> pedunculo</term>, ou especie de pescoço, na maior
                   parte dos <term lemma="inseto" norm="insetos" msd="plural"
                     xml:id="t_vandelli_0228">insectos</term>.</s></sense>
@@ -10920,7 +10920,7 @@
           <entry>
             <form xml:lang="la">AURITA.</form>
             <sense xml:id="sn_vandelli_1915"><s>Nas bivalves he quando tem <term lemma="aurícula"
-                  senseNumber="3" ref="http://dicbio.fflch.usp.br/recurso/entry_auricula_sense3"
+                  senseNumber="3" ref="https://dicbio.fflch.usp.br/recurso/entry_auricula_sense3"
                   xml:id="t_vandelli_0238">auricula</term>.</s>
               <s>Ostrea Pectines.</s>
               <s>V. Auricula.</s></sense>
@@ -10987,7 +10987,7 @@
             <form xml:lang="la">BYSSUS.</form>
             <sense xml:id="sn_vandelli_1926"><s>He huma especie de <term lemma="filamento"
                   msd="plural" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_filamento_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_filamento_sense2"
                   xml:id="t_vandelli_0242">filamentos</term>, que <pb xml:id="pb_vandelli_0134"
                   n="128"
                   facs="https://ia800403.us.archive.org/BookReader/BookReaderImages.php?zip=/14/items/diccionariodost00vand/diccionariodost00vand_jp2.zip&amp;file=diccionariodost00vand_jp2/diccionariodost00vand_0142.jp2&amp;id=diccionariodost00vand"
@@ -11049,7 +11049,7 @@
           <entry>
             <form xml:lang="la">CANCELLI.</form>
             <sense xml:id="sn_vandelli_1936"><s>He huma rede grossa sobre a <term senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_epiderme_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_epiderme_sense2"
                   xml:id="t_vandelli_0243">epiderme</term>, ou periosteo de certas
               conchas.</s></sense>
           </entry>
@@ -11377,7 +11377,7 @@
           <entry>
             <form xml:lang="la">CIRRI.</form>
             <sense xml:id="sn_vandelli_2001"><s>Saõ os <term lemma="filamento" msd="plural"
-                  senseNumber="2" ref="http://dicbio.fflch.usp.br/recurso/entry_filamento_sense2"
+                  senseNumber="2" ref="https://dicbio.fflch.usp.br/recurso/entry_filamento_sense2"
                   xml:id="t_vandelli_0245">filamentos</term> das conchas multivalves. Lepas.</s>
               <s>Tab. XIII. fig. 2. d.</s></sense>
             <sense xml:id="sn_vandelli_2002"><s>Ou tambem nos Molluscos saõ de algum modo
@@ -12265,7 +12265,7 @@
             <form xml:lang="la">ISTHMUM.</form>
             <sense xml:id="sn_vandelli_2174"><s>Isthmo, á semelhança da lingua de terra, que se acha
                 entre dous mares, he a divizaõ, que se observa em cada <term lemma="diafragma"
-                  senseNumber="2" ref="http://dicbio.fflch.usp.br/recurso/entry_diafragma_sense2"
+                  senseNumber="2" ref="https://dicbio.fflch.usp.br/recurso/entry_diafragma_sense2"
                   xml:id="t_vandelli_0262">diaphragma</term>, que divide a cavidade do
               Nautilus.</s></sense>
           </entry>
@@ -13302,7 +13302,7 @@
           <entry>
             <form xml:lang="la">RETICULUM.</form>
             <sense xml:id="sn_vandelli_2383"><s>Dezenho natural sobre a <term senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_epiderme_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_epiderme_sense2"
                   xml:id="t_vandelli_0277">epiderme</term> da concha feito por linhas
               córadas.</s></sense>
           </entry>
@@ -13402,7 +13402,7 @@
             <form xml:lang="la">SIPHO tubo cylindrico.</form>
             <sense xml:id="sn_vandelli_2402"><s>Tubo cylindrico, ou canal cylindrico, que attravessa
                 de parte a parte os <term lemma="diafragma" msd="plural" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_diafragma_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_diafragma_sense2"
                   xml:id="t_vandelli_0279">diafragmas</term>, ou divisoẽs das conchas, ̃q tem muitas
                 cavidades.</s></sense>
             <entry>
@@ -13897,7 +13897,7 @@
               <form xml:lang="la">— Filamentosa, calcaria.</form>
               <sense xml:id="sn_vandelli_2504">
                 <s>Composta de <term lemma="filamento" msd="plural" senseNumber="2"
-                    ref="http://dicbio.fflch.usp.br/recurso/entry_filamento_sense2"
+                    ref="https://dicbio.fflch.usp.br/recurso/entry_filamento_sense2"
                     xml:id="t_vandelli_0284">filamentos</term>, e de substancia calcaria.
                   Corallina.</s></sense>
             </entry>
@@ -14435,7 +14435,7 @@
                     xml:id="pb_vandelli_0169" n="163"
                     facs="https://ia800403.us.archive.org/BookReader/BookReaderImages.php?zip=/14/items/diccionariodost00vand/diccionariodost00vand_jp2.zip&amp;file=diccionariodost00vand_jp2/diccionariodost00vand_0177.jp2&amp;id=diccionariodost00vand"
                   />dissepimentos, ou especie de <term lemma="diafragma" msd="plural"
-                    senseNumber="2" ref="http://dicbio.fflch.usp.br/recurso/entry_diafragma_sense2"
+                    senseNumber="2" ref="https://dicbio.fflch.usp.br/recurso/entry_diafragma_sense2"
                     xml:id="t_vandelli_0294">diafragmas</term> furados. Nautilus.</s></sense>
             </entry>
             <entry>
@@ -14481,7 +14481,7 @@
                 <s>Coroada de <term lemma="tubérculo" norm="tubérculos" msd="plural"
                     xml:id="t_vandelli_0295">tuberculos</term> redondos, e elevados, como <term
                     lemma="papila" norm="papilas" msd="plural" senseNumber="3"
-                    ref="http://dicbio.fflch.usp.br/recurso/entry_papila_sense3"
+                    ref="https://dicbio.fflch.usp.br/recurso/entry_papila_sense3"
                     xml:id="t_vandelli_0296">papillas</term>.</s>
                 <s>Buccinum auricularia.</s>
               </sense>
@@ -14863,7 +14863,7 @@
               <sense xml:id="sn_vandelli_2687">
                 <s>Com muitos thalamos ou cavidades, ou conchas divididas por varios <term
                     lemma="diafragma" msd="plural" senseNumber="2"
-                    ref="http://dicbio.fflch.usp.br/recurso/entry_diafragma_sense2"
+                    ref="https://dicbio.fflch.usp.br/recurso/entry_diafragma_sense2"
                     xml:id="t_vandelli_0301">diafragmas</term>. Nautilus.</s></sense>
             </entry>
             <entry>
@@ -14991,7 +14991,7 @@
               <form xml:lang="la">— Subaurita.</form>
               <sense xml:id="sn_vandelli_2711">
                 <s>Tendo hum principio de <term lemma="aurícula" senseNumber="3"
-                    ref="http://dicbio.fflch.usp.br/recurso/entry_auricula_sense3"
+                    ref="https://dicbio.fflch.usp.br/recurso/entry_auricula_sense3"
                     xml:id="t_vandelli_0305"> auricula</term>.</s></sense>
             </entry>
             <entry>
@@ -15870,7 +15870,7 @@
             <p xml:id="p_vandelli_0041"><s>Fig. 20.</s>
               <s xml:id="s_vandelli_0024">Trochus maculatus. Concha conica; a. base com pequenos
                 inchaços, a maneira de <term lemma="papila" norm="papilas" msd="plural"
-                  senseNumber="3" ref="http://dicbio.fflch.usp.br/recurso/entry_papila_sense3"
+                  senseNumber="3" ref="https://dicbio.fflch.usp.br/recurso/entry_papila_sense3"
                   xml:id="t_vandelli_0326">papillas</term>, b. b. giros cubertos com <term
                   lemma="tubérculo" norm="tubérculos" msd="plural" xml:id="t_vandelli_0327"
                   >tuberculos</term> miudos, dispostos como as telhas, o ventre inferiormente quasi
@@ -15906,7 +15906,7 @@
               <s xml:id="s_vandelli_0026">Haliotis parva. Concha oval de figura de orelha, estriada
                 como a letra X, ou em aspa; a. o dorso, ou costas do ventre circumdado com angulo
                 levantado, parallelo, com buracos, que occupaõ o <term senseNumber="3"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_disco_sense3"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_disco_sense3"
                   xml:id="t_vandelli_0329">disco</term>. b. b. espira quasi impercetivel,
                 lateral.</s></p>
             <p xml:id="p_vandelli_0048">Fig. 26. <s>Murex saxatilis.</s>
@@ -15967,7 +15967,7 @@
               <s>A charneira, ou cardo sem dentes, e excavado no meio para huma covinha de figura
                 oval.</s>
               <s>Ostrea Pallium a. a covinha da charneira concava, oval, b. a <term lemma="aurícula"
-                  senseNumber="3" ref="http://dicbio.fflch.usp.br/recurso/entry_auricula_sense3"
+                  senseNumber="3" ref="https://dicbio.fflch.usp.br/recurso/entry_auricula_sense3"
                   xml:id="t_vandelli_0331">auricula</term> superior inteira, c. a inferior mais
                 sahida para fóra, como cortada, d. inferiormente a base quasi com dentes.</s></p>
             <p xml:id="p_vandelli_0058">Fig. 8. <s>Donax.</s>
@@ -16088,7 +16088,7 @@
                 concha, d. e. o <pb xml:id="pb_vandelli_0193" n="187"
                   facs="https://ia800403.us.archive.org/BookReader/BookReaderImages.php?zip=/14/items/diccionariodost00vand/diccionariodost00vand_jp2.zip&amp;file=diccionariodost00vand_jp2/diccionariodost00vand_0201.jp2&amp;id=diccionariodost00vand"
                   /><term senseNumber="3"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_disco_sense3"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_disco_sense3"
                   xml:id="t_vandelli_0334">disco</term> f. f. f. a orla, g. h. a margem anterior, h.
                 i. margem inferior, i. k. margem posterior, k. g. margem superior.</s></p>
             <p xml:id="p_vandelli_0080">Fig. 18. <s>Cardium pectinatum.</s>
@@ -17241,7 +17241,7 @@
               <s>Gallium uliginosum.</s></p>
             <p xml:id="p_vandelli_0349"><s>— Adpressa.</s>
               <s>Quando o meio, ou <term senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
                   xml:id="t_vandelli_0600">disco</term> da <term xml:id="t_vandelli_0601">
                   folha</term> se approxima, ou se une ao mesmo <term xml:id="t_vandelli_0602"
                   >caule</term>.</s>
@@ -17308,7 +17308,7 @@
             <p xml:id="p_vandelli_0366"><s>— Radicata.</s>
               <s>Quando as mesmas <term lemma="folha" msd="plural" xml:id="t_vandelli_0614"
                   >folhas</term> lançaõ no <term senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
                   xml:id="t_vandelli_0615">disco</term> inferior raizes como em algumas
               Algas.</s></p>
             <p xml:id="p_vandelli_0367"><s>— Radicantia.</s>
@@ -17430,7 +17430,7 @@
               <s>Eupatorium cannabinum.</s></p>
             <p xml:id="p_vandelli_0394"><s>— Auritum.</s>
               <s>Reprezenta a figura de huma <term lemma="aurícula" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_auricula_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_auricula_sense2"
                   xml:id="t_vandelli_0657">auricula</term>, ou orelha.</s>
               <s>Jungermania complanata.</s></p>
             <p xml:id="p_vandelli_0395"><s>— Pubescens.</s>
@@ -17648,7 +17648,7 @@
                   >folha</term> em quanto á sua margem.</s></p>
             <p xml:id="p_vandelli_0447"><s>Por margem da <term xml:id="t_vandelli_0708">folha</term>
                 entendem-se todos os lados exteriores, naõ fallando do <term senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
                   xml:id="t_vandelli_0709">disco</term>.</s></p>
             <p xml:id="p_vandelli_0448"><s>— a.) Integerrimum fig. 42.</s>
               <s><term lemma="folha" xml:id="t_vandelli_0710">Folha</term> destituida de incizuras,
@@ -17720,7 +17720,7 @@
               <s>Sendo a margem <term lemma="cartilagíneo" norm="cartilagínea"
                   msd="feminino singular" xml:id="t_vandelli_0721">cartilaginea</term>, differente
                 da substancia do <term senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
                   xml:id="t_vandelli_0722">disco</term>, ou da superficie, Sedum.</s></p>
           </div>
           <div type="item" n="45">
@@ -17793,7 +17793,7 @@
               <s>Gallium uliginosum.</s></p>
             <p xml:id="p_vandelli_0485"><s>— Cirrhosum, cirrhatum. fig. 72. 73.</s>
               <s>Terminando em <term lemma="cirro" norm="cirros" msd="plural" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_cirro_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_cirro_sense2"
                   xml:id="t_vandelli_0734">cirrhos</term> no apice, isto he, em varios <term
                   lemma="filamento" msd="plural" xml:id="t_vandelli_0735">filamentos</term>, por
                 meio dos quaes sobem por outros corpos. Lathyrus.</s>
@@ -17876,7 +17876,7 @@
             <p xml:id="p_vandelli_0503"><s>— Rugosum. fg. 51.</s>
               <s>As veias da <term xml:id="t_vandelli_0756">folha</term> se contrahem de tal sorte,
                 que comprimindo o <term senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
                   xml:id="t_vandelli_0757">disco</term>, este sobresahe; isto he, eleva-se mais, que
                 os mesmos lados da <term xml:id="t_vandelli_0758">folha</term>.</s>
               <s>Primula veris.</s></p>
@@ -17884,14 +17884,14 @@
               facs="https://ia800403.us.archive.org/BookReader/BookReaderImages.php?zip=/14/items/diccionariodost00vand/diccionariodost00vand_jp2.zip&amp;file=diccionariodost00vand_jp2/diccionariodost00vand_0238.jp2&amp;id=diccionariodost00vand"/>
             <p xml:id="p_vandelli_0504"><s>— Bullatum.</s>
               <s>Sobresahindo de entre as rugas para parte do <term senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
                   xml:id="t_vandelli_0759">disco</term>, ou da superficies da <term
                   xml:id="t_vandelli_0760">folha</term>, de figura conica pela parte superior, e
                 concava pela inferior.</s>
               <s>Salvia: Ocymum basìlicum.</s></p>
             <p xml:id="p_vandelli_0505"><s>— Lacunosum.</s>
               <s>A <term xml:id="t_vandelli_0761">folha</term>, que tem varias excavaçoens, ou o
-                  <term senseNumber="2" ref="http://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
+                  <term senseNumber="2" ref="https://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
                   xml:id="t_vandelli_0762">disco</term> entre as veias está abaixado.</s>
               <s>Lichen saxatilis.</s></p>
             <p xml:id="p_vandelli_0506"><s>— Avenium.</s>
@@ -17908,7 +17908,7 @@
               <s>Mesembryanthemum cristallinum.</s></p>
             <p xml:id="p_vandelli_0509"><s>— Papulosum.</s>
               <s>Constando de <term lemma="tubérculo" norm="tubérculos" msd="plural" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_tuberculo_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_tuberculo_sense2"
                   xml:id="t_vandelli_0765">tuberculos</term> algumas vezes côrados, mas naõ
                 carnozos, ou coberta de pontos á maneira de bexiga.</s></p>
             <p xml:id="p_vandelli_0510"><s>— Viscidum.</s>
@@ -17947,21 +17947,21 @@
             <p xml:id="p_vandelli_0517"><s>— Scabrum, s: asperum.</s>
               <s><term lemma="folha" xml:id="t_vandelli_0772">Folha</term> revestida de <term
                   lemma="tubérculo" norm="tubérculos" msd="plural" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_tuberculo_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_tuberculo_sense2"
                   xml:id="t_vandelli_0773">tuberculos</term> algum tanto duros, espalhados pelo seu
-                  <term senseNumber="2" ref="http://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
+                  <term senseNumber="2" ref="https://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
                   xml:id="t_vandelli_0774">disco</term> ou superficie.</s>
               <s>Gallium aparine.</s></p>
             <p xml:id="p_vandelli_0518"><s>— Hispidum. fig. 49.</s>
               <s>Havendo sedas de <term senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
                   xml:id="t_vandelli_0775">disco</term>, ou na superficie da <term
                   xml:id="t_vandelli_0776">folha</term>, que sejaõ algum tanto duras, rijas,
                 asperas, e quebradiças.</s>
               <s>Echium vulgare.</s></p>
             <p xml:id="p_vandelli_0519"><s>— Aculeatum.</s>
               <s>Estando o <term senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
                   xml:id="t_vandelli_0777">disco</term> cheio de espinhos rijos, e picantes.</s>
               <s>Gallium uliginosum.</s>
               <s>Solanum indicum.</s></p>
@@ -18005,13 +18005,13 @@
               <s>Aloe succotrina.</s></p>
             <p xml:id="p_vandelli_0530"><s>— Concavum, excavatum.</s>
               <s>A margem ou lado mais restricto obriga o <term senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
                   xml:id="t_vandelli_0787">disco</term> da <term xml:id="t_vandelli_0788"
                   >folha</term> a ser concavo.</s>
               <s>Convolvulus coeruleus.</s></p>
             <p xml:id="p_vandelli_0531"><s>— Convexum.</s>
               <s>Sendo o <term senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
                   xml:id="t_vandelli_0789">disco</term> superior da <term xml:id="t_vandelli_0790"
                   >folha</term> mais elevado, ou convexo.</s>
               <s>Hyacinthus muscari.</s></p>
@@ -18020,25 +18020,25 @@
                 apertados, e estaõ estendidos para o apice.</s>
               <s>Geranium africanum.</s></p>
             <p xml:id="p_vandelli_0533"><s>— Plicatum. fig. 37.</s>
-              <s>O <term senseNumber="2" ref="http://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
+              <s>O <term senseNumber="2" ref="https://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
                   xml:id="t_vandelli_0792">disco</term> da <term xml:id="t_vandelli_0793"
                   >folha</term> sobe, e desce para a margem formando assim varios angulos, e muitas
                 pregas.</s>
               <s>Alchemilla vulgaris.</s></p>
             <p xml:id="p_vandelli_0534"><s>— Undulatum.</s>
               <s>Subindo, e descendo o <term senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
                   xml:id="t_vandelli_0794">disco</term> da <term xml:id="t_vandelli_0795"
                   >folha</term> convexamente até a margem.</s>
               <s>Rumex crispus, Inula pulicaria.</s></p>
             <p xml:id="p_vandelli_0535"><s>— Undatum.</s>
-              <s>O <term senseNumber="2" ref="http://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
+              <s>O <term senseNumber="2" ref="https://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
                   xml:id="t_vandelli_0796">disco</term> da <term xml:id="t_vandelli_0797"
                   >folha</term> forma varias dobras obtusas, e alternadas.</s></p>
             <p xml:id="p_vandelli_0536"><s>— Crispum. fig. 39.</s>
               <s><term lemma="folha" xml:id="t_vandelli_0798">Folha</term> monstruosa, pois he
                 quando a margem da <term xml:id="t_vandelli_0799">folha</term> sahe maior do que o
-                  <term senseNumber="2" ref="http://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
+                  <term senseNumber="2" ref="https://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
                   xml:id="t_vandelli_0800">disco</term> admitte, de maneira que a margem he as
                 ondas.</s>
               <s>Malva crispa.</s></p>
@@ -18079,7 +18079,7 @@
               <s>Allium cepa.</s></p>
             <p xml:id="p_vandelli_0547"><s>— Depressum.</s>
               <s>A <term xml:id="t_vandelli_0809">folha</term> he mais funda no <term
-                  senseNumber="2" ref="http://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
+                  senseNumber="2" ref="https://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
                   xml:id="t_vandelli_0810">disco</term>, que nos lados.</s></p>
             <p xml:id="p_vandelli_0548"><s>— Compressum.</s>
               <s><term lemma="folha" xml:id="t_vandelli_0811">Folha</term>, cujos lados comprimem de
@@ -18090,7 +18090,7 @@
               <s>Antirrbinum linaria.</s></p>
             <p xml:id="p_vandelli_0550"><s>— Carinatum.</s>
               <s>A superficie interior ou <term senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
                   xml:id="t_vandelli_0814">disco</term> da <term xml:id="t_vandelli_0815"
                   >folha</term> elevada longitudinalmente á mesma maneira de quilha.</s>
               <s>Gallium aparine.</s></p>
@@ -18129,7 +18129,7 @@
             <p xml:id="p_vandelli_0557"><s>— Anceps.</s>
               <s>Tendo dous angulos <term lemma="longitudinal" norm="longitudinais" msd="plural"
                   xml:id="t_vandelli_0823">longitudinaes</term>, prominentes, oppostos, e o <term
-                  senseNumber="2" ref="http://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
+                  senseNumber="2" ref="https://dicbio.fflch.usp.br/recurso/entry_disco_sense2"
                   xml:id="t_vandelli_0824">disco</term> mais convexo.</s>
               <s>Cyperus flavescens.</s></p>
             <p xml:id="p_vandelli_0558"><s>— Lingulatum, linguiforme.</s>
@@ -18277,12 +18277,12 @@
             <p xml:id="p_vandelli_0587"><s>— Pinnatum, cirrhosum. fig. 72. 73.</s>
               <s><term lemma="folha" xml:id="t_vandelli_0874">Folha</term> pinnata, que acaba com
                   <term lemma="cirro" norm="cirro" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_cirro_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_cirro_sense2"
                   xml:id="t_vandelli_0875">cirrho</term>, ou ello. Lathyrus.</s></p>
             <p xml:id="p_vandelli_0588"><s>— Pinnatum abruptum. fig. 69.</s>
               <s>He a <term xml:id="t_vandelli_0876">folha</term> pinnata acabando sem <term
                   lemma="cirro" norm="cirro" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_cirro_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_cirro_sense2"
                   xml:id="t_vandelli_0877">cirrho</term>, ou ello, nem pequena <term
                   xml:id="t_vandelli_0878">folha</term> na sua extremidade.</s>
               <s>Abrus precatarius.</s></p>
@@ -18555,10 +18555,10 @@
               <s>Phaseolus, Bryonia, Pisum.</s></p>
             <p xml:id="p_vandelli_0658"><s>Capreoli, carbiculae, viticuli: O mesmo, que os <term
                   lemma="cirro" norm="cirros" msd="plural" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_cirro_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_cirro_sense2"
                   xml:id="t_vandelli_0953">cirrhos</term>.</s>
               <s>Ou he o <term senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_cirro_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_cirro_sense2"
                   xml:id="t_vandelli_0954">cirro</term>.</s></p>
             <p xml:id="p_vandelli_0659"><s>— a) Axillaris.</s>
               <s>No angulo superior, que forma a <term xml:id="t_vandelli_0955">folha</term>, ou o
@@ -18660,7 +18660,7 @@
           <div type="item" n="82">
             <p xml:id="p_vandelli_0686">82. <s>d.) Glandulae. fig. 118. c. 119.</s>
               <s>Saõ humas <term lemma="papila" norm="papilas" msd="plural" senseNumber="3"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_papila_sense3"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_papila_sense3"
                   xml:id="t_vandelli_0968">papillas</term>, ou pequenas eminencias redondas, que
                 separaõ hum humor nas incisuras das <term lemma="folha" msd="plural"
                   xml:id="t_vandelli_0969">folhas</term>, mais inferiores, Salix alba.</s>
@@ -18831,7 +18831,7 @@
                 Hibiscus.</s></p>
             <p xml:id="p_vandelli_0733"><s>— Cirrhiferus.</s>
               <s>Tendo <term lemma="cirro" norm="cirro" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_cirro_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_cirro_sense2"
                   xml:id="t_vandelli_1008">cirrho</term>, ou ello (76) Vitis, Cardiospermum.</s></p>
             <p xml:id="p_vandelli_0734"><s>— Terminalis.</s>
               <s>Que está na extremidade do <term xml:id="t_vandelli_1009">caule</term>, ou do
@@ -20423,12 +20423,12 @@
               <s>Fritillaria imperialis.</s></p>
             <p xml:id="p_vandelli_1244"><s>— Uni-bi-tri-multi-capsularis.</s>
               <s>Saõ huma, duas tres, ou muitas <term lemma="cápsula" norm="cápsulas" msd="plural"
-                  senseNumber="2" ref="http://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
+                  senseNumber="2" ref="https://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
                   xml:id="t_vandelli_1306">capsulas</term> unidas na base, as quaes se distinguem
                 bem pela parte externa.</s></p>
             <p xml:id="p_vandelli_1245"><s>— Unicapsularis.</s>
               <s>De huma <term lemma="cápsula" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
                   xml:id="t_vandelli_1307">capsula</term>. Lychnis.</s></p>
             <p xml:id="p_vandelli_1246"><s>— Bicapsularis.</s>
               <s>De duas. Pæonia. Asclepias.</s></p>
@@ -20441,13 +20441,13 @@
             <p xml:id="p_vandelli_1250"><s>— Multicapsularis.</s>
               <s>De muitas. Caltha.</s></p>
             <p xml:id="p_vandelli_1251"><s>Partes da <term lemma="cápsula" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
                   xml:id="t_vandelli_1308">capsula</term>.</s></p>
             <p xml:id="p_vandelli_1252"><s>Valvulæ. fig. 160. a. As valvas, ou paredes do fruto, que
                 o cobrem externamente; estas paredes unem-se por meio de suturas.</s></p>
             <p xml:id="p_vandelli_1253"><s>— Uni-bi-tri-quadri-multi-valvae.</s>
               <s><term lemma="cápsula" norm="Cápsula" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
                   xml:id="t_vandelli_1309">Capsula</term> de huma, <pb xml:id="pb_vandelli_0279"
                   n="273"
                   facs="https://ia800403.us.archive.org/BookReader/BookReaderImages.php?zip=/14/items/diccionariodost00vand/diccionariodost00vand_jp2.zip&amp;file=diccionariodost00vand_jp2/diccionariodost00vand_0287.jp2&amp;id=diccionariodost00vand"
@@ -20463,16 +20463,16 @@
             <p xml:id="p_vandelli_1258"><s>Loculamenta. fig. 160. d. Saõ <term lemma="concameração"
                   norm="concamerações" msd="plural" xml:id="t_vandelli_1310">concameraçoens</term>,
                 ou cavidades vazias no interior da <term lemma="cápsula" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
                   xml:id="t_vandelli_1311">capsula</term> para conter as <term lemma="semente"
                   msd="plural" xml:id="t_vandelli_1312">sementes</term>.</s></p>
             <p xml:id="p_vandelli_1259"><s>— Uni-bi-tri-multilocularis.</s>
               <s>Denomina-se a <term lemma="cápsula" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
                   xml:id="t_vandelli_1313">capsula</term> pelo numero de taes cavidades.</s></p>
             <p xml:id="p_vandelli_1260"><s>— Unilocularis.</s>
               <s><term lemma="cápsula" norm="Cápsula" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
                   xml:id="t_vandelli_1314">Capsula</term>, que tem sómente huma cavidade.
                 Primula.</s></p>
             <p xml:id="p_vandelli_1261"><s>— Bilocularis.</s>
@@ -20493,16 +20493,16 @@
               <s>De muitas. Nymphæa.</s></p>
             <p xml:id="p_vandelli_1269"><s>Dissepimenta, fig. 160. b. Especies de <term
                   lemma="diafragma" msd="plural" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_diafragma_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_diafragma_sense2"
                   xml:id="t_vandelli_1315">diafragmas</term>, ou paredes interiores da <term
                   lemma="cápsula" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
                   xml:id="t_vandelli_1316">capsula</term>, ou fruto, as quaes o dividem internamente
                 em varias cavidades, ou <term lemma="concameração" norm="concamerações" msd="plural"
                   xml:id="t_vandelli_1317">concameraçoens</term>.</s></p>
             <p xml:id="p_vandelli_1270"><s>— Parallelum.</s>
               <s>Sendo parallelo ás paredes, ou valvas externas da <term lemma="cápsula"
-                  senseNumber="2" ref="http://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
+                  senseNumber="2" ref="https://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
                   xml:id="t_vandelli_1318">capsula</term>. Lunaria.</s></p>
             <p xml:id="p_vandelli_1271"><s>— Transversale.</s>
               <s>Posto á través das valvas concavas.</s></p>
@@ -20515,24 +20515,24 @@
               facs="https://ia800403.us.archive.org/BookReader/BookReaderImages.php?zip=/14/items/diccionariodost00vand/diccionariodost00vand_jp2.zip&amp;file=diccionariodost00vand_jp2/diccionariodost00vand_0288.jp2&amp;id=diccionariodost00vand"/>
             <p xml:id="p_vandelli_1274"><s>— Di-tri-cocca.</s>
               <s>He a <term lemma="cápsula" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
                   xml:id="t_vandelli_1320">capsula</term> bi-tri-locular, que naõ contem em cada
                 cavidade mais que huma <term xml:id="t_vandelli_1321">semente</term>.</s></p>
             <p xml:id="p_vandelli_1275"><s>— Di-cocca. Mercurialis.</s></p>
             <p xml:id="p_vandelli_1276"><s>— Tricocca.</s>
               <s><term lemma="cápsula" norm="Cápsula" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
                   xml:id="t_vandelli_1322">Capsula</term> com tres nós prominentes, ou elevados, e
                 dividida internamente em tres loculamentos, ou cavidades.</s>
               <s>Euphorbia Esula. Ricinus.</s></p>
             <p xml:id="p_vandelli_1277"><s>— Didyma.</s>
               <s><term lemma="cápsula" norm="Cápsula" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
                   xml:id="t_vandelli_1323">Capsula</term>, que tem externamente duas
               corcovas.</s></p>
             <p xml:id="p_vandelli_1278"><s>As <term lemma="semente" msd="plural"
                   xml:id="t_vandelli_1324">sementes</term> na <term lemma="cápsula" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
                   xml:id="t_vandelli_1325">capsula</term> estaõ pegadas, ou na parte superior, ou na
                 inferior, ou no meio, ou lateralmente a humas especies de traves.</s></p>
           </div>
@@ -20576,12 +20576,12 @@
           <div type="item" n="141">
             <p xml:id="p_vandelli_1294">141. <s>Dissepimentum.</s>
               <s>O <term senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_diafragma_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_diafragma_sense2"
                   xml:id="t_vandelli_1331">diafragma</term>, ou parede interna da <term
                   lemma="síliqua" xml:id="t_vandelli_1332">siliqua</term>. (139)</s></p>
             <p xml:id="p_vandelli_1295"><s>— Parallelum.</s>
               <s>Quando a superficie, ou <term xml:id="t_vandelli_1333">disco</term> do <term
-                  senseNumber="2" ref="http://dicbio.fflch.usp.br/recurso/entry_diafragma_sense2"
+                  senseNumber="2" ref="https://dicbio.fflch.usp.br/recurso/entry_diafragma_sense2"
                   xml:id="t_vandelli_1334">diafragma</term> está opposto ao <term
                   xml:id="t_vandelli_1335">disco</term> da valva. Lunaria. Draba.</s></p>
             <p xml:id="p_vandelli_1296"><s>— Transversum, coutrarium.</s>
@@ -20652,10 +20652,10 @@
             <p xml:id="p_vandelli_1320">145. <s>Pomum. fig. 156.</s>
               <s>Pera, maçã, he hum fruto cheio de carne, ou <term xml:id="t_vandelli_1344"
                   >polpa</term>, que cerca a <term lemma="cápsula" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
                   xml:id="t_vandelli_1345">capsula</term>, que está no meio; ou he fruto, que está
                 cheio, sem valva, que contem huma <term lemma="cápsula" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
                   xml:id="t_vandelli_1346">capsula</term>. (139)</s></p>
             <p xml:id="p_vandelli_1321"><s>Pela figura.</s></p>
             <p xml:id="p_vandelli_1322"><s>— Turbinatum. (139) Pyrus communis.</s></p>
@@ -20664,7 +20664,7 @@
               <s>Pyrus malus.</s></p>
             <p xml:id="p_vandelli_1324"><s>— Loculamentis 1-2-3-4-5-loculare.</s>
               <s>Pelas cavidades que a sua <term lemma="cápsula" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
                   xml:id="t_vandelli_1347">capsula</term> tem.</s></p>
             <pb xml:id="pb_vandelli_0283" n="277"
               facs="https://ia800403.us.archive.org/BookReader/BookReaderImages.php?zip=/14/items/diccionariodost00vand/diccionariodost00vand_jp2.zip&amp;file=diccionariodost00vand_jp2/diccionariodost00vand_0291.jp2&amp;id=diccionariodost00vand"/>
@@ -20678,7 +20678,7 @@
             <p xml:id="p_vandelli_1326">146. <s>Bacca. fig. 158.</s>
               <s>Baga, fruto cheio, sem volvas, que contem <term lemma="semente" msd="plural"
                   xml:id="t_vandelli_1350">sementes</term> sem <term lemma="cápsula" senseNumber="2"
-                  ref="http://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
+                  ref="https://dicbio.fflch.usp.br/recurso/entry_capsula_sense2"
                   xml:id="t_vandelli_1351">capsula</term>.</s>
               <s>Vitis suculenta. Solanum.</s></p>
             <p xml:id="p_vandelli_1327"><s>A baga denomina-se pelo numero das <term lemma="semente"

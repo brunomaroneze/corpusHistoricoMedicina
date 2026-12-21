@@ -825,7 +825,7 @@
         <p xml:id="p_santucci_0267"><s>Glandulas Prostratas.</s></p>
         <p xml:id="p_santucci_0268"><s>Ductos pequeninos das glandulas, que apparecem aos lados da
               <term lemma="carúncula" senseNumber="2"
-              ref="http://dicbio.fflch.usp.br/recurso/entry_caruncula_sense2"
+              ref="https://dicbio.fflch.usp.br/recurso/entry_caruncula_sense2"
               xml:id="t_santucci_0012">caruncula</term>.</s></p>
         <p xml:id="p_santucci_0269"><s>Musculos acceleradores.</s></p>
         <p xml:id="p_santucci_0270"><s>Glandulas conglomeradas, cujos ductos escorrem pelo cano da
@@ -842,11 +842,11 @@
             bexiga ourinaria.</s></p>
         <p xml:id="p_santucci_0276"><s>Figura terceira mostra hũ rim aberto pelo meyo, onde se vê as
               <term lemma="carúncula" norm="carúnculas" msd="plural" senseNumber="3"
-              ref="http://dicbio.fflch.usp.br/recurso/entry_caruncula_sense3"
+              ref="https://dicbio.fflch.usp.br/recurso/entry_caruncula_sense3"
               xml:id="t_santucci_0013">carunculas</term>, e a pelvi.</s></p>
         <p xml:id="p_santucci_0277"><s>Substancia do rim.</s></p>
         <p xml:id="p_santucci_0278"><s><term lemma="carúncula" norm="Carúnculas" msd="plural"
-              senseNumber="3" ref="http://dicbio.fflch.usp.br/recurso/entry_caruncula_sense3"
+              senseNumber="3" ref="https://dicbio.fflch.usp.br/recurso/entry_caruncula_sense3"
               xml:id="t_santucci_0014">Carunculas</term>, ou papillas dos rins.</s></p>
         <p xml:id="p_santucci_0279"><s>Vaso ourinario, ou pelvi.</s></p>
         <p xml:id="p_santucci_0280"><s>Orificios de alguns vasos ourinarios.</s></p>
@@ -2300,7 +2300,7 @@
           <p xml:id="p_santucci_0636">9 <s xml:id="s_santucci_0017">Nenhuma outra cousa saõ as
               unhas, senaõ muitos canosinhos, dispostos com certa ordem, pelos quaes, como por humas
               bainhas, passaõ os <term lemma="filamento" msd="plural" senseNumber="2"
-                ref="http://dicbio.fflch.usp.br/recurso/entry_filamento_sense2"
+                ref="https://dicbio.fflch.usp.br/recurso/entry_filamento_sense2"
                 xml:id="t_santucci_0050">filamentos</term> das <term lemma="papila" norm="papilas"
                 msd="feminino plural" xml:id="t_santucci_0051"> papillas</term> cutaneas.</s>
             <s>Estes canosinhos saõ de natureza cornea, dentro dos quaes está hum humor, o qual
@@ -3354,22 +3354,22 @@
           <note><s>Tem humas fistulas.</s></note>
           <p>3 <s>Entre os rins ha humas fistulas, que saõ como canosinhos, as quaes recebem em si
               estas papillas, que saindo da <term senseNumber="2"
-                ref="http://dicbio.fflch.usp.br/recurso/entry_pelve_sense2" xml:id="t_santucci_0105"
+                ref="https://dicbio.fflch.usp.br/recurso/entry_pelve_sense2" xml:id="t_santucci_0105"
                 >pelve</term> para os rins, lançaõ humas fibrasinhas por toda a parte, que vaõ
               aquelles molhos sobreditos, e aos vasos de sangue, talvez para que mais facilmente
               corraõ os fluidos.</s></p>
           <note><s>Os rins tem huma <term senseNumber="2"
-                ref="http://dicbio.fflch.usp.br/recurso/entry_pelve_sense2" xml:id="t_santucci_0107"
+                ref="https://dicbio.fflch.usp.br/recurso/entry_pelve_sense2" xml:id="t_santucci_0107"
                 >pelve</term>.</s>
             <s>Est 4 fig. 3. c. c.</s></note>
           <p>4 <s>A <term senseNumber="2"
-                ref="http://dicbio.fflch.usp.br/recurso/entry_pelve_sense2" xml:id="t_santucci_0106"
+                ref="https://dicbio.fflch.usp.br/recurso/entry_pelve_sense2" xml:id="t_santucci_0106"
                 >pelve</term> he a cavidade, que està junto ao concavo dos rins, a qual resulta da
               dilataçaõ dos vasos ureteres, nella pòde caber hum dedo polegar.</s></p>
           <note><s>Vasos ureteres Fig. 1. GGGG.</s></note>
           <note><s>Sua figura.</s></note>
           <p>5 <s>Os vasos ureteres saõ dous canos que sabem dos rins, continuados pela mesma <term
-                senseNumber="2" ref="http://dicbio.fflch.usp.br/recurso/entry_pelve_sense2"
+                senseNumber="2" ref="https://dicbio.fflch.usp.br/recurso/entry_pelve_sense2"
                 xml:id="t_santucci_0108">pelve</term>, e descem obliquamente em fórma da letra S
               pela regiaõ lombar à bexiga, na qual se metem junto à parte posterior do seu collo, e
               dahi passando obliquamente entre as suas membranas, se abrem quando chegaõ à cavidade
@@ -3407,7 +3407,7 @@
           <note><s>O uraco.</s>
             <s>Est. 2. fig. 1. e.</s></note>
           <p>8 <s>A bexiga ourinaria està na cavidade do hypogastrio, que se chama <term
-                senseNumber="1" ref="http://dicbio.fflch.usp.br/recurso/entry_pelve_sense1"
+                senseNumber="1" ref="https://dicbio.fflch.usp.br/recurso/entry_pelve_sense1"
                 xml:id="t_santucci_0109">pelve</term>: a sua parte superior, e mais larga, se chama
               fundo, do qual sabe o uracho, e vay para o embigo, e nos adultos o dito uracho serve
               de ligamento.</s>
@@ -3589,11 +3589,11 @@
             <s>Alèm dos ditos vasos, vaõ huns ramos pequenos dos Hypogastricos, e das partes
               pudendas aos Testiculos, e ao Escroto.</s>
             <s>Os nervos tambem, que vaõ aos testiculos, e ao Escroto, sahem dos plexos da <term
-                senseNumber="1" ref="http://dicbio.fflch.usp.br/recurso/entry_pelve_sense1"
+                senseNumber="1" ref="https://dicbio.fflch.usp.br/recurso/entry_pelve_sense1"
                 xml:id="t_santucci_0110">pelve</term>, e dos Lombares.</s></p>
           <note><s>Corpo Pampiniforme, e pyramidal. K</s></note>
           <note><s>Os nervos saõ do plexo da <term senseNumber="1"
-                ref="http://dicbio.fflch.usp.br/recurso/entry_pelve_sense1" xml:id="t_santucci_0111"
+                ref="https://dicbio.fflch.usp.br/recurso/entry_pelve_sense1" xml:id="t_santucci_0111"
                 >pelve</term>, e dos lombares.</s></note>
           <note><s>Bexigas seminaes Est. 4 fig. 1 fig. 2.</s>
             <s>Est. g fig 6.</s></note>
@@ -3665,7 +3665,7 @@
               natureza, que he a substancia do membro.</s>
             <s>A sua parte posterior por causa da sua figura he de alguns chamada <term
                 lemma="bulbo" senseNumber="2"
-                ref="http://dicbio.fflch.usp.br/recurso/entry_bulbo_sense2" xml:id="t_santucci_0112"
+                ref="https://dicbio.fflch.usp.br/recurso/entry_bulbo_sense2" xml:id="t_santucci_0112"
                 >Bulbo</term>.</s>
             <s xml:id="s_santucci_0054">A parte anterior revoltada, e estendida compoem a glande, ou
               cabeça do membro, chamada <term lemma="bálano" norm="Bálano" xml:id="t_santucci_0113"
@@ -7162,7 +7162,7 @@
           <p>8 <s>A substancia da medulla he certamente oleosa, naõ muito differente da gordura,
               porém he quasi liquida e està em muito saquinhos membranosos.</s>
             <s>Desta substancia oleosa, e <term lemma="medular" senseNumber="2"
-                ref="http://dicbio.fflch.usp.br/recurso/entry_medular_sense2"
+                ref="https://dicbio.fflch.usp.br/recurso/entry_medular_sense2"
                 xml:id="t_santucci_0131">medullar</term> necessitaõ os ossos, porque saindo dos seus
               pòros, tempéra com a sua untuosidade as particulas do sangue, que devem nutrir os
               mesmos ossos, e tambem serve para os conservar no seu temperamento, lubricando, e
@@ -7448,7 +7448,7 @@
           <p>17 <s xml:id="s_santucci_0071">Qualquer destes ossos das fontes exteriormente tem hum
               processo chamado mastoideo, ou mamillar, por causa de ser semelhante às <term
                 lemma="papila" norm="papilas" msd="feminino plural" senseNumber="2"
-                ref="http://dicbio.fflch.usp.br/recurso/entry_papila_sense2"
+                ref="https://dicbio.fflch.usp.br/recurso/entry_papila_sense2"
                 xml:id="t_santucci_0142">papillas</term> das tetas das vacas.</s>
             <s>Tem tambem outro appendix, algum tanto comprido, agudo, e delgado, cuja figura he
               semelhante à de hum ferro pontiagudo, que os Latinos chamaõ stylo, e por isso o dito
@@ -7854,7 +7854,7 @@
               articular os ossos innominados.</s></p>
           <note><s>Sua figura.</s></note>
           <note><s>Cavidade <term lemma="pelve" senseNumber="1"
-                ref="http://dicbio.fflch.usp.br/recurso/entry_pelve_sense1" xml:id="t_santucci_0150"
+                ref="https://dicbio.fflch.usp.br/recurso/entry_pelve_sense1" xml:id="t_santucci_0150"
                 >Pelve</term>.</s>
             <s>Est. 15 fig 1.</s></note>
           <p>11 <s>A figura do osso Sacro he triangular, a base he larga, ou dilatada na parte do
@@ -7863,7 +7863,7 @@
               grossos, e largos, mediante os quaes se une o osso Sacro aos ossos do Ilion.</s>
             <s>Internamente he concavo, e com isto ajuda a formar aquella cavidade chamada <term
                 lemma="pelve" senseNumber="1"
-                ref="http://dicbio.fflch.usp.br/recurso/entry_pelve_sense1" xml:id="t_santucci_0151"
+                ref="https://dicbio.fflch.usp.br/recurso/entry_pelve_sense1" xml:id="t_santucci_0151"
                 >Pelve</term>, e <pb xml:id="pb_santucci_0389" n="280"
                 facs="https://ia601409.us.archive.org/BookReader/BookReaderImages.php?zip=/17/items/anatomiadocorpoh01sant/anatomiadocorpoh01sant_jp2.zip&amp;file=anatomiadocorpoh01sant_jp2/anatomiadocorpoh01sant_0400.jp2&amp;id=anatomiadocorpoh01sant"
               />serve tambem para que naõ se offendaõ as partes, que ahi se contém.</s></p>
@@ -8815,7 +8815,7 @@
                 facs="https://ia601409.us.archive.org/BookReader/BookReaderImages.php?zip=/17/items/anatomiadocorpoh01sant/anatomiadocorpoh01sant_jp2.zip&amp;file=anatomiadocorpoh01sant_jp2/anatomiadocorpoh01sant_0449.jp2&amp;id=anatomiadocorpoh01sant"
               />estaõ compostas as paredes de cada hum dos canosinhos carnosos, saõ <term
                 lemma="filamento" msd="plural" senseNumber="2"
-                ref="http://dicbio.fflch.usp.br/recurso/entry_filamento_sense2"
+                ref="https://dicbio.fflch.usp.br/recurso/entry_filamento_sense2"
                 xml:id="t_santucci_0194">filamentos</term> minimos dos nervos.</s></p>
           <p>12 <s xml:id="s_santucci_0096">A todas, e a cada huma destas fibrasinhas carnosas se
               seguem continuados huns ramos mayores, e nervosos, distribuidos por cada hum dos <term
@@ -8843,12 +8843,12 @@
           <p>13 <s xml:id="s_santucci_0098">Pelos canosinhos carnosos livremente vay correndo o
               sangue antes que passe das arterias para as veas; e em quanto corre, as fibras se
               conservaõ extensas, e compridas, mas pelos <term lemma="filamento" msd="plural"
-                senseNumber="2" ref="http://dicbio.fflch.usp.br/recurso/entry_filamento_sense2"
+                senseNumber="2" ref="https://dicbio.fflch.usp.br/recurso/entry_filamento_sense2"
                 xml:id="t_santucci_0199">filamentos</term> nervosos, que compoem as paredes dos
               canosinhos, correm os espiritos animaes, que provém dos nervos.</s>
             <s xml:id="s_santucci_0099">Com tudo naõ havemos de conceber, que os mesmos espiritos
               correm por aquelles <term lemma="filamento" msd="plural" senseNumber="2"
-                ref="http://dicbio.fflch.usp.br/recurso/entry_filamento_sense2"
+                ref="https://dicbio.fflch.usp.br/recurso/entry_filamento_sense2"
                 xml:id="t_santucci_0200">filamentos</term>, como por canos livres, e totalmente
               iguaes, mas como por huns corpos esponjosos, e que tem varias cavidades desiguaes, e
               ainda que tenhaõ communicaçaõ entre si, com tudo pódem ahi mesmo deter os espiritos, e
@@ -8879,7 +8879,7 @@
               relaxaçaõ do <term lemma="músculo" xml:id="t_santucci_0202">musculo</term>, havemos de
               conceber os segmentos, ou partes das fibras, que constituem os canosinhos carnosos,
               como huns minimos articulos, os quaes dispostos direitamente, compoem o <term
-                senseNumber="2" ref="http://dicbio.fflch.usp.br/recurso/entry_filamento_sense2"
+                senseNumber="2" ref="https://dicbio.fflch.usp.br/recurso/entry_filamento_sense2"
                 xml:id="t_santucci_0203">filamento</term> inteiro.</s>
             <s xml:id="s_santucci_0102">Isto supposto he certo, que se estes arcos por alguma causa
               se estenderem muito, naõ ficaráõ curvos, como naturalmente devem ser em quanto os
@@ -9014,7 +9014,7 @@
           <p>8 <s xml:id="s_santucci_0117">Note-se, que todos os rectos principiaõ do buraco
               regular, que està no fundo da <term lemma="órbita" norm="Órbita"
                 xml:id="t_santucci_0229">Orbita</term>, e acabaõ no <term senseNumber="2"
-                ref="http://dicbio.fflch.usp.br/recurso/entry_bulbo_sense2" xml:id="t_santucci_0230"
+                ref="https://dicbio.fflch.usp.br/recurso/entry_bulbo_sense2" xml:id="t_santucci_0230"
                 >bulbo</term> do olho.</s></p>
         </div>
         <div type="capítulo" n="5">
