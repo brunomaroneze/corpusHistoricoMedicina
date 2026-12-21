@@ -16,13 +16,13 @@ Situações possíveis no CSV:
   sem_numero      página sem número impresso (página de rosto, verso etc.)
 
 Uso (exemplo para o Manual do Fazendeiro, de Imbert):
-  python scripts/tei_mapa_paginas.py corpus_digital/obras/fazendeiroimbert.txt \
+  python scripts/tei_mapa_paginas.py obras/fazendeiroimbert.txt \
       --imagens fazendeiroimbert_imagens --prefixo b29341152_ \
       --inicio-corpo "MANUAL DO FAZENDEIRO." \
       --romanas 5-18 --desloc-romanas 4 \
       --arabicas 1-340 --desloc-arabicas 22 \
       --sem-numero 7:rosto 8:verso_rosto \
-      --ajustes corpus_digital/obras/fazendeiroimbert_paginas_ajustes.csv
+      --ajustes obras/fazendeiroimbert_paginas_ajustes.csv
 """
 import argparse
 import csv

@@ -28,7 +28,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-OBRAS = Path(__file__).resolve().parent.parent / 'corpus_digital' / 'obras'
+OBRAS = Path(__file__).resolve().parent.parent / 'obras'
 TOKEN = re.compile(r'<!--.*?-->|<\?.*?\?>|<!\[CDATA\[.*?\]\]>|<[^>]+>|[^<]+', re.S)
 NOME = re.compile(r'</?\s*([\w:.-]+)')
 CARACTERE = re.compile(r'&[^;\s]+;|.', re.S)

@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "Se usar este córpus em sua pesquisa, cite-o conforme os dados abaixo. / If you use this corpus in your research, please cite it as below."
+title: "Corpus Histórico da Linguagem da Medicina em Português"
+type: dataset
+
+authors:
+  - family-names: "Finatto"
+    given-names: "Maria José Bocorny"
+    affiliation: "Universidade Federal do Rio Grande do Sul"
+    orcid: "https://orcid.org/0000-0002-6022-8408"
+  - family-names: "Maroneze"
+    given-names: "Bruno Oliveira"
+    affiliation: "Universidade Federal da Grande Dourados"
+    orcid: "https://orcid.org/0000-0002-2821-9448"
+
+# Atualizar a cada release, antes de criar a tag.
+version: "0.1.0"
+# date-released: "AAAA-MM-DD"
+# doi: 10.5281/zenodo.XXXXXXX
+
+license: CC-BY-4.0
+repository-code: "https://github.com/brunomaroneze/corpusHistoricoMedicina"
+url: "https://corpus.dicbio.org"
+
+keywords:
+  - "historical corpus"
+  - "historical linguistics"
+  - "terminology"
+  - "history of medicine"
+  - "digital humanities"
+  - "TEI-XML"
+
+abstract: >-
+  A corpus of historical printed works in Portuguese (18th and 19th
+  centuries) on medicine, anatomy, botany and natural history,
+  transcribed and annotated in TEI-XML.

@@ -7,12 +7,12 @@ import re
 
 # --- CONFIGURAÇÃO ---
 # Diretório onde os arquivos XML de entrada estão.
-# Assumindo que o script está na raiz do projeto e os XMLs estão em corpus_digital/obras/
-INPUT_DIR = Path(__file__).parent.parent / 'corpus_digital' / 'obras'
+# Assumindo que o script está na raiz do projeto e os XMLs estão em obras/
+INPUT_DIR = Path(__file__).parent.parent / 'obras'
 
 # Diretório onde os arquivos TXT de saída serão salvos.
 # Vamos criar uma nova pasta para manter as coisas organizadas.
-OUTPUT_DIR = Path(__file__).parent.parent / 'corpus_digital' / 'obras_txt'
+OUTPUT_DIR = Path(__file__).parent.parent / 'obras_txt'
 # --- FIM DA CONFIGURAÇÃO ---
 
 

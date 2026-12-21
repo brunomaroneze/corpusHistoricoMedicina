@@ -2,7 +2,7 @@
 Etapa 1 da conversão do Bluteau (Vocabulario Portuguez e Latino) para TEI:
 mapa de páginas.
 
-O texto-base é corpus_digital/obras/bluteauintegral.txt (um verbete por linha), que não
+O texto-base é obras/bluteauintegral.txt (um verbete por linha), que não
 traz paginação. As imagens e o OCR estão no Internet Archive (itens 002994-NN-completo).
 Este script localiza no TXT o ponto em que começa cada página (folha) do OCR:
 
@@ -20,8 +20,8 @@ linha do TXT (1-based), deslocamento do caractere na linha, votos e método. As 
 
 Uso:
   python scripts/bluteau_mapa_paginas.py --volume 1 --linhas 1-4349 --folha-inicial 118 \
-      --saida corpus_digital/obras/bluteau01_paginas.csv
-O OCR baixado fica em corpus_digital/obras/bluteau_ia/ (ignorado pelo git).
+      --saida obras/bluteau01_paginas.csv
+O OCR baixado fica em obras/bluteau_ia/ (ignorado pelo git).
 """
 import argparse
 import bisect
@@ -36,7 +36,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
-OBRAS = RAIZ / "corpus_digital" / "obras"
+OBRAS = RAIZ / "obras"
 CACHE = OBRAS / "bluteau_ia"
 
 

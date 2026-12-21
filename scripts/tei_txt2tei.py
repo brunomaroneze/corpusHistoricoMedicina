@@ -13,14 +13,14 @@ Não altera a transcrição, exceto:
 Não atribui xml:id (isso é feito depois da conferência).
 
 Uso (Manual do Fazendeiro, de Imbert):
-  python scripts/tei_txt2tei.py corpus_digital/obras/fazendeiroimbert.txt \
-      --mapa corpus_digital/obras/fazendeiroimbert_paginas.csv \
+  python scripts/tei_txt2tei.py obras/fazendeiroimbert.txt \
+      --mapa obras/fazendeiroimbert_paginas.csv \
       --sem-numero-linhas 7:1 8:12 \
-      --rosto 1-12 --rosto-xml corpus_digital/obras/fazendeiroimbert_rosto.xml \
+      --rosto 1-12 --rosto-xml obras/fazendeiroimbert_rosto.xml \
       --front-divs 16:dedication 40:introduction --assinaturas 35 \
       --inicio-corpo 79 --tabelas 3221-3595 \
       --back "3619:index:toc" "3705:subscribers:subscribers" \
-      --saida corpus_digital/obras/fazendeiroimbert.xml
+      --saida obras/fazendeiroimbert.xml
 """
 import argparse
 import csv

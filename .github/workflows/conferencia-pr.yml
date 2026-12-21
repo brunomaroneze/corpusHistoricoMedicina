@@ -11,7 +11,7 @@ concurrency:
 jobs:
   criar-pr:
     if: >-
-      github.repository == 'brunomaroneze/dicbio' &&
+      github.repository == 'brunomaroneze/corpusHistoricoMedicina' &&
       github.event.issue.state == 'open' &&
       startsWith(github.event.issue.title, '[Conferência]')
     runs-on: ubuntu-latest
@@ -33,7 +33,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -c "$RAMO"
-          git add corpus_digital/obras/*.xml revisao/conferidas
+          git add obras/*.xml revisao/conferidas
           git commit -F "$RUNNER_TEMP/commit.txt"
           git push --force origin "$RAMO"
           gh label create conferencia --color 1d76db 2>/dev/null || true

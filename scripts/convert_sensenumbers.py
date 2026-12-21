@@ -60,6 +60,6 @@ def converter_corpus_tei(pasta_entrada, pasta_saida):
 # --- CONFIGURAÇÃO ---
 # Coloque o caminho das suas pastas aqui
 converter_corpus_tei(
-    pasta_entrada='../corpus_digital/obras', 
-    pasta_saida='../corpus_digital/obras_convertidas'
+    pasta_entrada='../obras', 
+    pasta_saida='../obras_convertidas'
 )

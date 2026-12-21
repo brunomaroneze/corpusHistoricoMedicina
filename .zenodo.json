@@ -1,0 +1,171 @@
+{
+  "title": "Corpus Histórico da Linguagem da Medicina em Português",
+  "upload_type": "dataset",
+  "description": "<p>Córpus de obras históricas impressas em língua portuguesa (séculos XVIII e XIX), sobre Medicina, Anatomia, Botânica e História Natural, transcritas e anotadas em TEI-XML. É fruto da parceria entre o <em>Dicionário Histórico de Termos da Biologia</em> (UFGD) e o projeto <em>Lexicometria para uma Epidemiologia Histórica luso-brasileira</em> (UFRGS), que o empregam em suas pesquisas.</p><p>O registro reúne os arquivos TEI-XML das obras, o esquema de codificação, os registros da conferência das transcrições e os <em>scripts</em> de preparação do córpus.</p><p><strong>English:</strong> A corpus of historical printed works in Portuguese (18th and 19th centuries) on medicine, anatomy, botany and natural history, transcribed and annotated in TEI-XML. It results from the partnership between the Historical Dictionary of Biology Terms (UFGD) and the project Lexicometry for a Luso-Brazilian Historical Epidemiology (UFRGS).</p>",
+  "creators": [
+    {
+      "name": "Finatto, Maria José Bocorny",
+      "affiliation": "Universidade Federal do Rio Grande do Sul",
+      "orcid": "0000-0002-6022-8408"
+    },
+    {
+      "name": "Maroneze, Bruno Oliveira",
+      "affiliation": "Universidade Federal da Grande Dourados",
+      "orcid": "0000-0002-2821-9448"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Pereira, Vitória Fernandes",
+      "type": "DataCurator",
+      "affiliation": "Universidade Federal da Grande Dourados"
+    },
+    {
+      "name": "Lopes, Ana Cristina Gouvêa",
+      "type": "DataCurator",
+      "affiliation": "Universidade Federal da Grande Dourados"
+    },
+    {
+      "name": "Jeannot, Beyonce",
+      "type": "DataCurator",
+      "affiliation": "Universidade Federal do Rio Grande do Sul"
+    },
+    {
+      "name": "Almeida Neto, Ernany de",
+      "type": "DataCurator",
+      "affiliation": "Universidade Federal da Grande Dourados"
+    },
+    {
+      "name": "Santos, Sammara Valim Luz dos",
+      "type": "DataCurator",
+      "affiliation": "Universidade Federal da Grande Dourados"
+    },
+    {
+      "name": "Tarifa, Marilizi Arruda",
+      "type": "DataCurator",
+      "affiliation": "Universidade Federal da Grande Dourados"
+    },
+    {
+      "name": "Nunes, Vinícius Matheus",
+      "type": "DataCurator"
+    },
+    {
+      "name": "Lopes, Ana Luísa Rodrigues",
+      "type": "DataCurator"
+    },
+    {
+      "name": "Barros, Marimeire Almeida",
+      "type": "DataCurator",
+      "affiliation": "Universidade Federal da Grande Dourados"
+    },
+    {
+      "name": "Casarin, Matheus Stein",
+      "type": "DataCurator",
+      "affiliation": "Universidade Federal da Grande Dourados"
+    },
+    {
+      "name": "Rocha, Ana Carolina Menegassi",
+      "type": "DataCurator",
+      "affiliation": "Universidade Federal da Grande Dourados"
+    },
+    {
+      "name": "Borges, Luana da Silva",
+      "type": "DataCurator",
+      "affiliation": "Universidade Federal de Mato Grosso do Sul"
+    },
+    {
+      "name": "Barbosa, Kamila da Silva",
+      "type": "DataCurator",
+      "affiliation": "Universidade Federal de Mato Grosso do Sul",
+      "orcid": "0000-0003-2632-0734"
+    },
+    {
+      "name": "Gonçalves, Fabiani de Amorim",
+      "type": "DataCurator",
+      "affiliation": "Universidade Federal da Grande Dourados"
+    },
+    {
+      "name": "Silva, Dannielly Victória Rodrigues da",
+      "type": "DataCurator",
+      "affiliation": "Universidade Federal da Grande Dourados"
+    },
+    {
+      "name": "Queiroz, Adriane Maria de Oliveira",
+      "type": "DataCurator",
+      "affiliation": "Universidade Federal da Grande Dourados",
+      "orcid": "0009-0003-3281-5247"
+    },
+    {
+      "name": "Buss, Raissa Silveira",
+      "type": "DataCurator",
+      "affiliation": "Universidade Federal da Grande Dourados"
+    },
+    {
+      "name": "Domingos, Rafaela Lima",
+      "type": "DataCurator",
+      "affiliation": "Universidade Federal da Grande Dourados"
+    },
+    {
+      "name": "Silva, Letícia Tranquile da",
+      "type": "DataCurator",
+      "affiliation": "Universidade Federal da Grande Dourados"
+    },
+    {
+      "name": "Sales, Fabiana Ferreira de Melo da Silva",
+      "type": "DataCurator",
+      "affiliation": "Universidade Federal da Grande Dourados"
+    },
+    {
+      "name": "Gilbert, Bruno Leonardo Campanholi",
+      "type": "DataCurator",
+      "affiliation": "Universidade Federal da Grande Dourados"
+    },
+    {
+      "name": "Nascimento, Daniela Martim do",
+      "type": "DataCurator",
+      "affiliation": "Universidade Federal da Grande Dourados"
+    },
+    {
+      "name": "Tragueta, Cinddy Daniela Lima",
+      "type": "DataCurator",
+      "affiliation": "Universidade Federal da Grande Dourados"
+    },
+    {
+      "name": "Oliveira, Amarildo Braga de",
+      "type": "DataCurator",
+      "affiliation": "Universidade Federal da Grande Dourados"
+    },
+    {
+      "name": "Reis Neto, Florival Dourado dos",
+      "type": "DataCurator",
+      "affiliation": "Universidade Federal da Grande Dourados"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "córpus histórico",
+    "linguística histórica",
+    "terminologia",
+    "história da medicina",
+    "história da ciência",
+    "humanidades digitais",
+    "língua portuguesa",
+    "TEI-XML",
+    "historical corpus",
+    "history of medicine",
+    "digital humanities",
+    "Portuguese language"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://dicbio.org",
+      "relation": "isSourceOf"
+    },
+    {
+      "identifier": "https://sites.google.com/view/projeto38597",
+      "relation": "isSourceOf"
+    }
+  ],
+  "notes": "<p><strong>Licenças:</strong> CC BY 4.0 para as transcrições, a marcação e a documentação; MIT para os <em>scripts</em>. Exceções e materiais de terceiros (entre eles a transcrição do <em>Vocabulario Portuguez e Latino</em>, de Bluteau, proveniente do Corpus Lexicográfico do Português) estão descritos no arquivo LICENSE.md.</p>"
+}

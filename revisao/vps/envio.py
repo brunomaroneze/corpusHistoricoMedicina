@@ -27,7 +27,7 @@ from pathlib import Path
 
 import bcrypt
 
-REPO = os.environ.get("DICBIO_REPO", "brunomaroneze/dicbio")
+REPO = os.environ.get("DICBIO_REPO", "brunomaroneze/corpusHistoricoMedicina")
 API = os.environ.get("DICBIO_API", "https://api.github.com")
 PORTA = int(os.environ.get("DICBIO_PORTA", "8377"))
 SENHAS = Path(os.environ.get("DICBIO_SENHAS", "/etc/nginx/dicbio.htpasswd"))

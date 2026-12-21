@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+
+# Imagens digitalizadas das obras (ficam na VPS)
+obras/*_imagens/
+
+# Pastas de trabalho do Transkribus
+obras/brotero2transkribus/
+obras/carvalhoavisotranskribus/
+
+# OCR e metadados do Internet Archive baixados para o Bluteau
+obras/bluteau_ia/
+
+# Site de conferência gerado localmente
+revisao/_site/
+revisao/_site.novo/
+
+# Léxico do VERO (LibreOffice), baixado ao gerar a tabela de grafia
+grafia/vero/

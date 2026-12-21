@@ -1,7 +1,7 @@
 """
 Etapa 2 da conversão do Bluteau (Vocabulario Portuguez e Latino) para TEI: TXT -> TEI.
 
-Entrada: corpus_digital/obras/bluteauintegral.txt (um verbete por linha) e o mapa de páginas
+Entrada: obras/bluteauintegral.txt (um verbete por linha) e o mapa de páginas
 gerado por scripts/bluteau_mapa_paginas.py. Saída: um XML por volume.
 
 Marcação (só estrutura; a transcrição não é alterada):
@@ -18,8 +18,8 @@ Não atribui xml:id (isso é feito depois da conferência).
 
 Uso:
   python scripts/bluteau_txt2tei.py --volume 1 --linhas 1-4349 \
-      --mapa corpus_digital/obras/bluteau01_paginas.csv \
-      --saida corpus_digital/obras/bluteau01.xml
+      --mapa obras/bluteau01_paginas.csv \
+      --saida obras/bluteau01.xml
 """
 import argparse
 import csv
@@ -29,7 +29,7 @@ from html import escape
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
-OBRAS = RAIZ / "corpus_digital" / "obras"
+OBRAS = RAIZ / "obras"
 CACHE = OBRAS / "bluteau_ia"
 PB = ""  # marcador provisório da posição de um <pb/>
 

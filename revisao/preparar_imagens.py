@@ -17,7 +17,7 @@ destino = Path(sys.argv[1])
 for pasta in sys.argv[2:]:
     total = 0
     (destino / pasta).mkdir(parents=True, exist_ok=True)
-    for arq in sorted((RAIZ / "corpus_digital" / "obras" / pasta).glob("*.jpg")):
+    for arq in sorted((RAIZ / "obras" / pasta).glob("*.jpg")):
         novo = destino / pasta / arq.name
         if not novo.exists():
             im = ImageOps.exif_transpose(Image.open(arq)).convert("RGB")

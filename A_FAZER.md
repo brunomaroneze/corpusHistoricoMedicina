@@ -1,0 +1,19 @@
+# A fazer
+
+- [ ] Córpus: incluir os demais textos já transcritos pelo projeto da Profa. Finatto, UFRGS (https://sites.google.com/view/projeto38597). Para cada texto: confirmar com ela a versão a usar e os créditos, converter para TEI-XML, localizar as imagens e incluir a obra na conferência e no site.
+  - [ ] Semedo, *Atalaya da vida contra as hostilidades da morte* (1720 ou 1721: conferir na folha de rosto); a transcrição no site é parcial.
+  - [ ] Diogo de Santiago, *Postilla religiosa, e arte de enfermeiros* (1741); no site, só o Tratado II.
+  - [ ] *Aviso à gente do mar* (1794): já está no córpus, em transcrição própria; comparar com os capítulos transcritos por eles.
+  - [ ] Ver se há outros textos na página dos manuais médicos do século XIX.
+- [ ] Imagens: verificar as licenças de Santucci (Duke), Novaes (National Library of Medicine) e Brotero (autorização da Universidade de Coimbra ou Google Books). Até lá, "Imagem indisponível".
+- [ ] Brotero 2: decidir o que fazer com as pp. 138 e 302, em branco.
+- [ ] Carvalho: conferir o relatório `carvalhoavisotranskribus/scripts/relatorios/hifen_palavras_raras.txt` (em `obras`, fora do Git).
+- [ ] Brotero 2: conferir os 26 relatórios de `brotero2transkribus/revisao/` (em `obras`, fora do Git).
+- [ ] Grafia: conferir `grafia/formas.csv` (preencher `conferida` nas linhas revistas, a começar pelas `regras: …` mais frequentes). A forma atual pode ter mais de uma palavra (aindaque → ainda que).
+- [ ] Línguas: conferir `relatorios/linguas_nao_marcadas.csv` (gerado por `scripts/listar_linguas_nao_marcadas.py`, no repositório dicbio; as frases vêm primeiro). Frases e termos latinos isolados → `<foreign xml:lang="la">` (francês: `fr`; grego: `grc`); nomes científicos de plantas e animais → `<name type="taxon">`; o `<form xml:lang="la">` dos verbetes de Brotero e Vandelli fica como está.
+- [ ] Frases: conferir os `<s>` marcados automaticamente por `scripts/marcar_sentencas.py` (ainda sem `xml:id`) e depois numerá-los, continuando a numeração dos `<s>` que já existiam.
+- [ ] Bluteau, vols. 2 a 10: repetir o que foi feito com o vol. 1. (1) Achar o intervalo de linhas do volume em `bluteauintegral.txt` e as linhas de lixo do CLP (procurar "DICIweb"). (2) Rodar `scripts/bluteau_mapa_paginas.py` (folha da p. 1 e, nos vols. 9-10, `--suplemento`). (3) Conferir nas imagens a folha de rosto e incluir o volume em `VOLUMES` e o rosto em `scripts/bluteau_txt2tei.py` (a partir do vol. 5 mudam o local e a oficina); delimitar os pré-textuais em `PRELIMINARES`. (4) Gerar `bluteauNN.xml`, marcar as frases (`python scripts/marcar_sentencas.py --obra bluteauNN --gravar`; as abreviaturas próprias da obra ficam em `ABREVIATURAS_OBRA`) e validar. (5) Incluir na conferência (`revisao/config.json`) e no site (`OBRAS_COM_IMAGENS`, nginx em `instalar.sh` e na VPS; copiar as imagens com `revisao/baixar_imagens.py`). Nos vols. 9-10 (Supplemento), o conversor ainda precisa ser adaptado: hoje ele exclui as linhas com `*`; nas abonações do Supplemento (`{( citação.* referência )}`), o `*` permite separar `<quote>` e `<bibl>`.
+- [ ] Bluteau, vol. 1: conferir nas imagens os números de página (`@n` dos `<pb>`), que são provisórios (coluna `origem_pagina` de `obras/bluteau01_paginas.csv`; a paginação impressa é irregular, p. ex. n430 = p. 323 e n621 = p. 547), e os 25 `<!-- REVISAR -->` (posição de `<pb>` e OCR ilegível). Corrigir diretamente no XML: depois que a obra entrou na conferência, **não** regenerar `bluteau01.xml` com o script, para não apagar as correções.
+- [ ] Documentação: revisar os textos de `documentacao` com a Profa. Finatto (organizadores, equipe, critérios de transcrição do projeto da UFRGS).
+- [ ] Equipe: conferir os colaboradores do córpus no `.zenodo.json` (incluir a equipe da UFRGS que transcreveu os textos) e criar a página `documentacao/equipe.md`.
+- [ ] Nome do córpus e domínio definitivos (antes do DOI).

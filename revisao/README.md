@@ -16,7 +16,7 @@ As tags nunca são alteradas: se a correção mudasse alguma, o envio seria recu
 1. No painel do domínio, criar um registro `A` para o subdomínio (por exemplo, `conferencia`), com o IP da VPS. Conferir com `getent hosts conferencia.DOMINIO`.
 2. Na VPS:
 
-       git clone --depth 1 -b develop https://github.com/brunomaroneze/dicbio.git ~/dicbio-instalar
+       git clone --depth 1 -b develop https://github.com/brunomaroneze/corpusHistoricoMedicina.git ~/dicbio-instalar
        sudo bash ~/dicbio-instalar/revisao/vps/instalar.sh conferencia.DOMINIO develop
 
    Para a VPS seguir outro ramo: `echo RAMO | sudo tee /srv/dicbio/ramo.txt`.

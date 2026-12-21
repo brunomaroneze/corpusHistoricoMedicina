@@ -1,6 +1,6 @@
 {
-  "repositorio": "brunomaroneze/dicbio",
-  "pasta_obras": "corpus_digital/obras",
+  "repositorio": "brunomaroneze/corpusHistoricoMedicina",
+  "pasta_obras": "obras",
   "base_imagens": "imagens/",
   "obras": [
     {"id": "carvalhoaviso", "titulo": "Aviso á Gente do Mar (Mauran/Carvalho)", "ativa": true},

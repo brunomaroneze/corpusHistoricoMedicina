@@ -19,7 +19,7 @@ OBRAS = {
     "novaesfebreamarela": "novaes",
     "observSemmedo": "semmedo",
 }
-PASTA = Path(__file__).resolve().parent.parent / "corpus_digital" / "obras"
+PASTA = Path(__file__).resolve().parent.parent / "obras"
 PB_OU_COMENTARIO = re.compile(r"<!--.*?-->|<pb(?=[\s/>])[^>]*>", re.S)
 
 for arquivo, obra in OBRAS.items():

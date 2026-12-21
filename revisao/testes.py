@@ -36,7 +36,7 @@ def bagunca(t):
     return " ".join(partes)
 
 
-for arq in sorted((RAIZ / "corpus_digital/obras").glob("*.xml")):
+for arq in sorted((RAIZ / "obras").glob("*.xml")):
     xml = le(arq)
     ps = paginas(xml)
     assert len({p.id for p in ps}) == len(ps)

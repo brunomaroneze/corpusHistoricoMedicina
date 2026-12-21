@@ -4,7 +4,7 @@
 set -euo pipefail
 DOMINIO=${1:?informe o subdomínio}
 RAMO=${2:-main}
-REPO=https://github.com/brunomaroneze/dicbio.git
+REPO=https://github.com/brunomaroneze/corpusHistoricoMedicina.git
 BASE=/srv/dicbio
 DONO=${SUDO_USER:?execute com sudo, a partir do seu usuário}
 if ! [[ $DOMINIO =~ ^[a-z0-9.-]+$ && $RAMO =~ ^[A-Za-z0-9._/-]+$ ]]; then
