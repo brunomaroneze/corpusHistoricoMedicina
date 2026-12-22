@@ -6,6 +6,7 @@ autores: Maria José Bocorny Finatto; Bruno Oliveira Maroneze
 # Obras que compõem o córpus
 
 - BLUTEAU, Raphael. **Vocabulario Portuguez e Latino**. Vol. 1 (A). Coimbra: No Collegio das Artes da Companhia de Jesu, 1712. Original digitalizado: https://archive.org/details/002994-01-completo. Arquivo: `obras/bluteau01.xml`.
+- BLUTEAU, Raphael. **Vocabulario Portuguez e Latino**. Vol. 2 (B-C). Coimbra: No Collegio das Artes da Companhia de Jesu, 1712. Original digitalizado: https://archive.org/details/002994-02-completo. Arquivo: `obras/bluteau02.xml`.
 - BROTERO, Felix Avellar. **Compendio de Botanica**. Tomo primeiro. Paris: Vende-se em Lisboa, em caza de Paulo Martin, mercador de livros, 1788. Original digitalizado: https://digitalis-dsp.uc.pt/botanica/UCFCTBt-B-78-1-15_2/UCFCTBt-B-78-1-15_2_item1/index.html. Arquivo: `obras/compendio1brotero.xml`.
 - BROTERO, Felix Avellar. **Compendio de Botanica**. Tomo segundo. Paris: Vende-se em Lisboa, em caza de Paulo Martin, mercador de livros, 1788. Original digitalizado: https://digitalis-dsp.uc.pt/botanica/UCFCTBt-B-78-1-15_2/UCFCTBt-B-78-1-15_2_item1/index.html. Arquivo: `obras/compendio2brotero.xml`.
 - IMBERT, Jean-Baptiste Alban. **Manual do Fazendeiro, ou Tratado domestico sobre as enfermidades dos negros**. Rio de Janeiro: Na Typ. Imp. e Const. de Seignot-Plancher e C.ª, 1834. Original digitalizado: https://archive.org/details/b29341152. Arquivo: `obras/fazendeiroimbert.xml`.

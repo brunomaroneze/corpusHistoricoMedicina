@@ -37,6 +37,33 @@ PB = ""  # marcador provisório da posição de um <pb/>
 # local e oficina mudam nos vols. 5-10 (o cabeçalho precisará de ajuste).
 VOLUMES = {
     1: ("A", "1712"),
+    2: ("B-C", "1712"),
+}
+
+# Letras de cada volume: (letra, 1.ª linha do TXT). Cada letra vira um <div type="letra">.
+LETRAS = {
+    1: [("A", 1)],
+    2: [("B", 4350), ("C", 5972)],
+}
+
+# Volumes cuja folha de rosto (conferida na imagem) é igual à do vol. 1.
+ROSTO_COIMBRA = {1, 2}
+
+# Parágrafos do teiHeader que mudam de volume para volume.
+NOTA_LIXO = {
+    1: """
+          Alguns trechos de navegação do site que ficaram no meio do texto copiado foram
+          excluídos; num desses pontos, o fim do verbete "arma" foi perdido na cópia.""",
+}
+NOTA_PAGINACAO = {
+    1: """A paginação impressa
+          deste volume é irregular (por exemplo, a imagem n430 traz o número 323 e a n621, o 547),
+          e os números ainda devem ser conferidos nas imagens.""",
+    2: """Neste volume, a
+          paginação recomeça em 1 na letra C (imagem n224). Nas imagens n736 a n743, o impresso
+          numera as duas colunas de cada página, e não a página (513 e 514, 515 e 516 ... 527 e
+          528); nesses casos, o atributo <att>n</att> traz os dois números ("513-514"). Os números
+          coincidem com os do Internet Archive, mas ainda devem ser conferidos nas imagens.""",
 }
 
 PALAVRA = r"[^\s.,(:;{§*]+(?: [^\s.,(:;{§*]+){0,7}"
@@ -232,6 +259,16 @@ def verbete_xml(linha, nlinha, out, log):
     return "\n            ".join(partes)
 
 
+NOTA_PRELIMINARES = """
+        <p>Os textos preliminares do volume (dedicatória, poemas, licenças, prólogo, catálogos de
+          autores e abreviaturas) foram incluídos a partir do OCR do Internet Archive, sem revisão:
+          o s longo aparece quase sempre como f, há muitas palavras estropiadas, as vinhetas e
+          capitulares viraram sequências de letras sem sentido, e as páginas em que o OCR é quase
+          todo ilegível estão precedidas do comentário "REVISAR". Cada linha do OCR foi
+          marcada como <gi>p</gi>, e as palavras partidas no fim da linha foram juntadas. As
+          páginas sem numeração impressa têm, no atributo <att>n</att>, a indicação "não numerada"
+          seguida de um número sequencial. Esses textos devem ser revistos na conferência.</p>"""
+
 CABECALHO = """<?xml version='1.0' encoding='UTF-8'?>
 <?xml-model href="tei_dhtb.rng" schematypens="http://relaxng.org/ns/structure/1.0" type="application/xml"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
@@ -258,9 +295,7 @@ CABECALHO = """<?xml version='1.0' encoding='UTF-8'?>
           Lexicográfico do Português (DICIweb), copiada do site em formato TXT (arquivo
           bluteauintegral.txt) e cedida ao projeto. O site não é atualizado desde 2011 e não traz
           informação sobre licença de uso. A transcrição já substituía o s longo (ſ) por s e não
-          registra itálicos, versaletes nem a paginação. A ortografia foi mantida como está no TXT.
-          Alguns trechos de navegação do site que ficaram no meio do texto copiado foram
-          excluídos; num desses pontos, o fim do verbete "arma" foi perdido na cópia.</p>
+          registra itálicos, versaletes nem a paginação. A ortografia foi mantida como está no TXT.{nota_lixo}</p>
         <p>No TXT, cada verbete ocupa uma linha. Cada um foi marcado com o elemento
             <gi>entry</gi>, com a cabeça no elemento <gi>form</gi> (incluídas as variantes ligadas
           por "ou"). O texto do verbete foi dividido nas quebras de parágrafo do TXT (sinal §); cada
@@ -289,9 +324,7 @@ CABECALHO = """<?xml version='1.0' encoding='UTF-8'?>
           elemento <gi>pb</gi> foi incluído antes da palavra, de modo a não quebrá-la.</p>
         <p>O atributo <att>n</att> de <gi>pb</gi> traz o número impresso da página, mas por ora
           esse número é provisório: foi lido automaticamente no OCR e completado pela sequência
-          (arquivo bluteau{vol:02d}_paginas.csv, coluna "origem_pagina"). A paginação impressa
-          deste volume é irregular (por exemplo, a imagem n430 traz o número 323 e a n621, o 547),
-          e os números ainda devem ser conferidos nas imagens.</p>
+          (arquivo bluteau{vol:02d}_paginas.csv, coluna "origem_pagina"). {nota_paginacao}</p>
         <p>As imagens (fac-símiles) das páginas são as da Biblioteca Brasiliana Guita e José
           Mindlin (USP), reproduzidas no repositório digital Internet Archive (item
           002994-{vol:02d}-completo), com a marca de domínio público. O URL de cada imagem segue o padrão
@@ -299,14 +332,7 @@ CABECALHO = """<?xml version='1.0' encoding='UTF-8'?>
             <code>XXX</code> é o número sequencial da imagem no item, a partir de 0. Cada elemento
             <gi>pb</gi>, bem como o elemento <gi>titlePage</gi>, contém o atributo <att>facs</att>
           com o URL da imagem correspondente.</p>
-        <p>Os textos preliminares do volume (dedicatória, poemas, licenças, prólogo, catálogos de
-          autores e abreviaturas) foram incluídos a partir do OCR do Internet Archive, sem revisão:
-          o s longo aparece quase sempre como f, há muitas palavras estropiadas, as vinhetas e
-          capitulares viraram sequências de letras sem sentido, e as páginas em que o OCR é quase
-          todo ilegível estão precedidas do comentário "REVISAR". Cada linha do OCR foi
-          marcada como <gi>p</gi>, e as palavras partidas no fim da linha foram juntadas. As
-          páginas sem numeração impressa têm, no atributo <att>n</att>, a indicação "não numerada"
-          seguida de um número sequencial. Esses textos devem ser revistos na conferência.</p>
+{nota_preliminares}
       </editorialDecl>
       <projectDesc>
         <p>Este arquivo foi produzido para uso no projeto "Dicionário Histórico de Termos da
@@ -317,7 +343,7 @@ CABECALHO = """<?xml version='1.0' encoding='UTF-8'?>
   <text>
 """
 
-ROSTO_V1 = """    <front>
+ROSTO = """    <front>
       <titlePage facs="{facs}">
         <docTitle>
           <titlePart type="main">VOCABULARIO PORTUGUEZ, E LATINO,</titlePart>
@@ -447,15 +473,25 @@ def main():
     log = []
     corpo = []
     for n in sorted(linhas):
-        corpo.append("          " + verbete_xml(linhas[n], n, out, log))
+        corpo.append((n, "          " + verbete_xml(linhas[n], n, out, log)))
 
-    xml = CABECALHO.format(vol=vol, letras=letras, ano=ano)
-    if vol == 1:
-        xml += ROSTO_V1.format(facs=facs(vol, a.folha_rosto), preliminares=preliminares(vol, log))
+    xml = CABECALHO.format(
+        vol=vol, letras=letras, ano=ano, nota_lixo=NOTA_LIXO.get(vol, ""),
+        nota_paginacao=NOTA_PAGINACAO.get(vol, "Os números ainda devem ser conferidos nas imagens."),
+        nota_preliminares=NOTA_PRELIMINARES.format(vol=vol).strip("\n") if vol in PRELIMINARES
+        else "        <p>Este volume não tem textos preliminares.</p>")
+    if vol in ROSTO_COIMBRA:
+        xml += ROSTO.format(facs=facs(vol, a.folha_rosto), preliminares=preliminares(vol, log)).replace(
+            "\n\n    </front>", "\n    </front>")
     xml += "    <body>\n"
-    xml += f'      <div type="letra" n="{letras}">\n'
-    xml += "\n".join(corpo) + "\n"
-    xml += "      </div>\n    </body>\n  </text>\n</TEI>\n"
+    inicios = LETRAS[vol]
+    for j, (letra, linha0) in enumerate(inicios):
+        linha1 = inicios[j + 1][1] if j + 1 < len(inicios) else float("inf")
+        bloco = [x for n, x in corpo if linha0 <= n < linha1]
+        xml += f'      <div type="letra" n="{letra}">\n'
+        xml += "\n".join(bloco) + "\n"
+        xml += "      </div>\n"
+    xml += "    </body>\n  </text>\n</TEI>\n"
     restantes = sum(1 for _ in out.pbs)
     if restantes:
         log.append(f"ATENÇÃO: {restantes} <pb> não inseridos")
