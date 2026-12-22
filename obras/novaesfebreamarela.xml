@@ -118,7 +118,8 @@
 				<head xml:id="h_novaes_0002">FACULDADE DE MEDICINA DA BAHIA.</head>
 				<div type="director">
 					<head xml:id="h_novaes_0003">DIRECTOR</head>
-					<p xml:id="p_novaes_0002"> . . . . . . . . . . . . . . . . . . . . .</p>
+					<p xml:id="p_novaes_0002" rend="dotted-leader">. . . . . . . . . . . . . . . . .
+						. . . .</p>
 				</div>
 				<div type="vice-director">
 					<head xml:id="h_novaes_0004">VICE-DIRECTOR</head>
@@ -393,8 +394,8 @@
 							/> Ascenção, qual outro flagello da idade antiga, devastou a humanidade
 							deixando o seu caminho fatal semeiado de cadaveres e cobrindo todos
 							estes logares de luctuosa tristeza.</s></p>
-					<p xml:id="p_novaes_0017"><s>Afanosa no seu peregrinar eil-a que de novo surge no
-							sólo Americanos O Brazil não podendo escapar as garras d'este inimigo
+					<p xml:id="p_novaes_0017"><s>Afanosa no seu peregrinar eil-a que de novo surge
+							no sólo Americanos O Brazil não podendo escapar as garras d'este inimigo
 							invisivel que, como diz Foissac, è mais terrivel que Timour e Attila, e
 							que nem os mares, nem os montes, nem as muralhas, nem os exercitos tem o
 							poder de contel-o, tornou se por sua vez o theatro de suas
