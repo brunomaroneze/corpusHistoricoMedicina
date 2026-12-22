@@ -45,6 +45,7 @@ MARCOS = {'pb', 'lb', 'cb', 'milestone', 'anchor', 'fw'}
 # Abreviaturas próprias de uma obra (não entram na lista geral).
 ABREVIATURAS_OBRA = {
     'bluteau01': {'Vid', 'vid'},  # incluir os demais volumes do Bluteau
+    'bluteau02': {'Vid', 'vid'},
 }
 
 ABREVIATURAS = set('''

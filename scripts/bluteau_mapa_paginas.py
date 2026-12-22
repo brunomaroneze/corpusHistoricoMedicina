@@ -97,29 +97,40 @@ def numeros_lidos(texto):
     return {int(m.group()) for w in pontas for m in [re.fullmatch(r"\d{1,3}", w.strip(".,;:'\"“”»«|()"))] if m}
 
 
-def numerar(saida, leituras):
+def numerar(saida, leituras, pagina_inicial=1, reinicios=(), duplas=()):
     """Número impresso de cada página. O page_numbers.json do Internet Archive não é confiável
     (no vol. 1, a folha 430 traz impresso 323 e o Archive dá 313). Regra: segue a sequência
     (anterior + 1); aceita a leitura do OCR que confirma a sequência; aceita um salto só se a
-    leitura do OCR for confirmada (mesmo deslocamento número - folha) numa das 25 páginas
+    leitura do OCR for confirmada (mesmo deslocamento número - folha) em duas das 25 páginas
     seguintes. A coluna origem_pagina
-    diz de onde veio o número; os números devem ser conferidos nas imagens."""
+    diz de onde veio o número; os números devem ser conferidos nas imagens.
+    pagina_inicial: número da 1.ª página (folha inicial); reinicios: folhas em que a
+    paginação recomeça em 1 (no vol. 2, a letra C); duplas: folhas em que o impresso numera
+    as duas colunas, e não a página (no vol. 2, n736-n743 = 513-514 ... 527-528); o número
+    fica "513-514"."""
     ant = None
     for i, linha in enumerate(saida):
         f = linha["folha"]
         lidos = leituras.get(f, set())
-        esperado = ant + 1 if ant is not None else (min(lidos) if lidos else 1)
+        esperado = ant + 1 if ant is not None else pagina_inicial
         n, origem = esperado, "sequência"
-        if esperado in lidos:
+        if f in reinicios:
+            n, origem = 1, "reinício da paginação"
+        elif esperado in lidos:
             origem = "OCR"
         else:
             for r in sorted(lidos):
                 if r == esperado or r < 10 or abs(r - esperado) > 40:
                     continue
-                # mesmo deslocamento (número - folha) lido de novo numa das 25 páginas seguintes
-                if any((r + k) in leituras.get(f + k, set()) for k in range(1, 26)):
+                # mesmo deslocamento (número - folha) lido de novo em pelo menos duas das 25
+                # páginas seguintes (uma só não basta: no vol. 2 o OCR leu 96 e 98 em vez de 86 e 88)
+                if sum((r + k) in leituras.get(f + k, set()) for k in range(1, 26)) >= 2:
                     n, origem = r, "OCR (salto confirmado)"
                     break
+        if f in duplas:
+            linha["pagina"], linha["origem_pagina"] = f"{n}-{n + 1}", "numeração por colunas"
+            ant = n + 1
+            continue
         linha["pagina"], linha["origem_pagina"] = n, origem
         ant = n
 
@@ -195,6 +206,13 @@ def main():
     ap.add_argument("--folha-final", type=int, default=None)
     ap.add_argument("--excluir", nargs="*", default=[],
                     help="intervalos de linhas que não são texto da obra (ex.: 3201-3212)")
+    ap.add_argument("--pagina-inicial", type=int, default=1,
+                    help="número impresso da página da folha inicial")
+    ap.add_argument("--reinicio", type=int, nargs="*", default=[],
+                    help="folhas em que a paginação recomeça em 1 (ex.: a letra C no vol. 2)")
+    ap.add_argument("--duplas", nargs="*", default=[],
+                    help="intervalos de folhas numeradas por colunas, com dois números por página "
+                         "(ex.: 736-743 no vol. 2)")
     ap.add_argument("--janela", type=int, default=6000, help="tokens adiante da página anterior")
     ap.add_argument("--saida", required=True)
     a = ap.parse_args()
@@ -260,7 +278,11 @@ def main():
                                  confianca=f"{conf:.2f}")
         saida.append(linha)
 
-    numerar(saida, leituras)
+    duplas = set()
+    for intervalo in a.duplas:
+        i0, i1 = (int(x) for x in intervalo.split("-"))
+        duplas.update(range(i0, i1 + 1))
+    numerar(saida, leituras, a.pagina_inicial, set(a.reinicio), duplas)
     with open(a.saida, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(saida[0]))
         w.writeheader()
