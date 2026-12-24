@@ -24,6 +24,14 @@ Uso:
   python scripts/bluteau_txt2tei.py --volume 1 --linhas 1-4349 \
       --mapa obras/bluteau01_paginas.csv \
       --saida obras/bluteau01.xml
+
+O TXT foi retirado do repositório em 24/12/2026, depois de conferido que todo o seu texto está em
+obras/bluteau01.xml a bluteau10.xml. Para rodar este script, recupere-o do histórico do Git:
+  git show 65152a2:obras/bluteauintegral.txt > obras/bluteauintegral.txt
+
+NÃO regenerar os XML: eles já foram editados depois. No vol. 4, o trecho "interlocutoria" a
+"intervallar-se" (n683-n688) foi transcrito das imagens; no vol. 10, os vocabulários e a "Apologia
+do Autor" (n332-n931) entraram pelo OCR; nos vols. 1 e 2, saíram os acréscimos do Supplemento.
 """
 import argparse
 import csv

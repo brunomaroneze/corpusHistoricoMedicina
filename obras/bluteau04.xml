@@ -61,9 +61,10 @@
         <p>O atributo <att>n</att> de <gi>pb</gi> traz o número impresso da página, mas por ora
           esse número é provisório: foi lido automaticamente no OCR e completado pela sequência
           (arquivo bluteau04_paginas.csv, coluna "origem_pagina"). Neste volume, a
-          paginação recomeça em 1 em cada letra: G (imagem n260), H (n424) e I (n516). O texto das
-          páginas 169 a 173 da letra I (imagens n684 a n688) falta quase todo no TXT; essas quebras de página
-          estão em posição estimada, e o texto deve ser completado a partir das imagens.</p>
+          paginação recomeça em 1 em cada letra: G (imagem n260), H (n424) e I (n516). O fim da
+          página 168 e as páginas 169 a 173 da letra I (imagens n683 a n688), do verbete "interlocutoria"
+          ao "intervallar-se", faltam no TXT; esse trecho foi transcrito diretamente das imagens, com os
+          mesmos critérios do TXT, e ainda não foi revisado.</p>
         <p>As imagens (fac-símiles) das páginas são as da Biblioteca Brasiliana Guita e José
           Mindlin (USP), reproduzidas no repositório digital Internet Archive (item
           002994-04-completo), com a marca de domínio público. O URL de cada imagem segue o padrão
@@ -20358,7 +20359,215 @@
             <sense><s>Aquelle, que em algum congresso falla por muytos, ou por todos.</s> <s>Qui pro aliquo ordine, ou pro multis, ou pro omnibus verba facit.</s><cit type="abonacao"><quote><s>Sendo D. Joaõ Affonso Interlocutor de todos. Mon. Lusit. Tom. 7. 521.</s></quote></cit></sense>
             <sense><s>Interlocutores.</s> <s>Os que estaõ praticando, &amp; fallando alternadamente, como em Dialogos.</s> <s>No seu Commento, Manoel de Faria chama Interlocutores, aos Pastores, que nas Eclogas de Camoens praticaõ huns com os outros.</s> <s>Qui inter se colloquuntur.</s> <s>Ex Caesar.</s> <s>Qui mutuò serunt colloquia.</s><cit type="abonacao"><quote><s>Interlocutores de Dialogo.</s> <s>Vieira, Tom. 9. 74.</s></quote></cit></sense>
             </entry>
-          <!-- REVISAR: texto desta página ausente no TXT; pb em posição estimada --><pb n="169" facs="https://archive.org/download/002994-04-completo/page/n684.jpg"/><!-- REVISAR: texto desta página ausente no TXT; pb em posição estimada --><pb n="170" facs="https://archive.org/download/002994-04-completo/page/n685.jpg"/><!-- REVISAR: texto desta página ausente no TXT; pb em posição estimada --><pb n="171" facs="https://archive.org/download/002994-04-completo/page/n686.jpg"/><!-- REVISAR: texto desta página ausente no TXT; pb em posição estimada --><pb n="172" facs="https://archive.org/download/002994-04-completo/page/n687.jpg"/><!-- REVISAR: texto desta página ausente no TXT; pb em posição estimada --><pb n="173" facs="https://archive.org/download/002994-04-completo/page/n688.jpg"/><entry>
+          <!-- Verbetes "interlocutoria" a "intervallar-se": ausentes do TXT, transcritos das imagens -->
+          <entry>
+            <form>interlocutoria.</form>
+            <sense><s>Interlocutória.</s> <s>Na pratica Forense, val o mesmo, q̃ sentença interposta, &amp; naõ decisiva.</s> <s>He a que dá o Juiz antes da sentença definitiva.</s> <s>O juiz, que a deu, a póde revogar, &amp; posta por algum Dezembargador naõ he obrigado seguir o outro em final.</s> <s>Sententia, non controversiam dirimens, sed aliquid obiter, ou sententia, quae inter principium, &amp; finem causae fertur super ijs, quae incidunt vel emergunt, ou Decretum judicis interpositum.</s><cit type="abonacao"><quote><s>Tantas sentenças, tantas Interlocutorias.</s> <s>Vieira, Tom. 2. pag. 92.</s></quote></cit><cit type="abonacao"><quote><s>Com huma taõ grave Interlocutoria.</s> <s>Lucena, Vida do S. Xavier, 325. col. 2.</s></quote></cit></sense>
+            </entry>
+          <entry>
+            <form>interlunio.</form>
+            <sense><s>Interlúnio.</s> <s>He o tẽpo, em que estando a Lua junta com o Sol, &amp; debaixo de huma mesma parte do Zodiaco, naõ se ve claridade algũa, porque a parte escura fica para nós, &amp; a parte alumiada olha para riba, aonde está o Sol.</s> <s>Mais brevemente, he o espaço de tempo entre Lua velha, &amp; nova.</s> <s>Interlunium, ij. Neut.</s> <s>Intermenstruum, strui. Neut. Varro.</s> <s>Luna intermestris, ou intermenstrua. Plin.</s> <s>Lunae, Solisque concursus. Cels.</s> <s>Lunae coitus. Plin.</s> <s>Luna extrema, &amp; prima. Varro.</s> <s>Luna novissima &amp; prima. Plin.</s> <s>Silentis Lunae dies.</s> <s>No livro 16. cap. 39. diz Plinio, Arbores novissimè in coitu Lunae seruntur, quem diem alij interlunium, alij silentis lunae appellant.</s><cit type="abonacao"><quote><pb n="169" facs="https://archive.org/download/002994-04-completo/page/n684.jpg"/><s>A isto lhe chamaõ novilunio, Interlunio.</s> <s>Chronograph. de Avellar, pag. 110.</s></quote></cit></sense>
+            </entry>
+          <entry>
+            <form>intermedio.</form>
+            <sense><s>Intermédio.</s> <s>Cousa, que está no meyo entre dous extremos.</s> <s>Intermedius, a, um. Cic. Varr.</s><cit type="abonacao"><quote><s>Em huma capella Intermedia ao coro, &amp; á Igreja.</s> <s>Treslad. da Raynha Santa pag. 53.</s></quote></cit><cit type="abonacao"><quote><s>A somma dos dous extremos se iguala à somma dos dous Intermedios.</s> <s>Methodo Lusitano. fallando em numeros, pag. 567.</s></quote></cit></sense>
+            <sense><s>Intermedio.</s> <s>Na Architectura. Militar.</s> <s>Citadella, ou Castello intermedio, he o que naõ he Real, nem Dodrantal, nem Dimidiato, nem Quadrantal, mas entre huma cousa, &amp; outra.</s> <xr type="see">Vid. Dodrantal, Dimidiato, &amp; c</xr>.<cit type="abonacao"><quote><s>Os de mais (castellos) se chamaõ Intermedios. Method. Lusit. pag. 16.</s></quote></cit></sense>
+            </entry>
+          <entry>
+            <form>interminavel.</form>
+            <sense><s>Interminável.</s> <s>Que naõ tem termo, nem limite algum.</s> <s>Interminatus, a, um. Cic.</s> <s>Infinitus, a, um. Cic.</s><cit type="abonacao"><quote><s>Por Interminaveis seculos. Agiol. Lusit. Tom. 1. pag. 39.</s></quote></cit></sense>
+            </entry>
+          <entry>
+            <form>intermissam.</form>
+            <sense><s>Descontinuaçaõ.</s> <s>Intermissio, onis. Fem. Cic.</s></sense>
+            <sense><s>Sem intermissaõ. Continuamente.</s> <s>Sine ullâ intermissione. Cic.</s> <s>Sine intermissu. Plin.</s> <s>Hist. Indesinenter. Varr.</s><cit type="abonacao"><quote><s>Orar sem Intermissaõ.</s> <s>Vieira, Tom. 5 pag. 172.</s></quote></cit></sense>
+            </entry>
+          <entry>
+            <form>intermittencia</form>
+            <sense>(<usg type="dom">Termo de Medico</usg>) <s>Descontinuaçaõ da febre, ou de huma dor, que torna a molestar.</s> <s>Morbi remissio, onis. Cic.</s> <s>Plinio Histor. diz Remissus, por significar aquelle, que está na intermittencia da febre.</s></sense>
+            <sense><s>Na febre terçaã há hum dia de intermittencia, &amp; ao terceiro dia torna a febre.</s> <s>Tertiana febris unum diem praestat integrum, tertio redit. Cels.</s></sense>
+            <sense><s>Se a dor he dilatada, he leve, porque tem suas intermittencias.</s> <s>Dolor, si longus, levis; dat enim intervalla, &amp; relaxat. Cic.</s><cit type="abonacao"><quote><s>Nas doenças, que repetem por cesoens, naõ se deve dormir se naõ na hora de Intermittencia.</s> <s>Luz da Medic. pag. 19.</s></quote></cit></sense>
+            </entry>
+          <entry>
+            <form>intermittente</form>
+            <sense>(<usg type="dom">Termo de Medico</usg>) <s>Febre intermittente.</s> <s>Naõ continua.</s> <s>Febris, quae intermittit. Cels. lib. 3. cap. 14.</s> <s>Aul-Gell. lhe chama Intervallata febris.</s><cit type="abonacao"><quote><s>A febre terçaã Intermittente vem hum dia, &amp; outro naõ.</s> <s>Luz da Medic. pag. 394.</s></quote></cit> <xr type="see">Vid. Febre</xr>.</sense>
+            <sense><s>Intermittẽte, tambem se diz de qualquer cousa, que se descontinua.</s> <s>Intermissus, a, um. Plin.</s> <s>Hist. Horacio diz, Intermissa bella.</s> <s>Guerras descontinuadas.</s><cit type="abonacao"><quote><s>A oraçaõ Intermittente he como a respiraçaõ Intermittente.</s> <s>Vieira, Tom. 5. pag. 172.</s></quote></cit></sense>
+            </entry>
+          <entry>
+            <form>intermitir.</form>
+            <sense><s>Naõ continuar.</s> <s>Ter intervallos.</s> <xr type="see">Vid. Intermittente</xr>. <xr type="see">Vid. Intermittencia</xr>.<cit type="abonacao"><quote><s>Dôr, que Intermitte.</s> <s>Madeira, 1. part. 9.</s></quote></cit></sense>
+            </entry>
+          <entry>
+            <form>interno.</form>
+            <sense><s>Intrinseco.</s> <s>Interior Intestinus, a, um. Cic.</s><cit type="abonacao"><quote><s>Que hum medo infunde, &amp; hum pavor Interno. Gabr.</s> <s>Per. na Ulys. Cant. 4. oit. 30.</s></quote></cit></sense>
+            <sense><s>Mar Interno.</s> <xr type="see">Vid. Mar</xr>.</sense>
+            </entry>
+          <entry>
+            <form>internuncio.</form>
+            <sense><s>Agente da Curia Romana, que na corte de algum principe Christaõ faz os negocios do Pontifice, naõ havendo nella Nuncio.</s> <s>Internuncius, ij. Masc.</s> <s>Esta palavra he Latina em sentidos, que se podem reduzir a este.</s> <s>Cicero diz, Internuncius Jovis.</s> <s>Interprete da vontade de Jupiter.</s> <s>Tito Livio diz, Totius rei internuncius.</s> <s>Aquelle, que maneja todo o negocio.</s></sense>
+            </entry>
+          <entry>
+            <form>interpolaçam.</form>
+            <sense><s>Intervallo de tempo.</s> <s>Intervallum, i. Neut. Tit. Liv.</s></sense>
+            <sense><s>As interpolaçoens dos negocios.</s> <s>Intervalla negotiorum. Paterc.</s></sense>
+            <sense><s>Interpolaçaõ de guerras.</s> <s>Bellorum intermissio.</s> <s>Cicero diz, Intermissio epistolarum.</s> <s>A descontinuaçaõ de escrever cartas.</s><cit type="abonacao"><quote><s>As armas se continuaraõ, aindaque com suas Interpolaçoens. Monarch. Lusit. Tom. 4. pag. 44. col. 2.</s></quote></cit><cit type="abonacao"><quote><s>Successivamente, sem Interpolaçaõ.</s> <s>Cunha, Bispos de Lisboa, 65.</s></quote></cit><cit type="abonacao"><quote><s>Para que com a Interpolaçaõ do trabalho, o naõ sentissem tãto. Mon. Lusit. Tom. 1. 66. col. 2.</s></quote></cit></sense>
+            </entry>
+          <entry>
+            <form>interpoladamente.</form>
+            <sense><s>Per intervalla.</s> <s>Vid. Interpolaçaõ.</s><cit type="abonacao"><quote><s>Esta graça continuou Interpoladamente por toda a vida.</s> <s>Queirós, vida do Irmaõ Basto, pag. 586.</s></quote></cit></sense>
+            </entry>
+          <entry>
+            <form>interpolado.</form>
+            <sense><s>Naõ seguido.</s> <s>Naõ continuado.</s> <s>Intermissus, a, um. Plin.</s> <pb n="170" facs="https://archive.org/download/002994-04-completo/page/n685.jpg"/><s>Guerras interpoladas.</s> <s>Intermissa bella. Horat.</s></sense>
+            <sense><s>Os telhados das quintas, hora contiguos, hora interpolados.</s> <s>Nunc continua, nunc intermissa tecta villarum. Plin. Jun. Epist. 41.</s></sense>
+            <sense><s>Em dias interpolados.</s> <s>Certis diebus intermissis.</s> <s>Terencio diz Nunquam unum diem intermittat, quin semper veniat.</s><cit type="abonacao"><quote><s>Os passaros, que se ajuntaõ em dias Interpolados.</s> <s>Arte da Caça, pag. 114. Verso.</s></quote></cit> <s>Ibidem, pag. 97.</s> <s>Verso diz, Tambem haõ de levar seus laços Interpolados.</s> <s>A qui se póde dizer com Cicero, Certis spatijs intermissis.</s></sense>
+            </entry>
+          <entry>
+            <form>interpolar.</form>
+            <sense><s>Pôr de permeyo.</s> <s>Fazer em differentes intervallos de tempo.</s> <s>Interpolare (o, avi, atum) Quint. Curt.</s><cit type="abonacao"><quote><s>Canas, &amp; Sortilhas Interpoladas com o inimigo. Succes. Militar. 76.</s></quote></cit></sense>
+            <sense><s>Naõ podendo comer continuamente interpolava os banquetes com jogos.</s> <s>Satietatem epularũ ludis interpolabat. Quint. Curt.</s> <s>Vid. Interpolaçaõ.</s> <xr type="see">Vid. Interpolado</xr>.<cit type="abonacao"><quote><s>E sem se Interpolar nenhum espaço.</s> <s>Barretto, vida do Evangel. 301. 87.</s></quote></cit></sense>
+            </entry>
+          <entry>
+            <form>interpor.</form>
+            <sense><s>Por entre dous.</s> <s>Interponere (no, posui, positum)</s></sense>
+            <sense><s>Interporse para fazer huma reconciliaçaõ, para conciliar desavindos.</s> <s>Se in aliquam pacificationem interponere.</s> <s>Ex Cicer.</s><cit type="abonacao"><quote><s>Interpoemse El-Rey de Aragaõ para concordar a el-Rey com o Infante. Mon. Lusit. Tom. 6. fol. 406. col. 2.</s></quote></cit></sense>
+            <sense><s>Interpor a sua authoridade.</s> <s>Auctoritatem interponere. Cic.</s> <s>Tinha o Senado interposto a sua authoridade.</s> <s>Senatus auctoritas intercesserat. Cic.</s></sense>
+            <sense><s>Interpor o seu juiso.</s> <s>Consilium interponere. Cic.</s><cit type="abonacao"><quote><s>Naõ he cousa facil Interpor juizo.</s> <s>Cunha, Bispos de Braga, pag. 8.</s></quote></cit></sense>
+            <sense><s>Interpor o nome de alguem num negocio.</s> <s>Nomen alicujus in re aliquâ interponere. Cic.</s></sense>
+            <sense><s>Interpor huma petiçaõ com novas proposiçoens para ganhar tempo.</s> <s>Postulatum interponere. Cic.</s> <xr type="see">Vid. Entrepor</xr>.</sense>
+            </entry>
+          <entry>
+            <form>interposiçam.</form>
+            <sense><s>A acçaõ de interpor, ou a situaçaõ de hum corpo entre outros dous.</s> <s>Interpositio, onis. Fem. Cic.</s> <s>Interpositus, ûs. Masc.</s> <s>(Esta ultima palavra naõ se acha senaõ no ablativo singular, em Cicero)</s></sense>
+            <sense><s>Esta naçaõ, que venceo Italia, depois de correr toda a terra até ao Estreito de Sicilia, lá se deteve por algum espaço de tempo, à imitaçaõ de hum grande fogo, que abrazados os matos, que topou no seu caminho, fica parado por causa da interposiçaõ de algum rio.</s> <s>Victor Italiae populus, cùm à terra fretum usque venisset, more ignis, qui obvias populatus incendio sylvas, interveniente flumine abrumpitur, paulisper substitit.</s> <s>Florus, lib. 2. cap. 2.</s></sense>
+            <sense><s>A Lua achandose opposta ao Sol, repentinamente se eclipsa pella interposiçaõ da terra.</s> <s>Lunae, cùm est è regione Solis, interpositu, interjectuque terrae, repentè deficit. Cic.</s></sense>
+            <sense><s>Com a interposiçaõ da noite se deu fim ao combate.</s> <s>Praelium diremit nox interventu suo. Plaut.</s><cit type="abonacao"><quote><s>Se Deos naõ cortara a carreira do Sol com a Interposiçaõ da noite.</s> <s>Vieira, Tom. 1. pag. 151.</s></quote></cit> <s>Na pag. 579. do mesmo volume diz</s><cit type="abonacao"><quote><s>Com a Interposiçaõ das azas, cobriaõ os Seraphins os olhos.</s></quote></cit></sense>
+            </entry>
+          <entry>
+            <form>interposto</form>
+            <sense>, <s>como quando se diz, Por interposta pessoa.</s> <s>Per personam interpositam. Ulpian.</s><cit type="abonacao"><quote><s>Fallara por Interposta pessoa.</s> <s>Vieira, Tom. 6. pag. 385.</s></quote></cit></sense>
+            <sense><s>Interposto.</s> <s>Posto entre huma cousa, &amp; outra com suas distancias.</s> <s>Interpositus, a, um. ou positus certis spatijs intermissis.</s> <s>As tres ultimas palavras saõ de Cesar.</s><cit type="abonacao"><quote><s>Huma letra Interposta a espaços, escrita com os mesmos caracteres, &amp; c. Histor. de S. Doming. part. 1. pag. 337. col. 4.</s></quote></cit></sense>
+            </entry>
+          <entry>
+            <form>interprender</form>
+            <sense>(<usg type="dom">Termo Militar</usg>) <s>Interprender huma cidade.</s> <s>Tomalla improvisamente, &amp; com pouca resistencia.</s> <s>Primo aditu, ou primo impetu, ou improvisò, ou ex improviso urbem capere.</s><cit type="abonacao"><quote><s>Interprendeo Lisboa, &amp; ganhoua. Portug. Restaur. part. 1. pag. 5.</s></quote></cit></sense>
+            <sense><s>Interprender. Emprender.</s> <xr type="see">Vid. no seu lugar</xr>.<cit type="abonacao"><quote><s>Aquella virtude, que Interprendeo taõ santa obra, se chamou Religiaõ.</s> <pb n="171" facs="https://archive.org/download/002994-04-completo/page/n686.jpg"/><s>Eschola das verdades, pag. 125.</s></quote></cit></sense>
+            </entry>
+          <entry>
+            <form>interpresa</form>
+            <sense>, <s>ou Entrepreza (</s><usg type="dom">Termo militar</usg>) <s>Improvisa, &amp; subita expugnaçaõ de huma fortaleza, ou de huma cidade.</s> <s>Arcis, vel urbis improvisa expugnatio, onis. Fem.</s></sense>
+            <sense><s>Tomar por interpreza.</s> <s>Vid. Interprẽder.</s> <xr type="see">Vid. Entreprender, &amp; Entrepreza</xr>.<cit type="abonacao"><quote><s>Succedeo a celebre Interpreza de Amiens.</s> <s>Ribeiro, Paneg.</s> <s>Genealog. da Casa de Nemurs. pag. 48.</s></quote></cit><cit type="abonacao"><quote><s>A tratar a Interpreza desta villa. Portug. Restaur. part. 1. 218.</s></quote></cit></sense>
+            <sense><s>Interpreza.</s> <s>Desta palavra usa o Author do Numero Vocal, por Empreza, pag. 276.</s></sense>
+            </entry>
+          <entry>
+            <form>interpretaçam.</form>
+            <sense><s>Explicaçaõ. Traducçaõ.</s> <s>Interpretatio, Explanatio, Explicatio, onis. Fem. Cic.</s> <s>Interpretamentum, i. Neut.</s> <s>Aul-Gell.</s> <s>Tambem Petronio diz, Interpretamentum somnij.</s> <s>A interpretaçaõ do sonho.</s></sense>
+            </entry>
+          <entry>
+            <form>interpretado.</form>
+            <sense><s>Posto em palavras mais claras.</s> <s>Interpretatus, a, um. Cic.</s></sense>
+            </entry>
+          <entry>
+            <form>interpretar.</form>
+            <sense><s>Expor.</s> <s>Declarar palavras ambiguas, ou cousas escuras, como sonhos, Enigmas.</s> <s>Explicar o que se naõ entende.</s> <s>Aliquid interpretari (pretor, atus sum) Aliquid explanare (plano, avi, atum) Aliquid explicare (plico, cavi, ou cui, catum) Cic.</s></sense>
+            <sense><s>Interpretar hum Author.</s> <s>Scriptorem interpretari, ou explanare. Cic.</s></sense>
+            <sense><s>Interpretar a mal, ou à má parte.</s> <s>Malè interpretari. Senec.</s> <s>Philos. Interpretar á boa, ou á melhor parte.</s> <s>Dar ao que se diz hum sentido favoravel.</s> <s>Interpretari aliquid grato animo, ou in mitiorem partem. Cic.</s><cit type="abonacao"><quote><s>Interpretar á melhor parte as cousas de seu proximo. Agiol. Lusit. Tom. 1.</s></quote></cit><cit type="abonacao"><quote><s>Interpretaõ as cousas com mao sentido. Promptuar. Moral. 177.</s></quote></cit></sense>
+            </entry>
+          <entry>
+            <form>interpretativamente.</form>
+            <sense><s>Segũdo o sentido, que se póde dar.</s> <s>Prout interpretari fas est.</s><cit type="abonacao"><quote><s>Naõ pretende isto expressamente, senaõ Interpretativamente. Promptuar.</s> <s>Moral, 133.</s></quote></cit></sense>
+            </entry>
+          <entry>
+            <form>interpretativo.</form>
+            <sense><s>Interpretatívo.</s> <s>Cousa da qual se póde formar juizo para outra.</s> <s>Res, ex qua licet aliquid conjicere, ou quae dat locum interpretationi.</s><cit type="abonacao"><quote><s>He occasiaõ Interpretativa da sua ruina. Promptuar.</s> <s>Moral, 134.</s></quote></cit></sense>
+            </entry>
+          <entry>
+            <form>interprete.</form>
+            <sense><s>Intérprete.</s> <s>Aquelle, que declara, &amp; faz intelligivel, o que outros naõ entendem.</s> <s>Derivase esta palavra das duas palavras Latinas Inter, &amp; Partes, porque o interprete he como medianeiro entre partes, paraque huma entenda a outra.</s> <s>Há interpretes de lingoas estranhas, os quaes tambem se chamaõ lingoas.</s> <s>Os Traductores saõ interpretes de obras compostas em lingoa differente da lingoa natural da terra.</s> <s>Os Expositores, &amp; Commentadores saõ interpretes dos lugares, &amp; das sentenças, que os Authores ou de proposito, ou por se naõ saberem explicar, ou pella antiguidade dos tempos, &amp; distancia das naçoens deixaraõ escuras.</s> <s>Na ley de Deos os prophetas foraõ os interpretes da vontade divina.</s> <s>Na gentilidade os que manifestavaõ o sentido dos Oraculos, eraõ os interpretes das fabulosas Deidades, por isso chama Virgilio Interpres Divum, ao Sacerdote, que interpretava os Oraculos.</s> <s>Na Physica os philosophos, que investigaõ, &amp; descobrem segredos naturaes, saõ interpretes da natureza.</s> <s>Na vida moral os olhos saõ os interpretes da alma, os suspiros saõ interpretes de hum coraçaõ magoado. &amp; c. Todos estes interpretes se podem significar em Latim com a palavra Interpres, etis, Masc. &amp; Fem. Cic. Caesar.</s> <s>Explanator, &amp; Explicator, is.</s> <s>Masc. que tambem saõ de Cicero, propriamente significaõ o interprete, que declara palavras, ou escritos escuros.</s></sense>
+            <sense><s>Fazer alguma cousa por meyo de interpretes.</s> <s>Per interpretes aliquid agere. Cic.</s></sense>
+            <sense><s>Mithridates, Rey de vinte &amp; duas naçoens, julgava as causas em outras tantas lingoas, fallando publicamente aos povos de cada naçaõ em particular, sem necessitar de interprete.</s> <s>Mithridates, duarum &amp; viginti gentium Rex, totidem linguis jura dixit, pro concione singulas sine interprete affatus. Plin. Hist. lib. 7. cap. 24.</s></sense>
+            </entry>
+          <pb n="172" facs="https://archive.org/download/002994-04-completo/page/n687.jpg"/><entry>
+            <form>interpreza.</form>
+            <sense><xr type="see">Vid. Interpresa</xr>.</sense>
+            </entry>
+          <entry>
+            <form>interregno.</form>
+            <sense><s>O espaço de tempo, em que hum reino, ou hum Imperio fica sem Rey, ou sem Emperador, até á criaçaõ, ou eleiçaõ de outro, como de ordinario succede nos reinos electivos.</s> <s>Interregnum, i. Neut. Cic.</s></sense>
+            <sense><s>As cousas se vaõ dispondo a hum interregno.</s> <s>Res fluit ad interregnum. Cic.</s></sense>
+            <sense><s>Aquelle, que em Roma antigamente governava nos interregnos, chamavase Interrex, egis. Masc. Cic. Tit. Liv.</s><cit type="abonacao"><quote><s>Depois de passado o Interregno de 22. annos.</s> <s>Vida do Principe Eleitor, pag. 251.</s></quote></cit></sense>
+            </entry>
+          <entry>
+            <form>interrogaçam.</form>
+            <sense><s>Pergunta, sobre materia, de que se quer ter noticia.</s> <s>Interrogatio, &amp; algumas vezes, Percontatio, onis. Fem. Cic.</s></sense>
+            <sense><s>Interrogaçaõ.</s> <s>O que se pergunta.</s> <s>Interrogatum, i. Neut. Cic.</s></sense>
+            <sense><s>Pequena interrogaçaõ.</s> <s>Interrogatiuncula, ae. Fem. Cic.</s></sense>
+            <sense><s>Por interrogaçaõ. Interrogativè. Ascon. Pedian.</s></sense>
+            <sense><s>Interrogaçaõ.</s> <s>Figura da Rhetorica.</s> <s>He huma especie de Apostrophe do Orador aos ouvintes, ou a outras cousas. Interrogatio.</s><cit type="abonacao"><quote><s>Aquella Interrogaçaõ enfatica tinha lugar de affirmaçaõ.</s> <s>Vieira, Tom. 2. 372.</s></quote></cit></sense>
+            <sense><s>Interrogaçaõ (</s><usg type="dom">Termo Grammatical</usg>) <s>Ponto de interrogaçaõ, ou sinal interrogativo, he hum S às avessas em cima de hum ponto, nesta forma ? serve para quando perguntamos alguma cousa, &amp; se poem no fim da clausula, ou sentença, em que fazemos a pergunta.</s> <s>Signum interrogationis, ou interrogandi nota, ae. Fem.</s></sense>
+            </entry>
+          <entry>
+            <form>interrogar a alguem.</form>
+            <sense><s>Aliquem de aliquâ re interrogare (o, avi, atum) Cic.</s> <xr type="see">Vid. Perguntar</xr>.</sense>
+            </entry>
+          <entry>
+            <form>interrogativo.</form>
+            <sense><s>Interrogatívo.</s> <s>Dizse dos modos de fallar com interrogaçaõ; como quando digo, Porque razaõ?</s> <s>Como foy isto?</s> <s>Sinal interrogativo, ou ponto de interrogaçaõ.</s> <s>Interrogandi nota, ae. Fem.</s> <s>Vid. Interrogaçaõ.</s></sense>
+            </entry>
+          <entry>
+            <form>interrogatorio.</form>
+            <sense><s>Interrogatório (</s><usg type="dom">Termo da pratica Forense</usg>) <s>He hum acto juridico do juiz, ou Commissario deputado, com que se faz dar juramento à parte de responder com verdade às perguntas, que se lhe fizerem.</s> <s>Judiciaria, ou judicialis, ou juridicialis interrogatio. ou Judicis interrogata, orum. Neut. plur.</s><cit type="abonacao"><quote><s>Todo o rigor dos Interrogatorios, que o Direito dispoem.</s> <s>Macedo, Relaçaõ do Assassinio, pag. 9.</s></quote></cit></sense>
+            </entry>
+          <entry>
+            <form>interrompedor.</form>
+            <sense><s>Interrompedôr.</s> <s>O que interrompe.</s> <s>Interrompedor. de quem falla.</s> <s>Alieni sermonis interpellator, is. Masc.</s> <s>Auctor ad Herenn.</s></sense>
+            <sense><s>Interrompedor da paz.</s> <s>Pacis turbator, is. Masc.</s><cit type="abonacao"><quote><s>Primeiro Author da guerra, &amp; Interrompedor da paz. Vasconcel.</s> <s>Arte Militar, 15. vers.</s></quote></cit></sense>
+            </entry>
+          <entry>
+            <form>interromper.</form>
+            <sense><s>Estorvar.</s> <xr type="see">Vid. no seu lugar</xr>.</sense>
+            <sense><s>Interromper.</s> <s>Impedir, atalhar a continuaçaõ de alguma cousa.</s> <s>Interromper a ordem, com que se tem começado.</s> <s>Coeptum ordinem interrumpere. Columel.</s> <s>Interromper o sono, a conversaçaõ, o discurso.</s> <s>Interrumpere somnos. Plin. Colloquia. Caesar. Sermonem. Plaut.</s> <s>Os Dialecticos interrompem os discursos.</s> <s>Sermonis interpellatores Dialectici.</s> <s>Auctor ad Herenn.</s> <s>Interromper o discurso.</s> <s>Abrumpere sermonem. Tacit.</s> <s>Sermonem medium intercipere. Quintil.</s> <s>O interromper o discurso de alguem.</s> <s>Sermonis alicujus interpellatio, onis. Femin. Cic.</s></sense>
+            <sense><s>Interromper a quem está lendo.</s> <s>Appellare legentem. Cic. Horat.</s></sense>
+            <sense><s>Interromper o curso da victoria.</s> <s>Inquietare victoriam. Tacit.</s> <s>Interromper a victoria já alcançada.</s> <s>Partam jam, praesentemque victoriam interpellare. Caesar.</s></sense>
+            <sense><s>Interromper a obra.</s> <s>Opus intermittere. Caesar.</s> <s>Abrumpere rem inchoatam. Plin.</s> <s>Interromper as suas occupaçoens ordinarias.</s> <s>Intermittere solita munia. Tacit.</s></sense>
+            <sense><s>Aqui me deleito, sem haver quem me interrompa.</s> <s>Hic me oblecto sine interpellatoribus. Cic.</s></sense>
+            <sense><s>Interromper huns amores.</s> <s>Interrumpere iter amoris. Cic.</s></sense>
+            <sense><s>Interrompeo o curso da sua <pb n="173" facs="https://archive.org/download/002994-04-completo/page/n688.jpg"/>liberalidade.</s> <s>Intermisit dare. Caesar.</s></sense>
+            <sense><s>Naõ vos hei de interromper, porque antes quero ouvir hum discurso seguido.</s> <s>Nihil te interpellabo continuantem orationem audire malo. Cic.</s></sense>
+            <sense><s>Nenhum cuidado, nenhum trabalho interrompe a sua vida.</s> <s>In eorum vitâ, nulla est intercapedo molestiae. Cic.</s><cit type="abonacao"><quote><s>Quem Interrompe o jantar, &amp; se levanta da mesa. Promptuar.</s> <s>Moral, 101.</s></quote></cit><cit type="abonacao"><quote><s>Interromper seu gosto. Mon. Lusit. Tom. 2. 78. col. 2.</s></quote></cit><cit type="abonacao"><quote><s>A luz naõ Interrompia a noite.</s> <s>Vieira, Tom. 1. pag. 884.</s></quote></cit></sense>
+            </entry>
+          <entry>
+            <form>interroto.</form>
+            <sense><s>Desordenado.</s> <s>Exercito interrupto.</s> <s>O que marcha sem ordem.</s> <s>Inordinati, &amp; incompositi milites. Tit. Liv.</s><cit type="abonacao"><quote><s>Se o inimigo vem mal ordenado, Interroto, &amp; confuso. Vasconc.</s> <s>Arte Militar, 151.</s></quote></cit></sense>
+            </entry>
+          <entry>
+            <form>interrupçam.</form>
+            <sense><s>Descontinuaçaõ.</s> <s>Intermissio, onis. Fem. Cic.</s> <s>Interruptio, que se acha em Quintiliano, he huma figura de Rhetorica.</s></sense>
+            <sense><s>Sem interrupçaõ.</s> <s>Sine ulla intermissione. Cic.</s> <s>Sine intermissu. Plin.</s> <s>Non interruptè. Cic.</s><cit type="abonacao"><quote><s>Sendo acabado com muytas Interrupçoens de tempo.</s> <s>Varella, Num. Vocal, pag. 570.</s></quote></cit></sense>
+            </entry>
+          <entry>
+            <form>interruptamente.</form>
+            <sense><s>Com interrupçaõ. Interruptè. Cic.</s></sense>
+            </entry>
+          <entry>
+            <form>interrupto.</form>
+            <sense><s>Descontinuado. Atalhado.</s> <s>Interruptus, a, um. Cic.</s></sense>
+            <sense><s>Estudos interruptos.</s> <s>Obrupta studia, orum. Neut. Plur. Quintil.</s></sense>
+            </entry>
+          <entry>
+            <form>intersecçam.</form>
+            <sense><s>Termo Geometrico.</s> <s>Ponto, no qual duas linhas, ou dous circulos se cruzaõ hum com outro.</s> <s>O Angulo se faz na intersecçaõ de duas linhas inclinadas.</s> <s>Hà Equinoccio, quando està o Sol na intersecçaõ do Equador, &amp; do Horizonte.</s> <s>Na Architectura, chamase Intersecçaõ aquella faxa adentada, que nos capiteis Jonicos, ou Corynthios das columnas, se poem ao longo do frizo.</s> <s>Intersectio, onis. Fem.</s> <s>He de Vitruvio, que diz Intersectio, quae Graecè Metoche dicitur.</s><cit type="abonacao"><quote><s>No lugar de Intersecçaõ faremos hum circulo.</s> <s>Carvalho Fabrica dos Relog. de Sol, 134.</s></quote></cit></sense>
+            </entry>
+          <entry>
+            <form>intersticio.</form>
+            <sense><s>Interstício (</s><usg type="dom">Termo Forense, &amp; Ecclesiastico</usg>) <s>O intervallo de tempo, determinado pellas leys; v. g. quando alguem para tomar ordens, &amp; quando as querem tomar extra tempora, sem guardar os intersticios, que o Direito, &amp; a Igreja ordenaõ, he preciso, alcançar de Roma dispensaçaõ.</s> <s>Interstitium, ij. Neut.</s> <s>He palavra de Hygino em outro sentido, mas podese applicar a este.</s></sense>
+            <sense><s>Intersticio (</s><usg type="dom">Termo de Medico</usg>) <s>He o espaço de doze horas, &amp; o termo da febre.</s> <s>Os Medicos dizem Interstitium, ij. Neutro.</s></sense>
+            </entry>
+          <entry>
+            <form>intervallar-se.</form>
+            <sense><s>Haver algum espaço de tempo, ou lugar, entre huma cousa, &amp; outra.</s> <s>Interponi, ou intercedere.</s> <s>Intervallouse algum tempo.</s> <s>Interpositum est aliquod tempus.</s> <s>He imitaçaõ de Plinio, que diz, Interpositis quinis diebus.</s> <s>Ainda se naõ haviaõ intervallado dez dias, quando, &amp; c. Dies nondum decem intercesserant, cum. Cic.</s><cit type="abonacao"><quote><s>Dado que antes, &amp; despois se Intervallassem alguns mezes.</s> <s>Lemos, Cercos de Malaca, pag. 57.</s></quote></cit></sense>
+            </entry>
+          <entry>
             <form>intervallo.</form>
             <sense><s>Espaço de tempo, ou distancia de hum lugar a outro.</s> <s>Intervallum, i. Neut. Cic.</s></sense>
             <sense><s>O intervallo de huma columna a outra.</s> <s>Intercolumnium, ij. Neut. Cic. Vitruv.</s> <s>Columella diz Spatium intervacans.</s> <s>Tambem lhe poderàs chamar Spatium duabus columnis, ou inter duas columnas interjectum.</s></sense>

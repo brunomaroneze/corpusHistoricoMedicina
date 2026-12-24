@@ -22,6 +22,10 @@ Uso:
   python scripts/bluteau_mapa_paginas.py --volume 1 --linhas 1-4349 --folha-inicial 118 \
       --saida obras/bluteau01_paginas.csv
 O OCR baixado fica em obras/bluteau_ia/ (ignorado pelo git).
+
+O TXT foi retirado do repositório em 24/12/2026, depois de conferido que todo o seu texto está em
+obras/bluteau01.xml a bluteau10.xml. Para rodar este script, recupere-o do histórico do Git:
+  git show 65152a2:obras/bluteauintegral.txt > obras/bluteauintegral.txt
 """
 import argparse
 import bisect

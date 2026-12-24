@@ -19,6 +19,10 @@ Supplemento. Os cortes de confiança "baixa" devem ser conferidos nas imagens.
 
 Uso: python scripts/bluteau_separar_suplemento.py
 (o OCR dos dez volumes é baixado para obras/bluteau_ia/ na primeira vez)
+
+O TXT foi retirado do repositório em 24/12/2026, depois de conferido que todo o seu texto está em
+obras/bluteau01.xml a bluteau10.xml. Para rodar este script, recupere-o do histórico do Git:
+  git show 65152a2:obras/bluteauintegral.txt > obras/bluteauintegral.txt
 """
 import bisect
 import csv
