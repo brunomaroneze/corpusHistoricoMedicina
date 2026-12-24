@@ -6,6 +6,24 @@
   - [ ] *Aviso à gente do mar* (1794): já está no córpus, em transcrição própria; comparar com os capítulos transcritos por eles.
   - [ ] Ver se há outros textos na página dos manuais médicos do século XIX.
 - [ ] Córpus: incorporar as obras levantadas em `relatorios/obras_internet_archive.md` (23 obras do "Dicionário Biográfico de Cientistas, Engenheiros e Médicos em Portugal", 19 no Internet Archive e 4 só no Google Books). Começar pelas de OCR bom no Internet Archive. Para as do Google Books, baixar o PDF e avaliar o OCR à mão. A *Atalaya da vida* de Semedo também está no item acima (transcrição parcial da UFRGS): decidir entre as duas fontes.
+- [ ] Fontes citadas por Bluteau (para recuar as datações do dicionário): listar todas as obras das abonações, com o número de citações.
+  - Ponto de partida, em `obras/bluteau01.xml` (OCR ruim; conferir com as imagens): o "Catalogo dos Autores Portuguezes" (a partir da linha 2431), o índice por matéria (Cirurgia, linha 3859; Medicina, linha 3922) e a tabela de abreviaturas (a partir da linha 4167).
+  - As citações (cerca de 27.700 trechos entre chaves) já podem ser extraídas de `obras/bluteauintegral.txt`, sem esperar os vols. 3 a 10. É preciso unificar as abreviaturas ("Recopil. de Cirurg.", "Recop. da Cirurg."...).
+- [ ] Obras a incluir a partir das fontes de Bluteau, por etapas: primeiro o século XVIII, depois recuar. Números de citações aproximados. Anotar sempre a edição usada, que pode não ser a primeira.
+  - [ ] Século XVIII, já em `relatorios/obras_internet_archive.md`: Vigier, *Thesouro Apollineo* (1714; 31 citações; no Internet Archive só a 2.ª ed., de 1745, com OCR bom).
+  - [ ] Século XVII, já em `relatorios/obras_internet_archive.md`: Curvo Semedo, *Polyanthea Medicinal* (1697; cerca de 135 citações; Internet Archive: 1704, 1716 e 1741; Google Books: 1697) e *Tratado da Peste* (1680; 9 citações; só no Google Books).
+  - [ ] Século XVII, ainda não procuradas (ver se há exemplar digitalizado). As datas são as das edições do catálogo de Bluteau:
+    - Francisco Morato Roma, *Luz da Medicina* (1672): 465 citações.
+    - Antonio da Cruz, *Recopilaçam de Cirurgia* (1661; há edição anterior): 358.
+    - Madeira, *de Morbo Gallico* (identificar a edição): até 276, contando possíveis homônimos.
+    - Manoel de Azevedo, *Correcçam de Abusos* (1668): 264.
+    - Joseph Homem de Andrade, *Apologia* e *Trituração da Jalapa* (1692): menos de 227 (a contagem inclui outras obras "apologéticas").
+    - Antonio Ferreira, *Cirurgia* (identificar título e edição): 183.
+    - Antonio Pereira Rego, *Instrucçam da Cavallaria de Brida*, com um tratado de alveitaria (1692?): cerca de 120.
+    - Gabriel Grisley, *Desenganos para a Medicina* (1656): 45.
+    - Isidoro Barreira, *Tratado das Significaçoens das Plantas*: cerca de 5.
+    - Pouco ou nada citadas, mas no catálogo: Affonso de Miranda, *Dialogo da perfeiçam do bom Medico* (1562, conferir: o OCR traz 1662); Antonio Teixeira, *Epitome das noticias Astrologicas para a Medicina* (1670); Manoel dos Reys Tavares, *Controversias Medicas* (1667; pode ser em latim); Manoel Leitam, *Pratica de Barbeiros*.
+  - [ ] Século XVI e obras não médicas (mais adiante): Garcia da Orta, *Coloquios dos Simples* (1563); Simão de Vasconcellos, *Noticias do Brasil* (236 citações; nomes de plantas e animais).
 - [ ] Imagens: verificar as licenças de Santucci (Duke), Novaes (National Library of Medicine) e Brotero (autorização da Universidade de Coimbra ou Google Books). Até lá, "Imagem indisponível".
 - [ ] Brotero 2: decidir o que fazer com as pp. 138 e 302, em branco.
 - [ ] Carvalho: conferir o relatório `carvalhoavisotranskribus/scripts/relatorios/hifen_palavras_raras.txt` (em `obras`, fora do Git).
