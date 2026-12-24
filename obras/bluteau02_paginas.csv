@@ -3,7 +3,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,9,2,sequência,,4350,1439,23,trigramas,0.67,z ruptamente atabusprobinciaes serbus por diauusprouincia
 2,10,3,sequência,3,4351,0,55,trigramas,1.00,baa baal baal hepalaura phenicia que
 2,11,4,OCR,4,4357,324,21,trigramas,1.00,baa do a noite se comeca
-2,12,5,sequência,5,4361,2719,17,trigramas,0.33,bab guntas que lhe sizese o
+2,12,5,sequência,5,4361,1260,33,trigramas,1.00,bab guntas que lhe sizese o
 2,13,6,OCR,6,4371,339,27,trigramas,1.00,bab que nao tem pedra de
 2,14,7,sequência,7,4375,839,31,trigramas,0.93,bac toda a planicieque sica sora
 2,15,8,OCR,8,4385,563,31,trigramas,0.93,bac per longitudmem ruecipiet semuna triginta
@@ -63,7 +63,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,69,62,OCR,62,4791,326,12,trigramas,0.93,bas bastentemente despois ueio a heraclca
 2,70,63,sequência,63,4793,406,13,trigramas,0.93,bas hicout sit satis ad agendumuercor
 2,71,64,OCR,64,4796,1568,33,trigramas,0.93,bas nio os iurisconsultos chamaospurtus ao
-2,72,65,sequência,65,4801,488,22,trigramas,0.53,bas huma batida de paos a
+2,72,65,sequência,65,4801,226,22,trigramas,0.40,bas huma batida de paos a
 2,73,66,sequência,66,4809,1315,12,trigramas,0.93,bat batalha mal succedida prelium male
 2,74,67,sequência,67,4809,4790,11,trigramas,0.93,bat se uencera catilina a primeira
 2,75,68,sequência,68,4813,421,10,trigramas,0.67,bat altercaridimicarecertare om rixari cum aliquo
@@ -85,7 +85,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,91,84,sequência,84,4935,2026,32,trigramas,0.73,bee in terra deorsum mec cor
 2,92,85,sequência,85,4938,131,38,trigramas,0.93,seh pedes e quacsquer animaes bestas
 2,93,86,sequência,86,4943,304,26,trigramas,1.00,bel exosculor aducrte certo critico que
-2,94,87,sequência,87,4945,0,31,trigramas,0.40,bei osculis satigare tacit od e
+2,94,87,sequência,87,4943,3948,31,trigramas,0.67,bei osculis satigare tacit od e
 2,95,88,sequência,88,4950,685,14,trigramas,0.93,bei tes ate uilla noua do
 2,96,89,sequência,89,4960,2121,55,trigramas,1.00,bel de s ieronimo este templo
 2,97,90,sequência,90,4970,551,11,trigramas,0.80,rel rao os antigos o nome
@@ -125,7 +125,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,131,124,OCR,124,5234,149,23,trigramas,0.87,biel ni ta ou outro que
 2,132,125,sequência,125,5251,47,18,trigramas,0.53,bip bipbipede bipede he palaura latina
 2,133,126,OCR,126,5261,713,32,trigramas,1.00,bir do birro aos eserauos nao
-2,134,127,sequência,127,5271,373,20,trigramas,0.67,bis o t dizes tritauusa tritauia
+2,134,127,sequência,127,5270,294,20,trigramas,1.00,bis o t dizes tritauusa tritauia
 2,135,128,OCR,128,5290,227,17,trigramas,0.47,bis nho a bisonharia dos soldados
 2,136,129,sequência,129,5298,604,52,trigramas,1.00,bis bisexto porque a intercalacao das
 2,137,130,sequência,130,5315,51,23,trigramas,0.67,se biz con bizarriagraca garbo bom
@@ -139,12 +139,12 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,145,138,OCR,138,5363,135,27,trigramas,0.80,poc columnas sica debaixo do plintho
 2,146,139,sequência,139,5371,1064,24,trigramas,0.87,bod plena dicnitatisplene concordic cicpro clue
 2,147,140,OCR,140,5378,0,29,trigramas,0.53,bod tom a ordenacao outros li
-2,148,141,sequência,141,5388,169,14,trigramas,0.20,bos cuius uoluntas plin libg capg
+2,148,141,sequência,141,5387,1852,14,trigramas,1.00,bos cuius uoluntas plin libg capg
 2,149,142,OCR,142,5395,144,29,trigramas,1.00,bo cd mas nao he o
 2,150,143,sequência,143,5407,520,20,trigramas,0.80,bol ladasublato in abra slobulo metulas
 2,151,144,sequência,144,5417,988,12,trigramas,0.53,nei tol mento de porcosglans querneaou
 2,152,145,sequência,145,5429,211,33,trigramas,0.53,tol c placenta e horat striblitase
-2,153,146,sequência,146,5431,543,34,trigramas,0.60,bol neita cidade outra torre a
+2,153,146,sequência,146,5430,697,38,trigramas,0.93,bol neita cidade outra torre a
 2,154,147,sequência,147,5435,1194,26,trigramas,0.87,pol do a erua da bolsa
 2,155,148,OCR,148,5445,364,13,trigramas,0.93,bom philosophos que na realidade sao
 2,156,149,sequência,149,5445,3901,17,trigramas,0.93,bom de transplantar sic exculte quinquens
@@ -152,7 +152,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,158,151,sequência,151,5449,2027,24,trigramas,0.87,bom barda nad he palaura usada
 2,159,152,OCR,152,5464,465,16,trigramas,0.40,bon quieres sem obitaculos aos noslos
 2,160,153,sequência,153,5472,502,23,trigramas,0.87,bon que neruo tractatum porque o
-2,161,154,sequência,154,5474,1647,32,trigramas,0.40,humidas hea causa porque muitas uezes
+2,161,154,sequência,154,5474,1280,35,trigramas,1.00,humidas hea causa porque muitas uezes
 2,162,155,sequência,155,5484,59,30,trigramas,0.93,poo pronunciando clara distinttamente as palauras
 2,163,156,sequência,156,5494,1004,20,trigramas,0.87,chama papilio triticiarins noite proprio lugar
 2,164,157,sequência,157,5505,28,9,trigramas,0.93,sor so como alguidarpratoc uasis la
@@ -187,7 +187,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,193,186,OCR,186,5691,406,30,trigramas,0.93,era l coma armada em hum
 2,194,187,sequência,187,5700,151,7,trigramas,0.93,bar braua auis sora plant brauo
 2,195,188,OCR,188,5708,0,16,trigramas,0.33,bre chuminebrazeiroc grande brazido slagrantesou ardentes
-2,196,189,sequência,189,5720,751,24,trigramas,0.27,bre lemoscercos de malacapag trelho pcnedoou
+2,196,189,sequência,189,5718,278,24,trigramas,0.80,bre lemoscercos de malacapag trelho pcnedoou
 2,197,190,OCR,190,5731,840,12,trigramas,0.73,bre breues sentencassententie conciseou cis comprebense
 2,198,191,sequência,191,5735,850,12,trigramas,0.73,bre diao commodamente lexalos consigo ara
 2,199,192,OCR,192,5748,28,29,trigramas,1.00,bri caua aiuntamento de gente porque
@@ -207,12 +207,12 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,213,206,sequência,206,5881,1629,39,trigramas,0.87,de mais em roda leuanta a
 2,214,207,sequência,207,5890,221,20,trigramas,1.00,bul mantimento quente slatulentocomo a as
 2,215,208,OCR,208,5901,804,20,trigramas,0.87,bul nes titliu aborrese o princepe
-2,216,209,sequência,209,5904,4271,13,trigramas,0.53,bul la aurea a bulla de
+2,216,209,sequência,209,5904,2393,13,trigramas,0.93,bul la aurea a bulla de
 2,217,210,OCR,210,5918,689,15,trigramas,0.93,eur no termo da uilla de
 2,218,211,sequência,211,5924,667,13,trigramas,0.93,bur ses do burz germanico tomarco
 2,219,212,OCR,212,5929,0,12,trigramas,1.00,bur burla id engano zombaria peca
-2,220,213,sequência,213,5941,0,25,trigramas,0.73,bus alterutrum nauis latus adducitur burziguiada
-2,221,214,sequência,,5945,2379,36,trigramas,0.47,bus buscar sua uida siando tecencos
+2,220,213,sequência,213,5939,1731,25,trigramas,1.00,bus alterutrum nauis latus adducitur burziguiada
+2,221,214,sequência,,5945,1882,41,trigramas,0.93,bus buscar sua uida siando tecencos
 2,222,215,sequência,,5962,436,28,trigramas,1.00,buz cauad caca os leuauad catiuos
 2,223,216,sequência,,,,0,sem âncora,,po e u e bilisima cidade
 2,224,1,reinício da paginação,,5970,456,25,trigramas,0.33,ca ea ne ses e sr
@@ -224,7 +224,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,230,7,sequência,7,5991,3418,37,trigramas,0.80,cab adduci potesut capite operto sitcicde
 2,231,8,OCR,8,5991,7184,32,trigramas,1.00,cab cabeca termo de agricultura lancar
 2,232,9,sequência,9,5991,10721,35,trigramas,1.00,cab tas uides cubertas de solhas
-2,233,10,OCR,10,5993,725,29,trigramas,0.33,cab de cabecal galuao tratad de
+2,233,10,OCR,10,5993,412,29,trigramas,0.93,cab de cabecal galuao tratad de
 2,234,11,sequência,11,5997,1119,39,trigramas,1.00,cab cabecear termo de liureiro he
 2,235,12,OCR,12,6002,1380,42,trigramas,1.00,cab iun nao se pode sazer
 2,236,13,sequência,13,6006,713,25,trigramas,1.00,cab augusto que este emperador crdenaua
@@ -234,7 +234,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,240,17,sequência,17,6012,2179,24,trigramas,0.93,cab phare cic a serua de
 2,241,18,OCR,18,6022,2021,21,trigramas,0.87,cab cecidere in prelio uiui bonciti
 2,242,19,sequência,19,6022,5672,18,trigramas,1.00,cab sacrisicur libacoers aos deoses ouras
-2,243,20,OCR,20,6022,10625,23,trigramas,0.47,cab que nas batalhas inuocao os
+2,243,20,OCR,20,6022,9428,23,trigramas,1.00,cab que nas batalhas inuocao os
 2,244,21,sequência,21,6027,2949,26,trigramas,0.87,cab que a minha quem cabritos
 2,245,22,sequência,22,6035,31,36,trigramas,0.87,ao cab paru um caprsirum a
 2,246,23,sequência,23,6051,186,21,trigramas,1.00,cac quer dizer lantar soraporque a
@@ -247,7 +247,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,253,30,sequência,30,6132,253,46,trigramas,0.93,tal cadea como muitas uezes succede
 2,254,31,sequência,31,6134,3309,5,trigramas,0.87,cad cicero letticulawe serts cadeira que
 2,255,32,OCR,32,6144,27,14,trigramas,1.00,cad derna ual o mesmo que
-2,256,33,sequência,33,6151,926,11,trigramas,0.13,cad ncre o que sabebem a
+2,256,33,sequência,33,6151,153,11,trigramas,0.80,cad ncre o que sabebem a
 2,257,34,sequência,34,6161,206,27,trigramas,1.00,cad roscadas uinhao a beiarse pela
 2,258,35,sequência,35,6167,0,30,trigramas,0.87,cas cae casa ou cass cidade
 2,259,36,sequência,36,6170,2033,42,trigramas,1.00,cas zimento os que pertendem que
@@ -319,7 +319,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,325,102,sequência,102,6556,1830,41,trigramas,1.00,can ettiliao cansora uerdadeira porque he
 2,326,103,sequência,103,6569,133,37,trigramas,0.87,can tra braua alceae semplin si
 2,327,104,OCR,104,6576,440,33,trigramas,1.00,can signisica canhoto porem nao se
-2,328,105,sequência,105,6584,850,41,trigramas,0.53,can esta na boca do cao
+2,328,105,sequência,105,6584,563,59,trigramas,1.00,can esta na boca do cao
 2,329,106,OCR,106,6592,1162,18,trigramas,0.87,can cano da penna a parte
 2,330,107,sequência,107,6597,140,31,trigramas,0.93,can deite princepe dos apoitolos mas
 2,331,108,OCR,108,6606,586,14,trigramas,0.80,can canonizado necio id cs necio
@@ -333,7 +333,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,339,116,OCR,116,6648,1754,31,trigramas,0.93,cao macs asim racionaes como irracionaes
 2,340,117,sequência,117,6650,2409,16,trigramas,1.00,cap ma o inserno que todo
 2,341,118,OCR,118,6651,3242,28,trigramas,1.00,cap porse a capa he marear
-2,342,119,sequência,119,6659,207,25,trigramas,0.27,cap sistulaqua sibilos edere solentqui castrant
+2,342,119,sequência,119,6657,198,25,trigramas,0.87,cap sistulaqua sibilos edere solentqui castrant
 2,343,120,OCR,120,6668,487,27,trigramas,0.93,cap ste sentido a palaura capaz
 2,344,121,sequência,121,6668,4098,20,trigramas,1.00,cap me tanto me crimine diguum
 2,345,122,sequência,122,6672,2567,58,trigramas,0.80,cap esrzos ce obras pias como
@@ -352,7 +352,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,358,135,sequência,135,6737,1380,29,trigramas,0.93,car masecic porem escreue este orador
 2,359,136,sequência,136,6745,291,22,trigramas,0.47,car aldourando no tomda sua ormt
 2,360,137,sequência,137,6752,486,13,trigramas,1.00,car sizeraono logo seu capitad contra
-2,361,138,OCR,138,6754,3770,34,trigramas,0.53,cap sulceradossittulas caran aueiospoligos c d
+2,361,138,OCR,138,6754,3525,34,trigramas,0.80,cap sulceradossittulas caran aueiospoligos c d
 2,362,139,sequência,139,6768,1119,16,trigramas,0.93,car das relacoens deste succesio carauaca
 2,363,140,OCR,140,6778,188,21,trigramas,0.67,car sorasteiro de qualquer nacaoou estado
 2,364,141,sequência,141,6786,355,10,trigramas,0.93,car estar no carcere eitar prezo
@@ -363,8 +363,8 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,369,146,sequência,146,6814,5577,23,trigramas,1.00,car bocaphe essicaciiiimo remedio para ponstadas
 2,370,147,sequência,147,6828,61,11,trigramas,0.93,car lis pretium quo maius catesa
 2,371,148,OCR,148,6833,0,28,trigramas,1.00,car cargo dignidade chamase aim porque
-2,372,149,sequência,149,6842,1743,23,trigramas,0.40,car tmodada nacad de toda a
-2,373,150,OCR,150,6858,421,26,trigramas,0.27,car christiana liberalite ou benignitate in
+2,372,149,sequência,149,6842,142,33,trigramas,1.00,car tmodada nacad de toda a
+2,373,150,OCR,150,6857,337,26,trigramas,1.00,car christiana liberalite ou benignitate in
 2,374,151,sequência,151,6868,64,43,trigramas,1.00,car cores saz que durem mais
 2,375,152,sequência,152,6873,16,22,trigramas,1.00,tua car lenta de muita gente
 2,376,153,sequência,153,6879,1712,15,trigramas,0.80,car carne assada carocornelcels co piinio
@@ -378,7 +378,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,384,161,sequência,161,6930,24,17,trigramas,0.87,ear seu lugare costa huma carrega
 2,385,162,OCR,162,6935,2888,18,trigramas,1.00,car oraue tenho a cabeca carregada
 2,386,163,sequência,163,6937,3009,15,trigramas,0.93,car louuores ex laudibus esritudinem ou
-2,387,164,OCR,164,6939,3783,7,trigramas,0.47,car ci nnasque correm em sioc
+2,387,164,OCR,164,6939,3546,13,trigramas,0.93,car ci nnasque correm em sioc
 2,388,165,sequência,165,6951,222,13,trigramas,0.87,car aum chamando a mulaque tira
 2,389,166,OCR,166,6959,174,10,trigramas,1.00,car iectiuo uictorinsa um he de
 2,390,167,sequência,167,6960,3239,7,trigramas,0.93,car me nunquam epissolam must tenho
@@ -397,7 +397,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,403,180,OCR,180,7032,1968,32,trigramas,0.93,cas rico de cento nao ha
 2,404,181,sequência,181,7035,1213,14,trigramas,1.00,cas aues caseiras ou domeiticas que
 2,405,182,OCR,182,7038,2917,34,trigramas,1.00,cas nem collocare cic he caso
-2,406,183,sequência,183,7053,882,13,trigramas,0.20,cas um uid annullado caso irrito
+2,406,183,sequência,183,7052,39,16,trigramas,1.00,cas um uid annullado caso irrito
 2,407,184,OCR,184,7057,2012,20,trigramas,1.00,gas de suas caitas que por
 2,408,185,sequência,185,7062,782,18,trigramas,1.00,cas castanha pilada cassanea aresadtao sua
 2,409,186,OCR,186,7074,68,50,trigramas,1.00,cas dos castellos antigamente hauia nelle
@@ -478,7 +478,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,484,261,sequência,261,7573,0,30,trigramas,0.93,ces cestro ou sestro uid sesiro
 2,485,262,sequência,262,7582,1676,32,trigramas,0.60,clt o costuma leuar o dito
 2,486,263,sequência,263,7590,53,33,trigramas,0.87,ceu natus a tm lib blog
-2,487,264,sequência,264,7596,3099,34,trigramas,0.47,ce u sua o gosto chag
+2,487,264,sequência,264,7596,2354,34,trigramas,0.80,ce u sua o gosto chag
 2,488,265,sequência,265,7603,655,19,trigramas,1.00,cha de uioleta he omeihor comgrande
 2,489,266,OCR,266,7612,97,19,trigramas,0.87,cha mentum a neut mais usado
 2,490,267,sequência,267,7625,727,38,trigramas,0.93,cha riaes temas chagas compoltas diuersas
@@ -498,16 +498,16 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,504,281,sequência,281,7749,4377,28,trigramas,1.00,cha slacarias chaues da dita abobada
 2,505,282,sequência,282,7755,352,24,trigramas,0.27,cha a r ed ceembarcacoens ciaulmin
 2,506,283,sequência,283,7766,753,6,trigramas,0.80,crs chegar a tempo ddese adtempus
-2,507,284,OCR,284,7766,4745,21,trigramas,0.40,che tido c ad aliquem seadiuncere
+2,507,284,OCR,284,7766,4431,21,trigramas,0.87,che tido c ad aliquem seadiuncere
 2,508,285,sequência,285,7769,1224,17,trigramas,0.93,che thesaurum domi pliut paraque meu
 2,509,286,sequência,286,7773,788,6,trigramas,0.93,che tamanho de huma perola grande
 2,510,287,sequência,287,7777,970,33,trigramas,0.93,che recolheuse para a sua tendadonde
 2,511,288,OCR,288,7785,1422,36,trigramas,0.87,che soneio pos ser peninsula uid
 2,512,289,sequência,289,7800,1134,41,trigramas,0.93,chi de tito liuio que diz
-2,513,290,OCR,290,7827,366,36,trigramas,0.27,chi us buracos he sinal de
-2,514,291,sequência,291,7836,353,13,trigramas,0.13,ch rectiscar re chunia some chimico
+2,513,290,OCR,290,7825,104,36,trigramas,1.00,chi us buracos he sinal de
+2,514,291,sequência,291,7833,1434,18,trigramas,0.67,ch rectiscar re chunia some chimico
 2,515,292,OCR,292,7843,60,24,trigramas,0.73,a reto com suas milhas a
-2,516,293,sequência,293,7859,306,7,trigramas,0.20,chi dade porto de mat numa
+2,516,293,sequência,293,7856,20,13,trigramas,1.00,chi dade porto de mat numa
 2,517,294,OCR,294,7878,551,19,trigramas,1.00,chl tiio que parecia uidro hoie
 2,518,295,sequência,295,7888,0,68,trigramas,1.00,cho chocalheiro aquelle que diz o
 2,519,296,OCR,296,7893,218,25,trigramas,1.00,cho oxis masc scurra musc cic
@@ -515,7 +515,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,521,298,OCR,298,7920,1067,19,trigramas,0.67,cho o insere ou desiere lac
 2,522,299,sequência,299,7920,4411,65,trigramas,1.00,cho adagios portuguezes do chorar chorar
 2,523,300,OCR,300,7932,1401,15,trigramas,0.80,cho mem em que choue a
-2,524,301,sequência,301,7941,241,21,trigramas,0.87,cho choutad o que anda de
+2,524,301,sequência,301,7941,0,21,trigramas,0.93,cho choutad o que anda de
 2,525,302,OCR,302,7948,391,36,trigramas,0.93,chr ignominidsoschamandolhes embusteiros seiticeiros mas tambem
 2,526,303,sequência,303,7950,517,31,trigramas,0.93,chr pas innocencio ii sixto u
 2,527,304,sequência,304,7962,0,14,trigramas,1.00,chu chu chuca uid chuco partezanas
@@ -525,7 +525,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,531,308,OCR,308,8006,181,22,trigramas,0.73,ui rbiadichs dolor oris masc pl
 2,532,309,sequência,309,8022,101,29,trigramas,0.87,cid stompe o interior uarella numuocai
 2,533,310,sequência,310,8033,355,53,trigramas,0.87,cid marauilhaque nao tenhamos nome peoprio
-2,534,311,sequência,311,8037,2140,19,trigramas,0.60,cik a cisra so sera de
+2,534,311,sequência,311,8037,1723,25,trigramas,0.87,cik a cisra so sera de
 2,535,312,sequência,312,8042,2567,17,trigramas,0.93,cig uender ou que he cestro
 2,536,313,sequência,313,8046,30,16,trigramas,0.93,cil ao inimigo para lhe sazer
 2,537,314,sequência,314,8053,1435,17,trigramas,0.93,aid cim aminper desrudet terent e
@@ -544,7 +544,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,550,327,sequência,327,8142,20,10,trigramas,0.93,or creuets wid circunseripriuo circumiscriptus a
 2,551,328,OCR,328,8150,599,33,trigramas,1.00,cir smo poeta se le circunssetit
 2,552,329,sequência,329,8163,133,41,trigramas,0.87,cir cirtrgiao que saz particular prosissao
-2,553,330,OCR,330,8174,1770,31,trigramas,0.33,cis cisne titulo que se ca
+2,553,330,OCR,330,8174,313,33,trigramas,0.93,cis cisne titulo que se ca
 2,554,331,sequência,331,8187,185,36,trigramas,1.00,cit suelha hespanha citerior historde s
 2,555,332,sequência,332,8211,656,19,trigramas,0.87,ciu uid li numacap possiiio ciuilis
 2,556,333,sequência,333,8218,1698,59,trigramas,1.00,ciu entre dudas i creer uacillando
@@ -565,13 +565,13 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,571,348,sequência,348,8319,605,16,trigramas,0.67,coa he menta coire densarique lac
 2,572,349,sequência,349,8327,535,31,trigramas,1.00,cob cobardia cobardia ou couardia sraqueza
 2,573,350,OCR,350,8334,985,48,trigramas,1.00,cob lanca a penas se lhe
-2,574,351,sequência,351,8334,6823,33,trigramas,0.40,cob thro unta os olhos para
+2,574,351,sequência,351,8334,4560,46,trigramas,1.00,cob thro unta os olhos para
 2,575,352,sequência,352,8338,3011,42,trigramas,0.87,z cob nar a cobrarse de
 2,576,353,sequência,353,8344,1409,39,trigramas,1.00,coc occidente como de betel no
 2,577,354,OCR,354,8355,973,50,trigramas,0.80,col e com a meitna razao
 2,578,355,sequência,355,8360,213,23,trigramas,1.00,coc coleira preta he o bugiodos
 2,579,356,OCR,356,8367,101,49,trigramas,0.93,cocc caracol uid caracol duas sermosas
-2,580,357,sequência,357,8371,1668,47,trigramas,0.20,coc pais que nao permitad que
+2,580,357,sequência,357,8371,1358,50,trigramas,0.93,coc pais que nao permitad que
 2,581,358,OCR,358,8384,812,24,trigramas,0.93,na os codecos se cortad o
 2,582,359,sequência,359,8399,0,22,trigramas,0.93,coe coentro erua conhecida coriandrum aneut
 2,583,360,OCR,360,8403,2033,56,trigramas,0.93,cos interpretes coeuos a alexandre magno
@@ -581,7 +581,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,587,364,OCR,364,8432,1110,39,trigramas,1.00,col pes tem por armas huma
 2,588,365,sequência,365,8432,4895,34,trigramas,1.00,col zambuia obidos no atcebiipado de
 2,589,366,sequência,366,8436,23,27,trigramas,0.87,coinquinadocoinquinadomaculado manchado no sentido metaphorico contaminatus
-2,590,367,sequência,367,8442,1939,21,trigramas,0.53,col ou como outros lhe chamas
+2,590,367,sequência,367,8442,1506,21,trigramas,0.87,col ou como outros lhe chamas
 2,591,368,sequência,368,8454,398,12,trigramas,0.73,col chea terido mais humarisca nuntrataddas
 2,592,369,sequência,369,8463,168,14,trigramas,0.87,col res mas tem uirtude desecatiua
 2,593,370,OCR,370,8467,1202,17,trigramas,0.93,col prato mais citimado do banquete
@@ -665,7 +665,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,671,448,OCR,448,8883,1219,35,trigramas,0.87,con ai ro pires de castro
 2,672,449,sequência,449,8885,256,15,trigramas,0.80,con aceithr as er ndicoens d
 2,673,450,OCR,450,8890,185,24,trigramas,0.87,con passiones o adiedtiuo condignus d
-2,674,451,sequência,451,8907,329,18,trigramas,0.40,con neutplant iuuen ueiase sobre a
+2,674,451,sequência,451,8907,111,18,trigramas,0.80,con neutplant iuuen ueiase sobre a
 2,675,452,sequência,452,8911,1799,43,trigramas,0.87,as con x conegos leigos seculares
 2,676,453,sequência,453,8920,100,25,trigramas,1.00,con conseicoar temperar alguma cousa comdrogas
 2,677,454,OCR,454,8931,278,6,trigramas,0.87,con seiione eurati sui comprobauit cic
@@ -694,7 +694,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,700,477,sequência,477,9070,512,49,trigramas,1.00,con consctuase a saude obseruando o
 2,701,478,sequência,478,9078,146,23,trigramas,1.00,em con considerarpor os olhos attentamente
 2,702,479,sequência,479,9086,0,31,trigramas,0.87,con consistorioconsisioriotermo da curiaroniana conigreslo ou
-2,703,480,sequência,480,9090,0,3,trigramas,0.47,ao con lhos casarad buns com
+2,703,480,sequência,480,9089,121,3,trigramas,0.53,ao con lhos casarad buns com
 2,704,481,sequência,481,9099,605,16,trigramas,1.00,con tinantur uulnera candido oui cels
 2,705,482,sequência,482,9107,704,15,trigramas,0.67,cousa que a a como disce
 2,706,483,sequência,483,9112,1525,6,trigramas,0.60,con seiro de lotuas e mon
@@ -727,7 +727,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,733,510,sequência,,9271,1499,26,trigramas,0.80,so con minucre amicitiam nostram pideatur
 2,734,511,sequência,,9278,408,18,trigramas,0.87,con la sortiter ou andalter adire
 2,735,512,sequência,,9289,110,23,trigramas,0.27,con contrauir as leistatdens preceitos c
-2,736,513-514,numeração por colunas,,9296,431,15,trigramas,0.80,con controuersoponto controuets so quelto controuersu
+2,736,513-514,numeração por colunas,,9296,0,15,trigramas,0.93,con controuersoponto controuets so quelto controuersu
 2,737,515-516,numeração por colunas,,9307,116,15,trigramas,0.87,ee con ualecido satis srmo corpore
 2,738,517-518,numeração por colunas,,9313,504,33,trigramas,0.87,con commigo ego si mei commods
 2,739,519-520,numeração por colunas,,9321,467,5,trigramas,0.80,t con te nrbanus sciti ac
@@ -748,7 +748,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,754,539,sequência,539,9382,3902,15,trigramas,0.87,cor tres semicitculares no orisicio da
 2,755,540,sequência,540,9382,7698,16,trigramas,0.73,gor iiussorte pipes melesiaruosheis se xr
 2,756,541,sequência,541,9382,11546,4,trigramas,0.93,cor ouso dizer tnii let animo
-2,757,542,sequência,542,9382,16124,7,trigramas,0.47,ccr a de hum blaneta se
+2,757,542,sequência,542,9382,15019,7,trigramas,1.00,ccr a de hum blaneta se
 2,758,543,sequência,543,9389,1847,6,trigramas,0.93,cor quando a pesloa que o
 2,759,544,OCR,544,9391,349,10,trigramas,0.73,au dos planetaspagiuerle corar dissaicar ic
 2,760,545,sequência,545,9404,305,22,trigramas,1.00,cor tem barbelha mas tem huma
@@ -756,7 +756,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,762,547,sequência,547,9413,350,8,trigramas,0.93,cor adagios portuguezes do uordeiro do
 2,763,548,sequência,548,9424,397,10,trigramas,1.00,tem razao de mais de que
 2,764,549,sequência,549,9436,8,21,trigramas,0.73,cor de lishoapartpag coricacorica he huma
-2,765,550,sequência,550,9450,0,24,trigramas,0.80,cor cornnum ligamennisnent e corneelina cornelina
+2,765,550,sequência,550,9449,81,24,trigramas,0.87,cor cornnum ligamennisnent e corneelina cornelina
 2,766,551,sequência,551,9459,438,22,trigramas,0.87,peca seruem de adorno s resorcos
 2,767,552,sequência,552,9462,3392,11,trigramas,0.73,se cor luna ueuertentes com prima
 2,768,553,sequência,553,,,0,sem âncora,,seitoiiao diuina r edeioptor cuiusuxor capet
@@ -775,8 +775,8 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,781,566,sequência,566,9531,5843,12,trigramas,0.67,z cor doscurisexpedirtisacum elorar corrente sacilmente
 2,782,567,sequência,567,9534,1556,11,trigramas,0.93,cor o que correo eitadio deue
 2,783,568,sequência,568,9534,5279,11,trigramas,1.00,porque corre tambem nao se congeiaria
-2,784,569,sequência,569,9534,9333,15,trigramas,0.40,cor ex suetiin gallacapcorreo portos doo
-2,785,570,sequência,570,9540,1183,12,trigramas,0.13,eo cor aneiro em materia uentrea
+2,784,569,sequência,569,9534,9026,15,trigramas,0.80,cor ex suetiin gallacapcorreo portos doo
+2,785,570,sequência,570,9540,704,12,trigramas,0.93,eo cor aneiro em materia uentrea
 2,786,571,sequência,571,9554,0,11,trigramas,1.00,cor corrozoracam o corroborar a accao
 2,787,572,sequência,572,9560,115,10,trigramas,0.80,ea cor resmas a necessidade obriga
 2,788,573,sequência,573,9572,335,6,trigramas,1.00,cor da kha adiacon bio calui
@@ -788,7 +788,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,794,579,sequência,579,9598,311,21,trigramas,0.73,cor cortico pequeno ueolustmasc liu ilodosirmaa
 2,795,580,sequência,580,9607,594,12,trigramas,0.73,bo cor onis sem couropor cortircorium
 2,796,581,sequência,581,9612,1217,14,trigramas,0.87,cor ueitres donde os homensuicrad a
-2,797,582,OCR,582,9619,602,34,trigramas,0.27,cos monias de s bernardo de
+2,797,582,OCR,582,9619,399,34,trigramas,1.00,cos monias de s bernardo de
 2,798,583,sequência,583,9630,0,5,trigramas,0.93,cos cosido cosido com agulhasutus aum
 2,799,584,OCR,584,9641,256,6,trigramas,1.00,cos tomar mouros a coslo naual
 2,800,585,sequência,585,9651,0,7,trigramas,0.67,cos s costas parte co animal
@@ -803,7 +803,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,809,594,OCR,594,9707,330,25,trigramas,0.93,cou acada conde uinte pelo querchamarao
 2,810,595,sequência,595,9718,157,15,trigramas,0.80,cou e pullorum receptaculumineut a prie
 2,811,596,OCR,596,9724,1408,9,trigramas,0.93,cou em cabello enxouios couros de
-2,812,597,sequência,597,9734,702,8,trigramas,0.07,cou cem sunt conuentus alii quos
+2,812,597,sequência,597,9734,343,8,trigramas,0.93,cou cem sunt conuentus alii quos
 2,813,598,sequência,598,9737,96,10,trigramas,0.53,rosuida do irmaa baitopagcol coxear andar
 2,814,599,sequência,599,9743,1193,6,trigramas,0.60,coz mento eumorem digererecels cozer digerir
 2,815,600,OCR,600,9750,71,37,trigramas,0.87,coz plant o soldado do qual
@@ -820,12 +820,12 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 2,826,611,sequência,611,9841,373,6,trigramas,0.53,e criar hum magistrado mani sratum
 2,827,612,sequência,612,9842,1067,6,trigramas,0.87,bta cr pontisice alexandre outauo cardinalis
 2,828,613,sequência,613,9850,89,3,trigramas,0.67,cri criminalcriminaconcernente a crimescruminalis deis ascon
-2,829,614,OCR,614,9860,113,16,trigramas,0.20,cri uarellanumuocalpag a cuia gloria penaurados
+2,829,614,OCR,614,9857,1082,16,trigramas,0.73,cri uarellanumuocalpag a cuia gloria penaurados
 2,830,615,sequência,615,9873,230,21,trigramas,1.00,cri huma pedra de chuua esta
 2,831,616,OCR,616,9880,1098,17,trigramas,0.60,cri atendentes basuer pratentre heracl democpag
 2,832,617,sequência,617,9893,18,24,trigramas,0.93,cro amphibio cipecie de lagarto grande
 2,833,618,OCR,618,9897,483,16,trigramas,0.93,cro derego ria cromaticocromatico termo musicoo
-2,834,619,sequência,619,9913,46,10,trigramas,0.47,cru huma destas palauras no seu
+2,834,619,sequência,619,9912,122,12,trigramas,0.47,cru huma destas palauras no seu
 2,835,620,OCR,620,9917,1415,10,trigramas,0.93,cru re leoemcic sartar a sua
 2,836,621,sequência,621,9924,2256,11,trigramas,0.87,cru emque o silho de dezos
 2,837,622,OCR,622,9925,139,20,trigramas,1.00,cru andauao traziao por insignia huma
