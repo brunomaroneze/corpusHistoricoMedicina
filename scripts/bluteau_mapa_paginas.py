@@ -22,6 +22,10 @@ Uso:
   python scripts/bluteau_mapa_paginas.py --volume 1 --linhas 1-4349 --folha-inicial 118 \
       --saida obras/bluteau01_paginas.csv
 O OCR baixado fica em obras/bluteau_ia/ (ignorado pelo git).
+
+O TXT foi retirado do repositório em 24/12/2026, depois de conferido que todo o seu texto está em
+obras/bluteau01.xml a bluteau10.xml. Para rodar este script, recupere-o do histórico do Git:
+  git show 65152a2:obras/bluteauintegral.txt > obras/bluteauintegral.txt
 """
 import argparse
 import bisect
@@ -97,7 +101,7 @@ def numeros_lidos(texto):
     return {int(m.group()) for w in pontas for m in [re.fullmatch(r"\d{1,3}", w.strip(".,;:'\"“”»«|()"))] if m}
 
 
-def numerar(saida, leituras, pagina_inicial=1, reinicios=(), duplas=()):
+def numerar(saida, leituras, pagina_inicial=1, reinicios=(), duplas=(), saltos=True):
     """Número impresso de cada página. O page_numbers.json do Internet Archive não é confiável
     (no vol. 1, a folha 430 traz impresso 323 e o Archive dá 313). Regra: segue a sequência
     (anterior + 1); aceita a leitura do OCR que confirma a sequência; aceita um salto só se a
@@ -107,18 +111,21 @@ def numerar(saida, leituras, pagina_inicial=1, reinicios=(), duplas=()):
     pagina_inicial: número da 1.ª página (folha inicial); reinicios: folhas em que a
     paginação recomeça em 1 (no vol. 2, a letra C); duplas: folhas em que o impresso numera
     as duas colunas, e não a página (no vol. 2, n736-n743 = 513-514 ... 527-528); o número
-    fica "513-514"."""
-    ant = None
+    fica "513-514".
+    saltos=False: ignora os saltos lidos no OCR (nos vols. 3-10 eram todos erros de leitura, 2 por 1,
+    conferidos nas imagens). As folhas em branco puladas contam na numeração."""
+    ant = folha_ant = None
     for i, linha in enumerate(saida):
         f = linha["folha"]
         lidos = leituras.get(f, set())
-        esperado = ant + 1 if ant is not None else pagina_inicial
+        esperado = ant + f - folha_ant if ant is not None else pagina_inicial
+        folha_ant = f
         n, origem = esperado, "sequência"
         if f in reinicios:
             n, origem = 1, "reinício da paginação"
         elif esperado in lidos:
             origem = "OCR"
-        else:
+        elif saltos:
             for r in sorted(lidos):
                 if r == esperado or r < 10 or abs(r - esperado) > 40:
                     continue
@@ -213,6 +220,13 @@ def main():
     ap.add_argument("--duplas", nargs="*", default=[],
                     help="intervalos de folhas numeradas por colunas, com dois números por página "
                          "(ex.: 736-743 no vol. 2)")
+    ap.add_argument("--pular", type=int, nargs="*", default=[],
+                    help="folhas em branco, sem <pb/> (ex.: 325 no vol. 3)")
+    ap.add_argument("--sem-saltos", action="store_true",
+                    help="numerar só pela sequência, ignorando os saltos lidos no OCR")
+    ap.add_argument("--separacao", default=None,
+                    help="CSV de bluteau_separar_suplemento.py: tira dos vols. 1-8 (e põe nos 9-10) os "
+                         "acréscimos do Supplemento fundidos nos verbetes; usar também no conversor")
     ap.add_argument("--janela", type=int, default=6000, help="tokens adiante da página anterior")
     ap.add_argument("--saida", required=True)
     a = ap.parse_args()
@@ -223,9 +237,9 @@ def main():
     for intervalo in a.excluir:
         i0, i1 = (int(x) for x in intervalo.split("-"))
         fora.update(range(i0, i1 + 1))
-    sel = [(n, l) for n, l in enumerate(todas[ini - 1:fim], ini)
-           if l.strip() and n not in fora and (l.lstrip().startswith("*") == a.suplemento)]
-    numeros, linhas = zip(*sel)
+    from bluteau_separar_suplemento import ler_separacao, linhas_do_volume
+    sel = linhas_do_volume(todas, ini, fim, a.suplemento, ler_separacao(a.separacao), fora)
+    numeros, linhas = list(sel), list(sel.values())
     # iniciais das entradas do volume (para reconhecer o título corrente no OCR)
     letras = {norm(l.lstrip("* ")[:1]) for l in linhas} - {""}
     T, P = tokens_txt(linhas, numeros)
@@ -244,6 +258,8 @@ def main():
     leituras = {}
     anterior = 0
     for folha in range(a.folha_inicial, ultima + 1):
+        if folha in a.pular:
+            continue
         ini_c, fim_c = indice[folha][0], indice[folha][1]
         O = tokens_ocr(ocr[ini_c:fim_c])[:120]
         votos = Counter()
@@ -282,7 +298,7 @@ def main():
     for intervalo in a.duplas:
         i0, i1 = (int(x) for x in intervalo.split("-"))
         duplas.update(range(i0, i1 + 1))
-    numerar(saida, leituras, a.pagina_inicial, set(a.reinicio), duplas)
+    numerar(saida, leituras, a.pagina_inicial, set(a.reinicio), duplas, not a.sem_saltos)
     with open(a.saida, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(saida[0]))
         w.writeheader()
