@@ -20,7 +20,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 1,136,19,sequência,19,69,2107,30,trigramas,1.00,abb que em certo modo sica
 1,137,20,OCR,20,70,563,46,trigramas,1.00,abb consagradas a deos ou tambem
 1,138,21,sequência,21,75,602,24,trigramas,0.93,abc meiro por toda a separacao
-1,139,22,OCR,22,78,1003,18,trigramas,0.47,abd cao de mucio sceuola que
+1,139,22,OCR,22,77,588,22,trigramas,1.00,abd cao de mucio sceuola que
 1,140,23,sequência,23,81,508,18,trigramas,0.93,abe ordem alphabetica abcedario oque esta
 1,141,24,OCR,24,87,2550,24,trigramas,0.80,ale giz uaila nao quzra eudizer
 1,142,25,sequência,25,87,6051,21,trigramas,1.00,abe he a que bahuino no
@@ -75,7 +75,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 1,191,74,OCR,74,376,70,23,trigramas,0.93,acc o que he accusado perante
 1,192,75,sequência,75,379,1231,22,trigramas,0.93,acc guemque sao tirados dos melhores
 1,193,76,sequência,76,381,248,16,trigramas,0.80,ace accedo a ibibere munditiam cc
-1,194,77,sequência,77,390,1619,18,trigramas,0.27,ace meeitarao sacilmentemon lusit tom tolcol
+1,194,77,sequência,77,390,1327,18,trigramas,0.73,ace meeitarao sacilmentemon lusit tom tolcol
 1,195,78,OCR,78,399,669,42,trigramas,1.00,ace no laus perennis do real
 1,196,79,sequência,79,402,1638,24,trigramas,0.87,ace ua desiderio incendasei cic me
 1,197,80,sequência,80,409,1076,13,trigramas,0.93,o ace aceuhalo se chama huma
@@ -83,7 +83,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 1,199,82,sequência,82,425,3288,21,trigramas,0.93,commodamente sallar ao princepe ta ndem
 1,200,83,sequência,83,437,17,15,trigramas,0.67,ace erro da impresiao aceuadadosarto de
 1,201,84,OCR,84,445,32,21,trigramas,1.00,ach sacilmente se pode achar obuinssacilis
-1,202,85,sequência,85,451,2275,21,trigramas,0.53,ach nao he achaque de princepes
+1,202,85,sequência,85,451,2013,21,trigramas,1.00,ach nao he achaque de princepes
 1,203,86,sequência,86,452,4137,15,trigramas,0.67,mir aa tudo achas que dizer
 1,204,87,sequência,87,453,615,17,trigramas,0.73,ach o licitas partes se saz
 1,205,88,OCR,88,463,805,32,trigramas,1.00,ach m androm salhando em agoa
@@ -135,7 +135,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 1,251,134,sequência,134,780,527,39,trigramas,1.00,ado agoracao de slperdulta a uirgem
 1,252,135,sequência,135,786,744,7,trigramas,0.93,ado bia dos seos instrumentos adormecsndo
 1,253,136,sequência,136,800,492,20,trigramas,0.87,adr rianos no anno de tomou
-1,254,137,sequência,137,809,564,16,trigramas,0.73,adu lha he palaura de cacador
+1,254,137,sequência,137,809,92,16,trigramas,1.00,adu lha he palaura de cacador
 1,255,138,OCR,138,821,0,34,trigramas,0.93,adiu aduento o tempo que precede
 1,256,139,sequência,139,827,0,17,trigramas,0.93,adu aduerso contrario id aduersario aduersa
 1,257,140,OCR,140,832,500,19,trigramas,0.80,adu eu lhes aduitto hurra cousa
@@ -185,7 +185,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 1,301,184,sequência,184,1145,0,19,trigramas,0.87,agr agrario agrario cousa concera nente
 1,302,185,sequência,185,1153,1531,21,trigramas,0.87,agr agrorum studium ou rei agreslis
 1,303,186,sequência,186,1157,260,12,trigramas,0.80,agr o laguno que a agruncaia
-1,304,187,sequência,187,1172,147,28,trigramas,0.33,agu star queiros uida do irmao
+1,304,187,sequência,187,1171,279,28,trigramas,0.93,agu star queiros uida do irmao
 1,305,188,OCR,188,1182,229,22,trigramas,0.80,agiu homem muito agudo uir mgeniopritdenciasue
 1,306,189,sequência,189,1186,2001,17,trigramas,0.87,agu porem nenhum autor ategora disse
 1,307,190,sequência,190,1186,5559,16,trigramas,1.00,agu carlos emperador mais prouauel heo
@@ -201,7 +201,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 1,317,200,OCR,200,1246,448,21,trigramas,0.93,no seu luzar ainntamento de gente
 1,318,201,sequência,201,1247,2175,20,trigramas,0.93,ati cuitado este dinheiro quod alle
 1,319,202,OCR,202,1251,343,29,trigramas,1.00,aiu parecere que nao estamos sora
-1,320,203,sequência,203,1255,557,25,trigramas,0.47,al al al termoantigo ainda hoie
+1,320,203,sequência,203,1255,10,30,trigramas,1.00,al al al termoantigo ainda hoie
 1,321,204,OCR,204,1263,299,23,trigramas,1.00,ala uitrauio hlasta securi presixa ex
 1,322,205,sequência,205,1272,154,17,trigramas,1.00,ala ulis de gabr per cant
 1,323,206,OCR,206,1284,0,31,trigramas,1.00,ala alameda alameda alamo uid alemedo
@@ -279,7 +279,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 1,395,278,OCR,278,1806,364,9,trigramas,0.93,alo aonde aloiareis ese terco quodna
 1,396,279,sequência,279,1817,104,17,trigramas,1.00,alp tradoou o pano que des
 1,397,280,sequência,280,1826,768,9,trigramas,0.93,alr na iria hesta consusa sragosa
-1,398,281,sequência,281,1833,1768,19,trigramas,0.47,alp gar a unirse com as
+1,398,281,sequência,281,1833,102,19,trigramas,0.93,alp gar a unirse com as
 1,399,282,OCR,282,1839,371,16,trigramas,1.00,alo com terra leuantada repartida em
 1,400,283,sequência,283,1848,234,15,trigramas,0.80,alo deesolcolz sobre o aiquicer que
 1,401,284,OCR,284,1854,2046,30,trigramas,1.00,alo tino magno sinalmente outros elcreuem
@@ -303,11 +303,11 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 1,419,312,sequência,302,1981,523,23,trigramas,0.67,o ama latino alias alma ddiuboue
 1,420,313,sequência,303,1989,1039,16,trigramas,0.93,ama zia de s thome de
 1,421,314,sequência,304,2002,65,28,trigramas,1.00,ama pue diuis deuouere aliquem exsecrationibus
-1,422,315,sequência,305,2008,1987,23,trigramas,0.27,ama de armalthes chamad commummente cornucopia
+1,422,315,sequência,305,2008,636,27,trigramas,1.00,ama de armalthes chamad commummente cornucopia
 1,423,316,sequência,306,2018,891,16,trigramas,0.87,ama cipus meribus disciplinaque delere tden
 1,424,317,sequência,307,2024,1330,16,trigramas,0.73,p ama a pa atnat aquelses
 1,425,318,sequência,308,2024,4809,12,trigramas,0.80,sal ma amate elle tantoa sique
-1,426,319,sequência,309,2027,7453,10,trigramas,0.80,ama dmarantusi maic ou amaranta a
+1,426,319,sequência,309,2027,1103,10,trigramas,0.93,ama dmarantusi maic ou amaranta a
 1,427,320,sequência,310,2036,290,15,trigramas,1.00,ama salla do sentido do gosto
 1,428,321,sequência,311,2047,263,20,trigramas,0.93,ama amertellado da antiguidade uesernm preceptis
 1,429,322,sequência,312,2057,127,26,trigramas,0.93,os ama xaca dezemboca no matr
@@ -323,7 +323,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 1,439,332,sequência,332,2107,646,5,trigramas,0.93,ame ee magis saxo propinquam luto
 1,440,333,sequência,333,2115,0,25,trigramas,0.93,ame amendoeira aruore conhecida anigdala e
 1,441,334,sequência,334,2123,1278,34,trigramas,0.93,astonso quintauilla o arcebispo de toledo
-1,442,335,sequência,335,2126,1478,38,trigramas,0.20,ame teras huma ametade do proueito
+1,442,335,sequência,335,2126,1213,38,trigramas,1.00,ame teras huma ametade do proueito
 1,443,336,sequência,336,2137,1313,22,trigramas,0.93,ami he certo que eita se
 1,444,337,sequência,337,2149,35,32,trigramas,1.00,ami outro pella unisormidade dos genios
 1,445,338,sequência,338,2149,3249,17,trigramas,0.87,ae ami satissez pontualmente a obrigacao
@@ -352,7 +352,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 1,468,361,sequência,361,2288,1023,22,trigramas,0.80,sada cc tana lugar lo becoaldo
 1,469,362,sequência,362,2297,138,7,trigramas,0.87,ana g aliam contra em luzat
 1,470,363,sequência,363,2301,532,17,trigramas,0.87,ana so a palaura anatonte do
-1,471,364,sequência,364,2307,1467,48,trigramas,0.33,ang tamente eos singulos in equos
+1,471,364,sequência,364,2307,839,50,trigramas,0.73,ang tamente eos singulos in equos
 1,472,365,sequência,365,2314,0,20,trigramas,1.00,anc anciam deordinatio sisaisica esta palaura
 1,473,366,sequência,366,2324,0,23,trigramas,0.80,anc ancorar lancar sersa uincora ou
 1,474,367,sequência,367,2336,360,20,trigramas,0.87,and betisdos antigos parte quasi pelo
@@ -373,14 +373,14 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 1,489,382,OCR,382,2427,1050,6,trigramas,0.93,ani lccucoens nao saltado porque os
 1,490,383,sequência,383,2432,67,34,trigramas,1.00,ann mountisco mon lusit tom no
 1,491,384,sequência,384,2440,473,35,trigramas,0.80,couernador uid sumarias noticias da missao
-1,492,385,sequência,385,2450,1147,7,trigramas,0.47,ann uia o padre boldonio na
+1,492,385,sequência,385,2450,399,7,trigramas,0.87,ann uia o padre boldonio na
 1,493,386,sequência,386,2451,3363,27,trigramas,0.93,ann pados mas retrogados tanto alli
 1,494,387,sequência,387,2451,7150,14,trigramas,0.87,e sis ann o que tem
 1,495,388,sequência,388,2451,10924,26,trigramas,1.00,ann cancauad as terras se incluisle
 1,496,389,sequência,389,2451,14461,14,trigramas,0.73,ann os annos da mocidade muni
 1,497,390,OCR,390,2451,17767,13,trigramas,1.00,ann ha uinte tresannos tres uiginti
 1,498,391,sequência,391,2451,21125,30,trigramas,0.93,ann uos nc pasem de hum
-1,499,392,sequência,392,2452,383,12,trigramas,0.33,ann quem se ueste de ruim
+1,499,392,sequência,392,2451,24172,20,trigramas,0.87,ann quem se ueste de ruim
 1,500,393,sequência,393,2463,435,9,trigramas,0.93,ann gittentare tesiamentum ualer max ul
 1,501,394,sequência,394,2472,193,16,trigramas,1.00,so ano er anoiar barros dec
 1,502,395,sequência,395,2482,0,36,trigramas,0.93,ano anouellar sazer hum noueello du
@@ -417,7 +417,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 1,533,426,OCR,426,2746,216,10,trigramas,1.00,aph do se poemo simples pelo
 1,534,427,sequência,427,2755,349,27,trigramas,1.00,api dentes em sronte os cabellos
 1,535,428,OCR,428,2774,312,61,trigramas,1.00,apo didos ou porque nelles esconderao
-1,536,429,sequência,429,2782,1938,39,trigramas,0.33,apo sapropriadas dao sal a pratica
+1,536,429,sequência,429,2782,872,39,trigramas,0.80,apo sapropriadas dao sal a pratica
 1,537,430,OCR,430,2795,58,50,trigramas,0.87,appo que dessauo ou regeito coin
 1,538,431,sequência,431,2798,401,52,trigramas,1.00,apo priamente dizer apontador neste sentidoporque
 1,539,432,OCR,432,2800,839,41,trigramas,1.00,apo de o apontar do dia
@@ -455,7 +455,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 1,571,464,OCR,464,2979,492,36,trigramas,0.93,apu gundo iozepno no liuro das
 1,572,465,sequência,465,2992,396,27,trigramas,0.93,ara gos que se celebrauadperto delle
 1,573,466,OCR,466,3000,211,20,trigramas,0.93,ara des ruas de aruores por
-1,574,467,sequência,467,3001,3812,25,trigramas,0.40,ara os que patecem pes de
+1,574,467,sequência,467,3001,3321,29,trigramas,0.93,ara os que patecem pes de
 1,575,468,OCR,468,3010,61,33,trigramas,0.93,ara america meridionalnoreino do chili ogentio
 1,576,469,sequência,469,3018,309,23,trigramas,0.93,arb sceptarisou arbitris iudicandum tradi ap
 1,577,470,OCR,470,3027,379,32,trigramas,0.93,arc parte nao ques receber uidordenac
@@ -510,7 +510,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 1,626,552,sequência,552,3356,526,17,trigramas,0.87,ne debiscant plin lib g cap
 1,627,553,sequência,553,3363,29,45,trigramas,1.00,arre atrecadado acceptus receptus a um
 1,628,554,OCR,554,3365,2869,25,trigramas,0.73,arre sonde estao sentido da sesides
-1,629,555,sequência,555,3381,908,25,trigramas,0.13,arre mollia uita sremunt duros nudantia
+1,629,555,sequência,555,3381,464,25,trigramas,1.00,arre mollia uita sremunt duros nudantia
 1,630,556,sequência,556,3395,634,55,trigramas,0.93,arre do as casas de outtem
 1,631,557,sequência,557,3400,80,35,trigramas,1.00,arre us simulatus a um arremedar
 1,632,558,sequência,558,3412,394,16,trigramas,0.93,z arre xersmt cic arrendar dar
@@ -644,7 +644,7 @@ volume,folha,pagina,origem_pagina,pagina_ia,linha_txt,desloc,votos,metodo,confia
 1,760,686,OCR,686,4240,1246,12,trigramas,1.00,aut homema que as caas authorizao
 1,761,687,sequência,687,4251,817,28,trigramas,1.00,aux lusitano pag auxiliartermo grammatical uerbo
 1,762,688,OCR,688,4261,207,17,trigramas,0.93,ai rendas c asliste a huma
-1,763,689,sequência,689,4269,134,8,trigramas,0.47,aza aza cidade de capadocia nos
+1,763,689,sequência,689,4267,1556,8,trigramas,0.93,aza aza cidade de capadocia nos
 1,764,690,sequência,690,4282,528,42,trigramas,0.87,aza nho azr com elletlle mibi
 1,765,691,sequência,691,4289,92,14,trigramas,0.80,aze acidulusaumcat de re ru azedo
 1,766,692,OCR,692,4292,1904,12,trigramas,1.00,ale azeite de azambugeiro oleassrinum achase
