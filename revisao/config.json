@@ -12,6 +12,14 @@
     {"id": "fazendeiroimbert", "titulo": "Manual do Fazendeiro (Imbert)", "ativa": true},
     {"id": "novaesfebreamarela", "titulo": "Febre amarela (Novais)", "ativa": true},
     {"id": "bluteau01", "titulo": "Vocabulario Portuguez e Latino, vol. 1 (Bluteau)", "ativa": true},
-    {"id": "bluteau02", "titulo": "Vocabulario Portuguez e Latino, vol. 2 (Bluteau)", "ativa": true}
+    {"id": "bluteau02", "titulo": "Vocabulario Portuguez e Latino, vol. 2 (Bluteau)", "ativa": true},
+    {"id": "bluteau03", "titulo": "Vocabulario Portuguez e Latino, vol. 3 (Bluteau)", "ativa": true},
+    {"id": "bluteau04", "titulo": "Vocabulario Portuguez e Latino, vol. 4 (Bluteau)", "ativa": true},
+    {"id": "bluteau05", "titulo": "Vocabulario Portuguez e Latino, vol. 5 (Bluteau)", "ativa": true},
+    {"id": "bluteau06", "titulo": "Vocabulario Portuguez e Latino, vol. 6 (Bluteau)", "ativa": true},
+    {"id": "bluteau07", "titulo": "Vocabulario Portuguez e Latino, vol. 7 (Bluteau)", "ativa": true},
+    {"id": "bluteau08", "titulo": "Vocabulario Portuguez e Latino, vol. 8 (Bluteau)", "ativa": true},
+    {"id": "bluteau09", "titulo": "Supplemento ao Vocabulario Portuguez e Latino, vol. 9 (Bluteau)", "ativa": true},
+    {"id": "bluteau10", "titulo": "Supplemento ao Vocabulario Portuguez e Latino, vol. 10 (Bluteau)", "ativa": true}
   ]
 }
