@@ -117,10 +117,10 @@
 			<pb xml:id="pb_brotero1_0001" n="iii"
 				facs="https://digitalis-dsp.uc.pt/botanica/UCFCTBt-B-78-1-15_2/UCFCTBt-B-78-1-15_2_item1/UCFCTBt-B-78-1-15/UCFCTBt-B-78-1-15_item1/UCFCTBt-B-78-1-15_JPG/UCFCTBt-B-78-1-15_JPG_24-C-R0120/UCFCTBt-B-78-1-15_0007_III_t24-C-R0120.jpg"/>
 			<div type="dedication">
-				<p xml:id="p_brotero1_0002"><s>AO ILLUSTRISSIMO E EXCELLENTISSIMO SENHOR D. VICENTE
-						DE SOUSA COUTINHO, Do Conselho de S. Magestade Fidelissima, Seu Embaxador na
-						Côrte de Versalhes, Senhor de Alva, etc. etc.</s></p>
-				<p xml:id="p_brotero1_0003"><s>EXC.mo SENHOR,</s></p>
+				<head>AO ILLUSTRISSIMO E EXCELLENTISSIMO SENHOR D. VICENTE DE SOUSA COUTINHO, Do
+					Conselho de S. Magestade Fidelissima, Seu Embaxador na Côrte de Versalhes,
+					Senhor de Alva, etc. etc.</head>
+				<salute>EXC.mo SENHOR,</salute>
 				<p xml:id="p_brotero1_0004">
 					<s xml:id="s_brotero1_0001">Aindaque nam concorressem em V. Exc. o esplendor do
 						emprego, a consumada pericia nos negocios politicos, e a gloria de illustres
@@ -189,7 +189,7 @@
 					<s xml:id="s_brotero1_0008">Dezejando pois obviar este obstaculo, e facilitar
 						geralmente o estudo dos vegetaes entre nos, cuidei de escrever o prezente
 						Compendio fundado nos tractados dos melhores Botanicos modernos e nas minhas
-						proprias observacoens, o qual, segundo me parece, poderà ser util nam so aos
+						proprias observaçoens, o qual, segundo me parece, poderà ser util nam so aos
 						que ignoram a lingua latina, mas ainda aos que a sabem e tem ja alguns
 						conhecimentos em <term lemma="Botânica" xml:id="t_brotero1_0003"
 							>Botanica</term>.</s>

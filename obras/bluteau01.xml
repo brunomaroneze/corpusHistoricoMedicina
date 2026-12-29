@@ -52,8 +52,8 @@
           "abbâde.* abbade"), correspondentes à cabeça em versal e à sua repetição com acento no
           impresso ("ABBADE, Abbâde."). O asterisco foi mantido como está no TXT.</p>
         <p>Os verbetes do Supplemento (volumes 9 e 10), que no TXT aparecem intercalados na ordem
-          alfabética e marcados com asterisco, não fazem parte deste arquivo. O TXT também junta, sem
-          marca, no fim de verbetes deste volume, os acréscimos que o Supplemento traz para eles
+          alfabética e marcados com asterisco, não fazem parte deste arquivo. O TXT também junta,
+          sem marca, no fim de verbetes deste volume, os acréscimos que o Supplemento traz para eles
           (muitas vezes iniciados por "Vid. tom. 2. do Vocabulario"). Esses acréscimos foram
           identificados automaticamente, comparando o TXT com o OCR deste volume e com o do
           Supplemento (script scripts/bluteau_separar_suplemento.py; lista em
@@ -117,53 +117,26 @@
       <div type="dedicatória">
         <pb n="não numerada 1" facs="https://archive.org/download/002994-01-completo/page/n5.jpg"/>
         <pb n="não numerada 2" facs="https://archive.org/download/002994-01-completo/page/n6.jpg"/>
-        <p><s>NA a Er</s></p>
-        <p><s>DA $a OS</s></p>
-        <p><s>dm mao</s></p>
-        <p>1«</p>
-        <p><s>NAS pc se mA ,</s></p>
-        <p><s>ls | É)</s></p>
-        <p>'</p>
-        <p><s>N NN SEIS OS q E</s></p>
-        <p><s>RENAN V/A a</s></p>
-        <p><s>SN</s></p>
-        <p>: ( .</p>
-        <p>%</p>
-        <p><s>vá DF</s></p>
-        <p><s>N at POr. vd RIDUO AA</s></p>
-        <p>: <s>N . SM? as “E</s></p>
-        <p><s>— LA EA |! Bs EAR</s></p>
-        <p><s>a conti O</s></p>
-        <p><s>Si '</s></p>
-        <p><s>RN Em)</s></p>
-        <p><s>AO MUYTO ALTO É</s></p>
-        <p><s>MUYTO PODEROSO REY</s></p>
-        <p><s>DOM JOAO O QUINTO</s></p>
-        <p>XXI. <s>DOS NATURAES REYS DE PORTUGAL;</s></p>
-        <p><s>SENHOR</s></p>
-        <p><s>ESTA Obra ofereço aV M. bum extrato</s></p>
-        <p><s>de grandes Irorarias,es bum trabalho de trin-</s></p>
-        <p><s>ta amos; pequeno tributo para taô grande Monarcha; mas na extençaõ de outo
-            Volumes,</s></p>
-        <p><s>EA grande theatro, para operaçoeus de Regio cs-</s></p>
-        <p><s>à) zendimento.</s>
-          <s>Efiolher vozes, «x accommodar</s></p>
-        <p><s>| palavras, naôbe improprio à Magefiade.</s>
-          <s>À primera occupaçaô do primeyvo Rey do mui</s></p>
-        <p><s>do foy ver; &amp; confiderar, que momes havia de por às criaturas. Ne-</s></p>
-        <p><s>fla curiofa nomenclatura gaffou Adaóõ as pruneyras horas do feu O e verno, Legislador
-            de vocabulos, no preludio da vida, compofitor GO asd à</s></p>
-        <p><s>Em nd e qi ; E primeyro Dicctonario, &amp; nefte nobalifimo exercicio, Juperior a
-            tová. dos os Potentados, feus. uccefjores, porque nafcendo os Reys na aue cs</s></p>
-        <p><s>bundancia dos bens da terrasjazem no berço faltos de palavras, &amp; a por ley da
-            natureza, obrigados ao Silencio da Infancia.</s>
-          <s>Providencia ma vivem</s></p>
-        <p><s>tis, ipfum</s></p>
-        <p><s>de Deos chamo eu a efta falta, parague tivelfem os pobres, que ojffereextuomes</s></p>
-        <p><s>ejus. Gen,</s></p>
-        <p><s>CeY averfis,</s></p>
-        <pb n="não numerada 3" facs="https://archive.org/download/002994-01-completo/page/n7.jpg"/>
-        <p><s>cer aos Princepes.</s>
+        <head>AO MUYTO ALTO E MUYTO PODEROSO REY DOM JOAÕ O QUINTO XXI. DOS NATURAES REYS DE
+          PORTUGAL;</head>
+        <salute>SENHOR,</salute>
+        <p><s>NESTA Obra ofereço aV M. hum extracto de grandes livrarias, &amp; hum trabalho de
+            trinta annos; pequeno tributo para taõ grande Monarcha; mas na extençaõ de outo Volumes,
+            grande theatro, para operaçoens de Regio entendimento.</s>
+          <s>Escolher vozes, &amp; accommodar palavras, naõ he improprio à Magestade.</s>
+          <s>A primeyra occupaçaõ do primeyro Rey do mundo foy ver; &amp; considerar, que nomes
+            havia de por ás criaturas.</s>
+          <s>Nesta curiosa nomenclatura gastou Adaõ as primeyras horas do seu governo, Legislador de
+            vocabulos, no preludio da vida, compositor do primeyro Diccionario, &amp; neste
+            nobilissimo exercicio, superior a todos os Potentados, seus successores, porque nascendo
+            os Reys na abundancia dos bens da terra, jazem no berço faltos de palavras, &amp; por
+            ley da natureza, obrigados ao Silencio da Infancia.</s>
+          <note>Adduxit ea ad Adam, ut videret quid vocaret ea; omne enim quod vocavit Adam animæ
+            viventis, ipsum est nomen ejus. Gen. 2. vers. 19.</note>
+          <s>Providencia de Deos chamo eu a esta falta, paraque tivessem os pobres, que offerecer
+              <pb n="não numerada 3"
+              facs="https://archive.org/download/002994-01-completo/page/n7.jpg"/>offerecer aos
+            Princepes.</s>
           <s>Estava V M, nas mantilhas da silenciosa idade, quando nos primeyros tomos deste
             Vocabulario, ajuntava a minha curiosidade palavras, que na bocca de V M. fe baviaõ de
             converter em oraculos; &amp; como os homens, que só sabem o idioma, com que foraõ
@@ -7220,9 +7193,10 @@
           <sense><s>Abderitanae pectora plebis habes.</s></sense>
           <sense><s>Falla Marcial a hum criminoso, &amp; com as palavras sobreditas chamalhe Tolo;
               porque lhe fora concedido o perdão, com condição, que em publico theatro representasse
-              na sua propria pessoa a <pb n="22" facs="https://archive.org/download/002994-01-completo/page/n139.jpg"/>acção de Mucio Scevola, que na presença del-Rey Porsenna se
-              queimou a mão, em castigo de aver errado o golpe, matando a hum dos seos cortezãos,
-              quando lhe quiz tirar a vida.</s>
+              na sua propria pessoa a <pb n="22"
+                facs="https://archive.org/download/002994-01-completo/page/n139.jpg"/>acção de Mucio
+              Scevola, que na presença del-Rey Porsenna se queimou a mão, em castigo de aver errado
+              o golpe, matando a hum dos seos cortezãos, quando lhe quiz tirar a vida.</s>
             <s>Chama Cicero Abderiticum imperium, a hum poder ridiculo; outros dão a estas palavras
               outro sentido.</s></sense>
         </entry>
@@ -12994,7 +12968,8 @@
               <quote><s>Offerecendo batalha aos nossos, a Aceitarão facilmente. Mon. Lusit. Tom. 1.
                   fol. 295. col. 4.</s></quote>
             </cit></sense>
-          <sense><s><pb n="77" facs="https://archive.org/download/002994-01-completo/page/n194.jpg"/>Aceitai o partido, que Cesar vos offerece.</s>
+          <sense><s><pb n="77" facs="https://archive.org/download/002994-01-completo/page/n194.jpg"
+              />Aceitai o partido, que Cesar vos offerece.</s>
             <s>Utere conditione Caesaris.</s></sense>
           <sense><s>Eu o aceito para meo criado.</s>
             <s>Illum accipio lubens in famulis.</s>
@@ -13976,7 +13951,9 @@
             </cit></sense>
           <sense><s>Achaque.</s>
             <s>Defeito, Vicio.(Que todos os vicios saõ achaques da alma.)</s>
-            <s>A avareza <pb n="85" facs="https://archive.org/download/002994-01-completo/page/n202.jpg"/>não he achaque de Princepes.</s>
+            <s>A avareza <pb n="85"
+                facs="https://archive.org/download/002994-01-completo/page/n202.jpg"/>não he achaque
+              de Princepes.</s>
             <s>Avaritiae non sunt obnoxij, ou dediti Principes.</s></sense>
         </entry>
         <entry>
@@ -16053,7 +16030,8 @@
           <form>açotea</form>
           <sense>, <s>Açotéa. Vid. Sotea.</s></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>açougue.</form>
           <sense><s>A casa publica, com hum, ou mais talhos, aonde se vende carne.</s>
             <s>Macellaria taberna, ae. Fem.</s>
@@ -18309,7 +18287,8 @@
           <form>Adiabènos.</form>
           <sense><s>Povos da Regiaõ, chamada Adiabena.</s>
             <xr type="see">Vid. Adiabena</xr>.<cit type="abonacao">
-              <quote><s>Persas, &amp; Adiabenos. Mon. Lus. Tom. 2. fol. 77. col. 3.</s></quote></cit></sense>
+              <quote><s>Persas, &amp; Adiabenos. Mon. Lus. Tom. 2. fol. 77. col. 3.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>adjacente.</form>
@@ -19326,7 +19305,8 @@
             <s>Sopor, oris. Masc.</s>
             <s>Sallust. &amp; Plin. Hist.</s></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>adormentar.</form>
           <sense><s>Adormecer.</s>
             <s>Causar sono.</s>
@@ -19344,7 +19324,8 @@
             <s>Adormentar os animos com esperanças, &amp; c.</s>
             <xr type="see">Vid. Adormecer</xr>.<cit type="abonacao">
               <quote><s>Adormentavão os animos valerosos &amp; c. Portugal Restaurado, pag.
-                303.</s></quote></cit></sense>
+                303.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>adornado.</form>
@@ -19502,7 +19483,8 @@
           <sense>(<usg type="dom">Termo de Medico</usg>). <s>Muito apertado.</s>
             <s>Adstrictus, ou obstrictus, a, um. Cic.</s><cit type="abonacao">
               <quote><s>Poros constipados, &amp; Adstrictos.</s>
-                <s>Luz da Medicina, pag. 26.</s></quote></cit></sense>
+                <s>Luz da Medicina, pag. 26.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>adstringencia, ou astringencia.</form>
@@ -19537,7 +19519,8 @@
         <entry>
           <form>adùa</form>
           <sense>, <s>chamão na Provincia de Alem-Tejo, o que em Lisboa, &amp; outras partes chamaõ
-              Matilha, ou <pb n="137" facs="https://archive.org/download/002994-01-completo/page/n254.jpg" />Quadrilha.</s>
+              Matilha, ou <pb n="137"
+                facs="https://archive.org/download/002994-01-completo/page/n254.jpg"/>Quadrilha.</s>
             <s>He palavra de caçador.</s>
             <xr type="see">Vid. Matilha</xr>.</sense>
         </entry>
@@ -19795,7 +19778,8 @@
             <s>Rebus adversis.</s>
             <xr type="see">Vid. Adversidade</xr>.<cit type="abonacao">
               <quote><s>Recorrendo a vos no Adverso, &amp; no prospero.</s>
-                <s>Amor Sagrado. pag. 43.</s></quote></cit></sense>
+                <s>Amor Sagrado. pag. 43.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>advertencia.</form>
@@ -20778,7 +20762,8 @@
             <xr type="see">Vid. no seo lugar</xr>.<cit type="abonacao">
               <quote><s>Hum humilde Afeito realça todas as obras, a que se ajunta.</s>
                 <s>Cartas de D. Franc.</s>
-                <s>Manoel, pag. 159.</s></quote></cit></sense>
+                <s>Manoel, pag. 159.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>afeminadamente.</form>
@@ -20916,7 +20901,8 @@
             <s>In sententia sua obfirmatus. Cic.</s>
             <s>Qui de suâ sententia non potest dimoveri.</s><cit type="abonacao">
               <quote><s>O Demonio sem fazer caso mais Aferrado, mais pertinaz.</s>
-                <s>Vieira, Tom. 1. 416.</s></quote></cit></sense>
+                <s>Vieira, Tom. 1. 416.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>aferrar.</form>
@@ -23374,7 +23360,8 @@
                 <s>Severim, Discuss. var. 144.</s></quote>
             </cit></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>agno casto.</form>
           <sense><s>* agno castil, ou casto Planta.</s>
             <s>A ignorancia dos Boticarios, &amp; o abuso ajuntaraõ nesta palavra os dous nomes,
@@ -24139,7 +24126,8 @@
                   278.</s></quote>
             </cit></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>agora.</form>
           <sense><s>Nesta hora neste instante.</s>
             <s>Nunc, ipsum.</s>
@@ -24889,7 +24877,8 @@
               <quote><s>Não havia Agros de outro fruto.</s>
                 <s>Lobo, Corte na Aldea. Dial. 2. pag. 36.</s></quote>
             </cit><cit type="abonacao">
-              <quote><s>Neste pequeno Agro do Senhor. Barros. 1. Dec. fol. 178. col. 2.</s></quote></cit></sense>
+              <quote><s>Neste pequeno Agro do Senhor. Barros. 1. Dec. fol. 178. col. 2.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>agro-dôce.</form>
@@ -24976,7 +24965,9 @@
             <s>No sentido metaphorico, he diminuir alguma cousa, &amp; tirarlhe todo o
               superfluo.</s>
             <s>Amputare, &amp; circumcidere omnem inanitatem. Cic.</s><cit type="abonacao">
-              <quote><s>No movel, de que usava nada havia, que <pb n="187" facs="https://archive.org/download/002994-01-completo/page/n304.jpg"/>Aguarentar.</s>
+              <quote><s>No movel, de que usava nada havia, que <pb n="187"
+                    facs="https://archive.org/download/002994-01-completo/page/n304.jpg"
+                  />Aguarentar.</s>
                 <s>Queiròs, vida do Irmão Basto. pag. 479. col. 2.</s></quote>
             </cit></sense>
           <sense><s>Aguarentar a familia.</s>
@@ -26490,8 +26481,10 @@
         </entry>
         <entry>
           <form>al.</form>
-          <sense><s>Termo <pb n="203" facs="https://archive.org/download/002994-01-completo/page/n320.jpg"/>antigo, &amp; ainda hoje usado dos Escrivaens depois do depoimento das
-              testemunhas, porque costumaõ acrecentar, &amp; Al não disse.</s>
+          <sense><s>Termo <pb n="203"
+                facs="https://archive.org/download/002994-01-completo/page/n320.jpg"/>antigo, &amp;
+              ainda hoje usado dos Escrivaens depois do depoimento das testemunhas, porque costumaõ
+              acrecentar, &amp; Al não disse.</s>
             <s>Parece palavra trocada do latino Aliud, que quer dizer outra cousa.</s></sense>
           <sense><cit type="abonacao">
               <quote><s>Não quero, que cuide Al<lb/> Amigo do meu sinal.</s><lb/>
@@ -26503,7 +26496,8 @@
             </cit></sense>
           <sense><cit type="abonacao">
               <quote><s>Não podia Al ser.</s>
-                <s>Histor. de S. Domingos, livro 6. fol. 328. col. 4.</s></quote></cit></sense>
+                <s>Histor. de S. Domingos, livro 6. fol. 328. col. 4.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>ala.</form>
@@ -26643,7 +26637,8 @@
               como perfeiçaõ da fermosura do rosto a alvura, quasi simplez, ao contrario das Damas
               Espanholas, que gastam muita cor no rosto.</s><cit type="abonacao">
               <quote><s>Sedas da Persia, &amp; Alabastro de Napoles.</s>
-                <s>Lobo, Corte na Aldea.</s></quote></cit></sense>
+                <s>Lobo, Corte na Aldea.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>alacrâl.</form>
@@ -27444,7 +27439,8 @@
               muro.</s>
             <s>Neste mesmo lugar diz Joaõ de Barros, que no cerco da Fortaleza de Calecut hum
               arrenegado siciliano fizera humas grandes Albarradas ao modo das que vira fazer no
-              cerco de Rhodes, quando o Turco a tomou, Terrae congestitiae septum, i. Neut.</s></sense>
+              cerco de Rhodes, quando o Turco a tomou, Terrae congestitiae septum, i.
+            Neut.</s></sense>
         </entry>
         <entry>
           <form>Albenga.</form>
@@ -27829,7 +27825,8 @@
                 <s>Polyanthea Medicinal, pag. 817.</s></quote>
             </cit></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>alcaidaría.</form>
           <sense><s>Officio de Alcaide, com vara que prende.</s>
             <s>Apparitura, ae. Fem.</s>
@@ -27842,7 +27839,8 @@
               na sua Epigraphica, pag. 180.) he palavra Barbara, &amp; aindaque Latina, naõ
               significava Governador, mas morador do castelo.</s><cit type="abonacao">
               <quote><s>Tendo os Praesidios, &amp; outras jurisdiçoens da Alcaidaria môr. Mon.
-                  Lusit. Tom. 5. fol. 143. col. 2.</s></quote></cit></sense>
+                  Lusit. Tom. 5. fol. 143. col. 2.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>alcaíde mór.</form>
@@ -28202,7 +28200,8 @@
             <s>Ostia patuere sua sponte, id est, as portas se abriraõ de si mesmas.</s></sense>
           <sense><cit type="abonacao">
               <quote><s>Guarte amigo meu pastor,<lb/> Porque o mal de si se Alcança.</s><lb/>
-                <s>Franc. de Sà, Eclog. 2. num. 5.</s></quote></cit></sense>
+                <s>Franc. de Sà, Eclog. 2. num. 5.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>alcance.</form>
@@ -29059,12 +29058,14 @@
           <sense><s>Juiz de Aldea, quem o dezeja, o seja.</s></sense>
           <sense><s>Na Aldea, que não he boa, mais mal ha, que soa.</s></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>Aldea-galèga, ou Alde-galega.</form>
           <sense><s>* Aldea-Gallega Villa de Portugal, no Alentejo.</s>
             <s>Pagus Gallaecus.</s>
             <s>Em Hespanha ha muitos lugares deste nome Aldea, como Aldealvenga, Aldea nueva, Aldea
-              del palo, Aldea ruiva, Aldea texada, Aldealrio, dita segundo alguns Illiturgis.</s></sense>
+              del palo, Aldea ruiva, Aldea texada, Aldealrio, dita segundo alguns
+            Illiturgis.</s></sense>
         </entry>
         <entry>
           <form>aldeãô.</form>
@@ -30802,7 +30803,8 @@
             <s>Algravia lingoagem, ou outra cousa embaraçada, &amp; confusa.</s><cit type="abonacao">
               <quote><s>Não imaginemos, que ha aqui mais Algravias, nem cousas escondidas, &amp;
                   secretas. Bernardes.</s>
-                <s>Luz, &amp; calor, pag. 249.</s></quote></cit></sense>
+                <s>Luz, &amp; calor, pag. 249.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>algarismo.</form>
@@ -31320,7 +31322,8 @@
           <sense><cit type="abonacao">
               <quote><s>A triste nova chega a meus ouvidos,<lb/> E a confusa Alheaçaõ de meus
                   sentidos.</s><lb/>
-                <s>Malaca conquist. liv. 4. Oit. 79.</s></quote></cit></sense>
+                <s>Malaca conquist. liv. 4. Oit. 79.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>alheado</form>
@@ -32809,7 +32812,8 @@
                 <s>Alma Instruida, Tom. 2. pag. 173.</s></quote>
             </cit></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>almanjarra.</form>
           <sense><s>O pao torto da atafona, ou da nora, porque puxa a besta.</s>
             <s>Tem hum Pao, para apertar, a que chamão Arrojadura; &amp; na outra extremidade outro
@@ -33400,7 +33404,8 @@
             <s>Tambem houve em Portugal Almogavares; naõ sei se com as mesmas circunstancias, ou
               calidades dos sobreditos.</s><cit type="abonacao">
               <quote><s>Toca ao officio do Adail, governar os Almocadens, &amp; Almogavares.
-                  Nobiliarq. Portug. 124.</s></quote></cit></sense>
+                  Nobiliarq. Portug. 124.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>almôndega.</form>
@@ -33930,8 +33935,9 @@
           <form>Alphêo.</form>
           <sense><s>* Alpheo.</s>
             <s>Rio da Grecia no Peloponèso, que conforme a opiniaõ de alguns, atravessa o mar, para
-              <pb n="281" facs="https://archive.org/download/002994-01-completo/page/n398.jpg"/>chegar a unirse com as aguas da fonte Arethusa em Sicilia Alpheus, ei. Masc. Virg. 8.
-              Aeneid.</s>
+                <pb n="281" facs="https://archive.org/download/002994-01-completo/page/n398.jpg"
+              />chegar a unirse com as aguas da fonte Arethusa em Sicilia Alpheus, ei. Masc. Virg.
+              8. Aeneid.</s>
             <s>Cousa do Rio Alpheo.</s>
             <s>Alpheonius, a, um. Strab. lib. 8.</s></sense>
         </entry>
@@ -34244,7 +34250,8 @@
               i. Masc.</s></sense>
           <sense><s>Alquimista.(No sentido moral)</s><cit type="abonacao">
               <quote><s>Dei em Alchimista de hyppocrisias.</s>
-                <s>Chagas, obras Espirituaes. Tom. 2. pag. 168.</s></quote></cit></sense>
+                <s>Chagas, obras Espirituaes. Tom. 2. pag. 168.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>alquitira, ou alquetira.</form>
@@ -34430,7 +34437,8 @@
             <s>Bom altareiro chamaõ ao Clerigo, que tem boa voz para o altar.</s>
             <s>As Freiras costumaõ pedir Frades bons altareiros.</s></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>altear.</form>
           <sense><s>Fazer mais alto, mais profundo.</s>
             <s>Altear hum fosso, hum poço.</s>
@@ -36386,13 +36394,16 @@
               porque ao pè delles nacem os frutos. 3.</s>
             <s>Era Amalthea huma mulher mercadora, &amp; o dinheiro, que cada dia ganhava, metia em
               hum corno, o qual lhe furtou Hercules.</s>
-            <s>Ao corno <pb n="315" facs="https://archive.org/download/002994-01-completo/page/n422.jpg"/>de Amalthea chamaõ commummente Cornucopia, &amp; he simbolo da abundancia,
-              Copiae Cornu Neut. Indeclin.</s></sense>
+            <s>Ao corno <pb n="315"
+                facs="https://archive.org/download/002994-01-completo/page/n422.jpg"/>de Amalthea
+              chamaõ commummente Cornucopia, &amp; he simbolo da abundancia, Copiae Cornu Neut.
+              Indeclin.</s></sense>
           <sense><cit type="abonacao">
               <quote><s>Era no tempo alegre, quando entrava<lb/> No roubador de Europa a luz
                   Phebea,<lb/> Quando hum, &amp; outro corno lhe aquentava,<lb/> &amp; Flora
                   derramava o de Amalthea.</s><lb/>
-                <s>Camoens, cant. 2. oit. 72.</s></quote></cit></sense>
+                <s>Camoens, cant. 2. oit. 72.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>amamentar.</form>
@@ -36441,7 +36452,8 @@
           <sense><s>Cidade do Japaõ, cabeça do Reyno de Bungo.</s>
             <s>Amangucium, ij.</s></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>amanhar.</form>
           <sense>(<usg type="dom">Termo Rustico.</usg>) <xr type="see">Vid. Compor</xr>.
               <s>Concertar.</s>
@@ -36764,7 +36776,8 @@
             <s>Foi senhor desta Villa Martim Affonso de Sousa Chichorro, sobrinho del-Rey Dom
               Diniz.</s>
             <s>Posto naõ he acastellada, nem murada, tem Juiz de fora, &amp; voto em Cortes.</s>
-            <s><pb n="319" facs="https://archive.org/download/002994-01-completo/page/n426.jpg"/>Amarantus, i. Masc. ou Amaranta, ae. Fem.</s>
+            <s><pb n="319" facs="https://archive.org/download/002994-01-completo/page/n426.jpg"
+              />Amarantus, i. Masc. ou Amaranta, ae. Fem.</s>
             <s>Outros dizem Amarantum, i. Neut.</s>
             <s>Villa de Portugal.</s></sense>
         </entry>
@@ -37005,7 +37018,8 @@
           <sense><s>Amarrarse á sua opiniaõ.</s>
             <s>Pertinaciter sententiam suam tueri.</s><cit type="abonacao">
               <quote><s>Amarrarse à sua opiniaõ, he rudeza.</s>
-                <s>Brachilog. de Princepes, 133.</s></quote></cit></sense>
+                <s>Brachilog. de Princepes, 133.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>amartellado.</form>
@@ -38022,7 +38036,8 @@
             <s>Masc. &amp; adverte, que Vossio diz, que assim se deve escrever esta palavra, &amp;
               naõ Mituli, nem Mytili.</s><cit type="abonacao">
               <quote><s>As sanolas, &amp; Ameijoas saõ melhores no Inverno.</s>
-                <s>Arte da Cozinha, pag. 111.</s></quote></cit></sense>
+                <s>Arte da Cozinha, pag. 111.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>ameixa</form>
@@ -38267,7 +38282,8 @@
             <s>Ex ea pecunia oartem dimidiam exegit. Cic.</s></sense>
           <sense><s>A Lua he mayor, que ametade da terra.</s>
             <s>Luna est maior, quam dimidia pars terrae. Cic.</s></sense>
-          <sense><s><pb n="335" facs="https://archive.org/download/002994-01-completo/page/n442.jpg"/>Teràs huma ametade do proveito, &amp; eu outra.</s>
+          <sense><s><pb n="335" facs="https://archive.org/download/002994-01-completo/page/n442.jpg"
+              />Teràs huma ametade do proveito, &amp; eu outra.</s>
             <s>Compendij alteram partem sortieris, ego alteram.</s>
             <s>Omne lucrum tu, egoque dividemus, ex quo.</s></sense>
         </entry>
@@ -40266,7 +40282,8 @@
             <s>Esta palavra teve depois huma significaçaõ mais ampla.</s>
             <s>Hoc nomen latius postea patuit. Cic.</s></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>ampóla, ou empola.</form>
           <sense><xr type="see">Vid. Empola</xr>.</sense>
           <sense><s>Ampola.(</s><usg type="dom">Termo dos Abexins.</usg>) <s>He huma especie de
@@ -40555,7 +40572,8 @@
             </cit><cit type="abonacao">
               <quote><s>O Primeiro Anacoreta de Europa foi Felix, junto a Rates, no anno de Christo
                   45. como se vè do Breviario Bracharense na vida de S. Pedro de Rates. Mon. Lusit.
-                  Tom. 3. fol. 79.</s></quote></cit></sense>
+                  Tom. 3. fol. 79.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>anachronismo.</form>
@@ -41060,11 +41078,14 @@
           <sense><s>Este cavallo naõ sofre ancas.</s>
             <s>Equus iste sessorem a tergo non admittir, ou vehit.</s></sense>
           <sense><s>Os cavaleiros, tomando cada hum delles nas ancas, os a costumaraõ a terse a
-              cavallo de traz de si. &amp; a pear <pb n="364" facs="https://archive.org/download/002994-01-completo/page/n471.jpg" />prontamente.</s>
+              cavallo de traz de si. &amp; a pear <pb n="364"
+                facs="https://archive.org/download/002994-01-completo/page/n471.jpg"
+              />prontamente.</s>
             <s>Eos singulos in equos suos accipientes equites assuefecerunt, &amp; vehi post sese,
               &amp; perniciter. Tit. Liv. lib. 26.</s><cit type="abonacao">
               <quote><s>Levalla na garupa, &amp; Anca do seu cavallo.</s>
-                <s>Escudo de cavalleiros, pag. 186.</s></quote></cit></sense>
+                <s>Escudo de cavalleiros, pag. 186.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>Ançam.</form>
@@ -41728,7 +41749,8 @@
             <s>Cavallo andrino.</s>
             <s>Equus hirondino tergori concoloris. Masc.</s><cit type="abonacao">
               <quote><s>Os pesenhos, &amp; Andrinos os tenho por boas cores.</s>
-                <s>Galvaõ tratado da Gineta, pag. 98.</s></quote></cit></sense>
+                <s>Galvaõ tratado da Gineta, pag. 98.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>Andrinopoli.</form>
@@ -41937,7 +41959,8 @@
                 <s>Corte na Aldea, Dial. 3. pag. 56.</s></quote>
             </cit></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>anfiam.</form>
           <sense><s>* anfiaõ.</s>
             <s>Assim chamaõ na India ao Opio.</s>
@@ -41962,7 +41985,8 @@
             </cit><s>(E logo mais abaixo)</s><cit type="abonacao">
               <quote><s>do qual Anfiaõ mais particularmente fallamos em os livros do nosso
                   comercio.</s>
-                <s>Barros, 3. Dec. fol. 120. col. 3.</s></quote></cit></sense>
+                <s>Barros, 3. Dec. fol. 120. col. 3.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>amfibologia.</form>
@@ -42378,7 +42402,8 @@
                 <s>Couto, Dec. 4. fol. 136. col. 2.</s></quote>
             </cit><cit type="abonacao">
               <quote><s>Ficaraõ as nàos no mar Anhotas à cortezia do Achèm.</s>
-                <s>Lemos, cercos de Malaca, pag. 50.</s></quote></cit></sense>
+                <s>Lemos, cercos de Malaca, pag. 50.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>Aniano, ou Aniaõ.</form>
@@ -43129,7 +43154,9 @@
             <s>Anniversaria feralia, orum. Neut. Plur.</s>
             <s>Anniversaria parentalia, ium.</s>
             <s>Anniversaria dies parentalium.</s>
-            <s>Feraliorum dies <pb n="385" facs="https://archive.org/download/002994-01-completo/page/n492.jpg"/>anniversaria.</s>
+            <s>Feraliorum dies <pb n="385"
+                facs="https://archive.org/download/002994-01-completo/page/n492.jpg"
+              />anniversaria.</s>
             <s>O Padre Boldonio na sua Epigraphica chama ao Anniversario dos defuntos Anniversariae
               inferiae, arum. Fem.</s>
             <s>Inferiae eraõ sacrificios, &amp; offertas que os Antigos faziaõ para os seus
@@ -43138,7 +43165,8 @@
             <s>Anniversaria sacra pro mortuo facere.</s>
             <s>Difucti obire annua parentalia.</s><cit type="abonacao">
               <quote><s>Com obrigaçaõ de certos Anniversarios.</s>
-                <s>Histor. de S. Doming. liv. 4. cap. 9. fol. 225. col. 4.</s></quote></cit></sense>
+                <s>Histor. de S. Doming. liv. 4. cap. 9. fol. 225. col. 4.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>anno.</form>
@@ -43667,7 +43695,8 @@
           <sense><s>Naõ há mao Anno por muito paõ.</s></sense>
           <sense><s>Naõ digas mal do Anno ate que seja passado.</s></sense>
           <sense><s>O mào Anno em Portugal entra nadando.</s></sense>
-          <sense><s><pb n="392" facs="https://archive.org/download/002994-01-completo/page/n499.jpg"/>Quem se veste de ruim panno, vestese duas vezes no Anno.</s></sense>
+          <sense><s><pb n="392" facs="https://archive.org/download/002994-01-completo/page/n499.jpg"
+              />Quem se veste de ruim panno, vestese duas vezes no Anno.</s></sense>
           <sense><s>Remenda o panno, durarteha outro Anno.</s></sense>
           <sense><s>O que perde o mez, naõ perde o Anno.</s></sense>
         </entry>
@@ -44143,7 +44172,8 @@
           <form>antagonista, ou antegonista.</form>
           <sense><xr type="see">Vid. Antegonista, posto que Antagonista he o proprio</xr>.</sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>ante.</form>
           <sense><s>Preposiçaõ, que denota propriedade de tempo.</s>
             <s>Ante manhaã.</s>
@@ -44182,7 +44212,8 @@
                 <s>Jacinto Freire, Liv. 2. numero 7.</s></quote>
             </cit><cit type="abonacao">
               <quote><s>Testemunha Ante a Senhora.</s>
-                <s>Lobo, Corte na aldea, 267.</s></quote></cit></sense>
+                <s>Lobo, Corte na aldea, 267.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>antecâmara.</form>
@@ -44363,13 +44394,15 @@
             <s>Ex antelucano tempore. Cic.</s>
             <s>Apuleio diz Anteluculo.</s></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>antemeridiano.</form>
           <sense><s>Cousa feita, ou dita, ou sucedida antes do meyo dia.</s>
             <s>Antemeridianus, a, um. Cic.</s>
             <xr type="see">Vid. Meyo dia</xr>.<cit type="abonacao">
               <quote><s>Buscaremos as horas pomeridianas, &amp; Antemeridianas Carvalho dos
-                  relogios, pag. 121.</s></quote></cit></sense>
+                  relogios, pag. 121.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>antemurâl.</form>
@@ -45346,7 +45379,8 @@
             <s>Circumsessio qualitatis a contraria.</s>
             <s>Os Philosophos usaõ da palavra Grega Antiperistasis, is.</s><cit type="abonacao">
               <quote><s>Sobindo as exhalaçoens, &amp; vapores da terra, por Antiperistasis se
-                  intende mais nella a frialdade. Notic. Astrol. 313.</s></quote></cit></sense>
+                  intende mais nella a frialdade. Notic. Astrol. 313.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>antiphem.</form>
@@ -46186,7 +46220,8 @@
                 <s>Queiros, vida de Basto, 344. col. 2.</s></quote>
             </cit></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>Apamèa.</form>
           <sense><s>* Apamêa Nome de quatro Cidades, de Syria, de Mesopotamia, de Bitinia, &amp; de
               Phrygia.</s>
@@ -46195,7 +46230,8 @@
             <s>Longa.)</s><cit type="abonacao">
               <quote><s>Em Apamea, Cidade de Phrygia, dia dos Santos Martyres, Caio, &amp;
                   Alexandre.</s>
-                <s>Martyrol. vulgar. 10 de Março.</s></quote></cit></sense>
+                <s>Martyrol. vulgar. 10 de Março.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>apanhado.</form>
@@ -46908,7 +46944,8 @@
         <entry>
           <form>apeiro na canga.</form>
           <sense><s>* apeiro.</s>
-            <s>He o que o P. Bento Pereyra no Tesouro da lingoa Portugueza chama Paramenta jugi.</s></sense>
+            <s>He o que o P. Bento Pereyra no Tesouro da lingoa Portugueza chama Paramenta
+            jugi.</s></sense>
         </entry>
         <entry>
           <form>apellaçam.</form>
@@ -47761,7 +47798,8 @@
             <s>A daemone ob sessus, ou possessus, a, um.</s>
             <s>V. Energumeno.</s></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>apodîxe.</form>
           <sense><s>He palavra Grega, Apoderenymi que val o mesmo, que Provo claramente, Faço
               demonstraçaõ; &amp; assi Apodixe, he prova evidente, demonstraçaõ clara, por isso
@@ -47769,7 +47807,8 @@
               demonstrationes.</s>
             <s>Apodixis, is. Fem.</s><cit type="abonacao">
               <quote><s>Refinada a pureza da Historia com Apodixes, &amp; theoremas. Crysol.</s>
-                <s>Purificat. 693.</s></quote></cit></sense>
+                <s>Purificat. 693.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>apódo, ou apoda.</form>
@@ -47787,8 +47826,11 @@
             <s>Urbana, vel jocosa, &amp; mordax comparatio, ou colatio, onis. Fem.</s><cit
               type="abonacao">
               <quote><s>Os ditos graciosos de semelhanças a que commummente chamaõ Apodas, que se
-                  saõ bem <pb n="429" facs="https://archive.org/download/002994-01-completo/page/n536.jpg"/>apropriadas daõ sal a pratica, &amp; gosto aos ouvintes.</s>
-                <s>Lobo Corte na Aldea, Dial. 11. pag. 234.</s></quote></cit></sense>
+                  saõ bem <pb n="429"
+                    facs="https://archive.org/download/002994-01-completo/page/n536.jpg"
+                  />apropriadas daõ sal a pratica, &amp; gosto aos ouvintes.</s>
+                <s>Lobo Corte na Aldea, Dial. 11. pag. 234.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>apodrecer.</form>
@@ -47980,9 +48022,11 @@
             <s>Falco ad volandum, ou ad venandum alacer.</s><cit type="abonacao">
               <quote><s>O meu Caçador me pergunta, como temperarà o seu assor o dia antes de ir a
                   caça, paraque o leve bem Apontado.</s>
-                <s>Diogo Fernand. na arte da caça, 33. vers.</s></quote></cit></sense>
+                <s>Diogo Fernand. na arte da caça, 33. vers.</s></quote>
+            </cit></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>apontadôr.</form>
           <sense><s>Aquelle, que nas Collegiatas, Cabidos, &amp; outras communidades tem por officio
               apontar os que faltaõ á sua obrigaçaõ.</s>
@@ -48248,7 +48292,8 @@
             <s>Chaga aporismada.</s>
             <s>Ulcus suppurans, ou purulentum.</s></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>aporrear.</form>
           <sense><s>Dar porradas, dar pancadas com cachaporra.</s>
             <s>Aliquem muletare clavis. Aporrear.</s>
@@ -48648,7 +48693,8 @@
             </cit><cit type="abonacao">
               <quote><s>Acontece algumas vezes coalharse o leito nos peitos, &amp;
                   Apostemarem-se.</s>
-                <s>Luz da Medic. 375.</s></quote></cit></sense>
+                <s>Luz da Medic. 375.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>apostematismo.</form>
@@ -48928,7 +48974,8 @@
             </cit></sense>
           <sense><cit type="abonacao">
               <quote><s>Varias vitorias publicando,<lb/> Em cuja gloria teu valor se Apoya.</s><lb/>
-                <s>Insulan. de Man. Thom. Liv. 7. Oit. 5.</s></quote></cit></sense>
+                <s>Insulan. de Man. Thom. Liv. 7. Oit. 5.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>apôyo.</form>
@@ -49298,7 +49345,8 @@
           <sense><s>Appellidar arma, arma.</s>
             <s>Ad arma conclamare. Tit. Liv.</s><cit type="abonacao">
               <quote><s>Appellidaraõ arma, arma.</s>
-                <s>Gavi, Cerco de Masagaõ. 68.</s></quote></cit></sense>
+                <s>Gavi, Cerco de Masagaõ. 68.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>appellido.</form>
@@ -50748,7 +50796,8 @@
           <form>aque del-Rey.</form>
           <sense><xr type="see">Vid. Aqui</xr>.</sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>aquecer.</form>
           <sense><s>Fazerse quente. Calescere.</s>
             <s>Plin. concalescere. Cic. Incalescere.</s>
@@ -50924,7 +50973,8 @@
           <sense><s>Aqui del-Rey. Metaphoric.</s><cit type="abonacao">
               <quote><s>Que cousa se pode fazer de huma fama, que he Aqui del-Rey, aindaque pareça
                   Victor.</s>
-                <s>Chagas obras espirituaes. Tom. 2. pag. 489.</s></quote></cit></sense>
+                <s>Chagas obras espirituaes. Tom. 2. pag. 489.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>aquietar.</form>
@@ -51389,7 +51439,8 @@
           <sense><cit type="abonacao">
               <quote><s>Descobrir por toda a parte, que faz clara<lb/> De Argos, da Idra a luz, da
                   lebre, &amp; da Ara.</s><lb/>
-                <s>Camoens, cant. 8. Oitav. 71.</s></quote></cit></sense>
+                <s>Camoens, cant. 8. Oitav. 71.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>arabe, ou arabio</form>
@@ -51718,9 +51769,10 @@
             <s>Saõ volantes, estendidos ao redor de hum centro, a modo de pes de Aranha.</s>
             <s>Fasciarum, ou taeniarum, quibus templa solent ornari araneae.</s>
             <s>Aranea, ae. Fem.</s>
-            <s>He imitaçaõ de Plinio, que chama Aranea a lanugem, que com <pb n="467" facs="https://archive.org/download/002994-01-completo/page/n574.jpg"/>fios, que parecem pes de
-              aranha cobre o fruto de salgueiro antes de maduro, salicis fructus, diz este Author
-              ante maturitatem in araneam abit.</s>
+            <s>He imitaçaõ de Plinio, que chama Aranea a lanugem, que com <pb n="467"
+                facs="https://archive.org/download/002994-01-completo/page/n574.jpg"/>fios, que
+              parecem pes de aranha cobre o fruto de salgueiro antes de maduro, salicis fructus, diz
+              este Author ante maturitatem in araneam abit.</s>
             <s>Tambem Vitruvio chama Aranea a hum Relogio de Sol, em que ficaõ as horas traçadas em
               huns fios de cobre, que parecem pés de Aranha.</s></sense>
         </entry>
@@ -51755,7 +51807,8 @@
                 108.</s></quote>
             </cit><cit type="abonacao">
               <quote><s>Para as cousas da meza tenho feyto outro Aranzel de cortezia.</s>
-                <s>Lobo, Corte na Aldea, 249.</s></quote></cit></sense>
+                <s>Lobo, Corte na Aldea, 249.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>arar.</form>
@@ -52599,7 +52652,8 @@
                 <s>Jacinto Freire liv. 3. num. 7. mihi pag. 99.</s></quote>
             </cit><cit type="abonacao">
               <quote><s>Do Imperio, 349. col. I. do Archipelago.</s>
-                <s>Queiros Vida do Irmaõ Basto,</s></quote></cit></sense>
+                <s>Queiros Vida do Irmaõ Basto,</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>architeclino.</form>
@@ -54715,7 +54769,8 @@
             <s>Homo improbus, nequam, scelestus.</s><cit type="abonacao">
               <quote><s>Que sentindolhe esta manqueira dissimulasse com taõ roim Armaçaõ em
                   casa.</s>
-                <s>Mon, Lusit. Tom. I. fol. 142. col. 2</s></quote></cit></sense>
+                <s>Mon, Lusit. Tom. I. fol. 142. col. 2</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>armada.</form>
@@ -55080,7 +55135,8 @@
               que se diga Blasaõ, à imitaçaõ dos Franceses, que chamaõ a Armaria, Blason, &amp; dos
               Italianos, que dizem. Blasone. Vid. Blazaõ.</s></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>armas.</form>
           <sense><s>Instrumentos de guerra, offensivos, ou defensivos.</s>
             <s>Quasi sempre se diz Armas no plurar.</s>
@@ -55387,7 +55443,8 @@
           <sense><s>Vid. Blazaõ.</s>
             <xr type="see">Vid. Armas</xr>.</sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>armatoste.</form>
           <sense><s>Na Monarch. Lusit.</s>
             <s>Tom. I. Livro 7. cap. 28. diz o P. Fr. Bernardo de Britto, que as béstas antigamente
@@ -55595,7 +55652,8 @@
               <quote><s>Quando ao som Armisono de Marte<lb/> Os dous contrarios campos, se
                   juntaraõ<lb/> Taõ desiguais de huma, &amp; outra parte,<lb/> Que vinte Alarves,
                   contra hum Luzo acharaõ; Insul. de Man.</s>
-                <s>Thomas, Livro 7. oit. 37.</s></quote></cit></sense>
+                <s>Thomas, Livro 7. oit. 37.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>armodatila.</form>
@@ -57036,7 +57094,8 @@
             Hist.</s></sense>
           <sense><s>Arrebentar.</s><cit type="abonacao">
               <quote><s>Por ser costa brava Arrebentava muito em terra.</s>
-                <s>Commentar. de Albuquerq. pag. 28.</s></quote></cit></sense>
+                <s>Commentar. de Albuquerq. pag. 28.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>arrebique.</form>
@@ -57299,8 +57358,9 @@
             <s>Em alguns Autores antigos se acha Ringere.</s>
             <s>Tambem poderás dizer, Rictu nudare dentes, à imitaçaõ de Lucrecio, Lib.
             5.</s></sense>
-          <sense><s>Irritata canu quum primum magna molossu <pb n="555" facs="https://archive.org/download/002994-01-completo/page/n629.jpg"/>Mollia ricta fremunt, duros nudantia
-              dentes.</s></sense>
+          <sense><s>Irritata canu quum primum magna molossu <pb n="555"
+                facs="https://archive.org/download/002994-01-completo/page/n629.jpg"/>Mollia ricta
+              fremunt, duros nudantia dentes.</s></sense>
           <sense><s>Sò neste Poeta tenho achado rictum, no genero neutro.</s></sense>
         </entry>
         <entry>
@@ -57772,7 +57832,8 @@
             <s>Vellere alicui barbam.</s>
             <s>Horat. Tambem se diz Arrepelar as suas barbas de raiva.</s>
             <s>Homem, que suas barbas Arrepela mao lavor faria das alheas carta de D. Lourenço
-              Arcebispo de Braga ao Abbade de Alcobaça, despois da batalha de Aljubarrota,</s></sense>
+              Arcebispo de Braga ao Abbade de Alcobaça, despois da batalha de
+            Aljubarrota,</s></sense>
         </entry>
         <entry>
           <form>arrepender-se.</form>
@@ -57871,7 +57932,8 @@
             </cit><cit type="abonacao">
               <quote><s>Arrependerse pode o contrahente, que avia de fazer escritura, antes que a
                   faça.</s>
-                <s>Repertor. das Ordenaç. pag. 42.</s></quote></cit></sense>
+                <s>Repertor. das Ordenaç. pag. 42.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>arrependîdo.</form>
@@ -58194,14 +58256,16 @@
           <sense><s>Cousa de Arrieiro.</s>
             <s>Mulionius, a, um. Cic.</s></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>arrièl.</form>
           <sense><s>Ornamento antigo.</s>
             <s>Arrieis de ouro, eraõ antigamente huns aneis de fios de ouro, com muitas voltas, que
               tomavaõ ametade do dedo, de que usavaõ mulheres baxas, como regateiras, &amp; c.
               Annulus aureus in fila ductus, ou in flamina tractus.</s><cit type="abonacao">
               <quote><s>Com tres Arrieis de ouro nas orelhas.</s>
-                <s>Barros, I. Dec. fol. 33. col. 3.</s></quote></cit></sense>
+                <s>Barros, I. Dec. fol. 33. col. 3.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>Arrifana de Sousa.</form>
@@ -58481,7 +58545,8 @@
                 <s>Carta de guia, &amp; c. pag. 41.</s></quote>
             </cit><cit type="abonacao">
               <quote><s>Tal occasiaõ, em que hajaõ de ser animosos, &amp; Arriscados.</s>
-                <s>Lobo, Corte na Aldea, Dial. 4. pag. 83.</s></quote></cit></sense>
+                <s>Lobo, Corte na Aldea, Dial. 4. pag. 83.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>arriscar.</form>
@@ -58532,7 +58597,8 @@
             <s>Fortunae periculum fecere.</s>
             <xr type="see">Vid. Risco</xr>. <s>Perigo.</s></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>arrôba.</form>
           <sense><s>* arroba.</s>
             <s>Peso de trinta, &amp; dous arrateis.</s>
@@ -59740,7 +59806,8 @@
                 <s>Vieira, Tom. 5. pag. 417.</s></quote>
             </cit></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>artilharîa, ou artelharia, ou artilheria.</form>
           <sense><s>Derivase da palavra Latina Ars, que, segundo alguns, tem significado Engenho,
               Machina, &amp; c. &amp; dalì tomaraõ os Francezes o seu antigo verbo Artilher, ou como
@@ -60233,7 +60300,8 @@
             </cit><cit type="abonacao">
               <quote><s>Ver as naos com as Arvores secas, os mastareos calados, as vergas abatidas,
                   &amp; prolongadas.</s>
-                <s>Vieira, Tom. 5. 323.</s></quote></cit></sense>
+                <s>Vieira, Tom. 5. 323.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>arvorèdo.</form>
@@ -61435,7 +61503,8 @@
                   João o I. na Epist. Dedicat.</s></quote>
             </cit><s>(deve ser erro da impressaõ)</s></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>aspirar.</form>
           <sense><s>Desejar conseguir.</s>
             <s>Aspirar a alguma cousa, v. g. à gloria, a huma dignidade, &amp; c. Ad aliquid
@@ -62051,7 +62120,8 @@
             <s>He a carne da parte das costas da vacca.</s>
             <s>Bubulae costae caro, nis.</s></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>assemblèa.</form>
           <sense><s>* assemblêa. V. Semblèa.</s>
             <s>V. Assamblèa.</s>
@@ -62382,7 +62452,8 @@
             <s>Com periphrasi poderàs chamar ao Assentista, Qui vectigalia principis, vel populi
               reditus exigendos certò constituto pretio redimit.</s></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>assento.</form>
           <sense><s>Banco, Cadeira, ou cousa semelhante, em que a gente se assenta.</s>
             <s>Sedes, is. Fem. Cic.</s>
@@ -62595,7 +62666,8 @@
           <sense><s>Matar com settas.</s>
             <s>Aliquem sagittis configere.</s></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>asseveraçam.</form>
           <sense><s>* asseveraçaõ.</s>
             <s>Affirmaçaõ, firme, &amp; sem duvida alguma.</s>
@@ -62604,7 +62676,8 @@
             <s>Com muito mayor asseveraçaõ.</s>
             <s>Multó asseverantiùs. Cic.</s><cit type="abonacao">
               <quote><s>O que acabava de affirmar com tanta Asseveraçaõ.</s>
-                <s>Vieira, Tom. 2. 246.</s></quote></cit></sense>
+                <s>Vieira, Tom. 2. 246.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>assi.</form>
@@ -63451,7 +63524,8 @@
               Treçôs.</s>
             <s>Falco perterritus, ou perterrefactus.</s><cit type="abonacao">
               <quote><s>O caçador, que ve assi o Falcão Assombrado.</s>
-                <s>Arte da caça, pag. 61. vers.</s></quote></cit></sense>
+                <s>Arte da caça, pag. 61. vers.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>assombramento.</form>
@@ -63577,7 +63651,8 @@
           <form>assopradura.</form>
           <sense>V. <s>Assopro.</s></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>assoprar.</form>
           <sense><s>Impellir o ar, como faz o vento. Flare. Cic.</s>
             <s>O vento nos assoprava na cara.</s>
@@ -64072,7 +64147,8 @@
             <s>Cicero, &amp; outros Authores Latinos dizem, neste sentido, como no primeyro sentido,
               Astrum, &amp; Sidus.</s><cit type="abonacao">
               <quote><s>A constancia, levantou este varaõ sobre os Astros.</s>
-                <s>Paneg. do Marq. de Mar. pag. 46.</s></quote></cit></sense>
+                <s>Paneg. do Marq. de Mar. pag. 46.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>astrolâbio.</form>
@@ -64904,7 +64980,8 @@
               &amp; a pessoa, a que mordeo, fica como tonta, ou douda; parece, que daquì veyo
               dizerse Atarantado.</s></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>atarracar.</form>
           <sense><s>Apertar muito huma cousa com cordas, ou cunhas.</s>
             <s>Aliquid funibus arctissime stringere, vel cuneis obfirmare.</s></sense>
@@ -64912,7 +64989,8 @@
               ferradura.</s>
             <s>Fazerlhe as bordas, buracos, &amp; bicos, ou rompoens, alargalla, amassalla bem,
               &amp; aperfeyçoalla até ser capaz de se poder pregar na besta.</s>
-            <s>Soleae. ferreae extrema malleo crassiora reddere, &amp; ungulae equinae aptare.</s></sense>
+            <s>Soleae. ferreae extrema malleo crassiora reddere, &amp; ungulae equinae
+            aptare.</s></sense>
         </entry>
         <entry>
           <form>atascarse em lama.</form>
@@ -65672,7 +65750,8 @@
             <s>Atiradora de settas.</s>
             <s>Jaculatrix, icis. Fem. Ovid. 5. Metam.</s></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>atirar com arco</form>
           <sense>, <s>com frechas. Sagittare.</s>
             <s>Roberto Estevão não poz no seu Thesouro esta palavra.</s>
@@ -68747,7 +68826,8 @@
             <s>Veneno necatus, ou sublatus est. Cic.</s><cit type="abonacao">
               <quote><s>Seu legitimo Principe sacrilegamente Avenenado.</s>
                 <s>Luis de Couto Felix, no sentimento sobre a historia, que do Principe Jorg.</s>
-                <s>Castrioto, &amp; c. pag. 4.</s></quote></cit></sense>
+                <s>Castrioto, &amp; c. pag. 4.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>avenenar.</form>
@@ -69088,7 +69168,8 @@
           <form>avêres.</form>
           <sense>V. <s>Haveres.</s></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>averbar.</form>
           <sense>(<usg type="dom">Termo de Tabalião</usg>) <s>Averbar por escrito.</s>
             <s>Scribere expressis verbis.</s></sense>
@@ -71260,7 +71341,8 @@
               o que significa.</s><cit type="abonacao">
               <quote><s>A Axorarão logo toda de popa a proa.</s>
                 <s>Histor. de Fern.</s>
-                <s>Mendes Pinto, fol. 5. col. 4.</s></quote></cit></sense>
+                <s>Mendes Pinto, fol. 5. col. 4.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>ay.</form>
@@ -71306,7 +71388,8 @@
             <s>No toucado antigo das molheres era hum ramo de flores de pedras, que se punha na
               cabeça sem correspondencia.</s></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>az.</form>
           <sense><s>Carta de jogar, ou a face do dado, que tem hum só ponto.</s>
             <s>Charta lusoria uno duntaxat puncto notata.</s></sense>
@@ -71323,7 +71406,8 @@
                 <s>Chron. del-Rey D. João I. fol. 192.</s></quote>
             </cit><cit type="abonacao">
               <quote><s>No meyo das Azes para terror dos inimigos.</s>
-                <s>Barros, I. Dec. fol. 158. col. I.</s></quote></cit></sense>
+                <s>Barros, I. Dec. fol. 158. col. I.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>aza de Ave.</form>
@@ -71371,7 +71455,8 @@
                   fugida.</s>
                 <s>Camoens, cant. 4. oit. 43.</s></quote>
             </cit></sense>
-          <sense><s><pb n="689" facs="https://archive.org/download/002994-01-completo/page/n763.jpg"/>Aza.</s>
+          <sense><s><pb n="689" facs="https://archive.org/download/002994-01-completo/page/n763.jpg"
+              />Aza.</s>
             <s>Cidade de Capadocia, nos confins da Armenia Menor.</s></sense>
         </entry>
         <entry>
@@ -71397,9 +71482,11 @@
             <s>Aquelle, que tem azas.</s>
             <s>Diota, ae.</s>
             <s>Fem.(como outros querem) Dyota.</s>
-            <s>Horat. Esta palavra vem do Grego, &amp; propriamente significa Pote de duas azas.</s></sense>
+            <s>Horat. Esta palavra vem do Grego, &amp; propriamente significa Pote de duas
+            azas.</s></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>azáfama, ou asafama.</form>
           <sense><s>* azâfama.(</s><usg type="dom">Termo do vulgo</usg>) <s>V. Pressa, Bulha popular
               para alguma cousa.</s>
@@ -71962,7 +72049,8 @@
                 <s>Notic. do Brasil, pag. 108.</s></quote>
             </cit></sense>
         </entry>
-        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento --><entry>
+        <!-- REVISAR: separação incerta entre o verbete original e o acréscimo do Supplemento -->
+        <entry>
           <form>azevîche.</form>
           <sense><s>Pedra mineral, negra, luzidia, leve; &amp; fragil.</s>
             <s>Derivase este nome do Castelhano Azavache, que significa o mesmo.</s>
@@ -72122,7 +72210,8 @@
                 <s>Via Astrono. part. I. 65.</s></quote>
             </cit><cit type="abonacao">
               <quote><s>As quaes linhas chamão os Arabios Azimudes.</s>
-                <s>Queiros, Vida do Irmão Basto, pag. 417. col. I.</s></quote></cit></sense>
+                <s>Queiros, Vida do Irmão Basto, pag. 417. col. I.</s></quote>
+            </cit></sense>
         </entry>
         <entry>
           <form>Azincurt.</form>
